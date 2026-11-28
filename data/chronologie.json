@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 27 novembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 28 novembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -234,7 +234,7 @@
     {
       "date": "25 nov. 2026",
       "sort": "2026-11-25",
-      "event": "Le porte-parole de la FRG, Igor Rugwiza, affirme sur Magik9 (Panel Magik) que la force continue de recevoir régulièrement des troupes et des moyens en attendant d'atteindre son plein effectif. La PNH annonce, avec la FRG, cinq bases opérationnelles avancées à Kenscoff, Tabarre, Arcahaie, Gressier et Port-au-Prince, financées par l'Union européenne et mises en œuvre par l'OEA (Le Nouvelliste)"
+      "event": "Le porte-parole de la FRG, Igor Rugwiza, affirme sur Magik9 (Panel Magik) que la force continue de recevoir régulièrement des troupes et des moyens en attendant d'atteindre son plein effectif; il annonce des contingents du Bangladesh et de la Côte d'Ivoire, qui devraient porter la force à près de la moitié des 5 500 effectifs autorisés dans les prochaines semaines (Horizon 360, Décodage Info). La PNH annonce, avec la FRG, cinq bases opérationnelles avancées à Kenscoff, Tabarre, Arcahaie, Gressier et Port-au-Prince, financées par l'Union européenne et mises en œuvre par l'OEA (Le Nouvelliste)"
     },
     {
       "date": "25 nov. 2026",
@@ -250,6 +250,11 @@
       "date": "26 nov. 2026",
       "sort": "2026-11-26-b",
       "event": "AFP Factual montre qu'une vidéo virale présentée comme des Haïtiens nettoyant leurs rues « après l'offensive de Bukele » date du 5 octobre 2026 et montre une opération de nettoyage du Service national de gestion des résidus solides (SNGRS), avant l'arrivée des troupes salvadoriennes (verdict : faux)"
+    },
+    {
+      "date": "27 nov. 2026",
+      "sort": "2026-11-27",
+      "event": "L'Espagne verse un million d'euros à la FRG, selon des médias haïtiens (Zantray News, Corvington Matin); l'ambassade d'Espagne en Haïti relaie l'annonce et l'UNSOH remercie Madrid sur X. La FRG annonce que 64 policiers militaires guatémaltèques servant sous sa bannière ont terminé cinq semaines de formation sur la gestion des personnes détenues (droits de la personne, normes internationales)"
     }
   ]
 }
