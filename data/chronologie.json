@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 28 novembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 29 novembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -255,6 +255,16 @@
       "date": "27 nov. 2026",
       "sort": "2026-11-27",
       "event": "L'Espagne verse un million d'euros à la FRG, selon des médias haïtiens (Zantray News, Corvington Matin); l'ambassade d'Espagne en Haïti relaie l'annonce et l'UNSOH remercie Madrid sur X. La FRG annonce que 64 policiers militaires guatémaltèques servant sous sa bannière ont terminé cinq semaines de formation sur la gestion des personnes détenues (droits de la personne, normes internationales)"
+    },
+    {
+      "date": "25-28 nov. 2026",
+      "sort": "2026-11-28",
+      "event": "Des rumeurs affirment que Jimmy « Barbecue » Chérizier s'est enfui en Jamaïque. La police jamaïcaine (JCF) indique le 25 novembre que ses recherches à Old Harbour (St Catherine) ne l'ont pas retrouvé et appelle à ne pas partager d'informations non vérifiées; le 27 novembre, le ministre de la Sécurité nationale, Horace Chang, affirme que plus d'une douzaine de membres de gangs fuyant Port-au-Prince ont désigné la Jamaïque comme destination possible (Jamaica Gleaner, Jamaica Observer). Verdict : non vérifié"
+    },
+    {
+      "date": "28 nov. 2026",
+      "sort": "2026-11-28-b",
+      "event": "Un « reporte de situación » viral en espagnol (compte César Moreno, plus de 91 000 vues) affirme, sur la foi de sources anonymes, que Bukele envoie un nouveau renfort de troupes « confirmé à 100 % »; aucune annonce officielle salvadorienne ni haïtienne ne le confirme (verdict : non vérifié)"
     }
   ]
 }

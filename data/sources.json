@@ -1,6 +1,42 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 28 novembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 29 novembre 2026.",
   "links": [
+    {
+      "title": "JCF probing claims of armed Haitian gang members in St Thomas, warns against sharing unverified information (en anglais)",
+      "site": "Jamaica Gleaner",
+      "date": "25 nov. 2026",
+      "href": "https://jamaica-gleaner.com/article/news/20261125/jcf-probing-claims-armed-haitian-gang-members-st-thomas-warns-against-sharing"
+    },
+    {
+      "title": "JCF probing reports of Haitian gang members in St Thomas, Old Harbour (en anglais)",
+      "site": "Jamaica Observer",
+      "date": "25 nov. 2026",
+      "href": "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
+    },
+    {
+      "title": "'We can't intercept them all' - Chang warns of Haitian gangsters eyeing Jamaica with gaps in coastal security (en anglais)",
+      "site": "Jamaica Gleaner",
+      "date": "28 nov. 2026",
+      "href": "https://jamaica-gleaner.com/article/news/20261128/we-cant-intercept-them-all-chang-warns-haitian-gangsters-eyeing-jamaica-gaps"
+    },
+    {
+      "title": "Jamaïque : la police n'a pas retrouvé « Barbecue »; le ministre de la Sécurité prend les signalements au sérieux",
+      "site": "Rezo Nòdwès",
+      "date": "28 nov. 2026",
+      "href": "https://rezonodwes.com/2026/11/jamaique-la-police-na-pas-retrouve-barbecue-le-ministre-de-la-securite-prend-les-signalements-au-serieux/"
+    },
+    {
+      "title": "Circula en redes sociales información no confirmada sobre huida de Barbecue hacia Jamaica (en espagnol)",
+      "site": "Proceso (République dominicaine)",
+      "date": "28 nov. 2026",
+      "href": "https://proceso.com.do/2026/11/28/circula-en-redes-sociales-informacion-no-confirmada-sobre-huida-de-barbecue-hacia-jamaica/"
+    },
+    {
+      "title": "Las tropas salvadoreñas permanecerán en Haití hasta octubre de 2027 bajo el mando del Gobierno haitiano (en espagnol)",
+      "site": "Infobae",
+      "date": "26 nov. 2026",
+      "href": "https://www.infobae.com/el-salvador/2026/11/26/las-tropas-salvadorenas-permaneceran-en-haiti-hasta-octubre-de-2027-bajo-el-mando-del-gobierno-haitiano/"
+    },
     {
       "title": "Un video de pandilleros capturados por militares salvadoreños en Haití fue creado con IA (en espagnol)",
       "site": "AFP Factual",
