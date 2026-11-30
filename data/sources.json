@@ -1,6 +1,24 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 29 novembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 30 novembre 2026.",
   "links": [
+    {
+      "title": "Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes",
+      "site": "franceinfo",
+      "date": "29 nov. 2026",
+      "href": "https://www.franceinfo.fr/monde/ameriques/le-president-salvadorien-nayib-bukele-met-de-nouveau-en-garde-les-gangs-haitiens-et-leur-demande-de-deposer-les-armes_8306046.html"
+    },
+    {
+      "title": "Bukele threatens Haitian gang members if they do not surrender (en anglais)",
+      "site": "Al Jazeera",
+      "date": "29 nov. 2026",
+      "href": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
+    },
+    {
+      "title": "Opération de la Task Force et de la PNH dans le fief de Ti Lapli à Maranatha",
+      "site": "Le Quotidien 509",
+      "date": "30 nov. 2026",
+      "href": "https://lequotidien509.com/operation-de-la-task-force-et-de-la-pnh-dans-le-fief-de-ti-lapli-a-maranatha/"
+    },
     {
       "title": "JCF probing claims of armed Haitian gang members in St Thomas, warns against sharing unverified information (en anglais)",
       "site": "Jamaica Gleaner",

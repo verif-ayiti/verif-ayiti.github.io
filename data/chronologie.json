@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 29 novembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 30 novembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -265,6 +265,16 @@
       "date": "28 nov. 2026",
       "sort": "2026-11-28-b",
       "event": "Un « reporte de situación » viral en espagnol (compte César Moreno, plus de 91 000 vues) affirme, sur la foi de sources anonymes, que Bukele envoie un nouveau renfort de troupes « confirmé à 100 % »; aucune annonce officielle salvadorienne ni haïtienne ne le confirme (verdict : non vérifié)"
+    },
+    {
+      "date": "29 nov. 2026",
+      "sort": "2026-11-29",
+      "event": "Sur X, en créole haïtien, le président salvadorien Nayib Bukele lance un nouvel ultimatum aux gangs : « déposez vos armes, quittez les gangs, fuyez, rendez-nous nos techniciens vivants, et nous partirons », faute de quoi « ce qui viendra par la suite sera désagréable ». Les quatre Salvadoriens de la FRG enlevés le 18 octobre (des techniciens, selon Al Jazeera; des militaires, selon franceinfo) n'ont toujours pas été retrouvés (franceinfo, Al Jazeera)"
+    },
+    {
+      "date": "30 nov. 2026",
+      "sort": "2026-11-30",
+      "event": "La PNH et la Task Force de la Primature lancent vers 3 h du matin une opération dans le fief du chef de gang Renel Destina, dit « Ti Lapli », à Grand-Ravine. Sur X, le premier ministre Alix Didier Fils-Aimé affirme que les forces ont pris le contrôle du bloc Maranatha et que la police, l'armée, la FRG et les militaires salvadoriens poursuivront les opérations; aucun bilan officiel n'était communiqué en matinée (Le Quotidien 509)"
     }
   ]
 }
