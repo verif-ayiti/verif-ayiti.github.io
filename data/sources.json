@@ -1,6 +1,48 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 30 novembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 1er décembre 2026.",
   "links": [
+    {
+      "title": "Publication de Nayib Bukele sur la relève de 96 militaires en Haïti (en espagnol)",
+      "site": "X (@nayibbukele)",
+      "date": "30 nov. 2026",
+      "href": "https://x.com/nayibbukele/status/2127509378894844008"
+    },
+    {
+      "title": "Bukele afirma que la misión militar en Haití es voluntaria y que se relevaron 96 soldados (en espagnol)",
+      "site": "EFE",
+      "date": "30 nov. 2026",
+      "href": "https://efe.com/mundo/2026-11-30/bukele-mision-militar-el-salvador-haiti/"
+    },
+    {
+      "title": "El Salvador releva a 96 militares de misión para rescatar a cuatro técnicos desaparecidos en Haití (en espagnol)",
+      "site": "AP",
+      "date": "30 nov. 2026",
+      "href": "https://apnews.com/article/el-salvador-haiti-militares-relevos-pandillas-3f4530a11e1839573006ba4e89ac29c3"
+    },
+    {
+      "title": "Communiqué : Forces armées d'Haïti, 665 nouveaux soldats gradués",
+      "site": "X (Primature)",
+      "date": "30 nov. 2026",
+      "href": "https://x.com/PrimatureHT/status/2127497459987325258"
+    },
+    {
+      "title": "Daniela Kroslak (UNSOH) salue la réouverture du boulevard du 15 Octobre",
+      "site": "X (UNSOH)",
+      "date": "30 nov. 2026",
+      "href": "https://x.com/UNSOHaiti/status/2127520697551364559"
+    },
+    {
+      "title": "El Salvador's Bukele exports gang fight to Haiti to popular acclaim, concern (en anglais)",
+      "site": "Washington Post",
+      "date": "29 nov. 2026",
+      "href": "https://www.washingtonpost.com/world/2026/11/29/el-salvadors-bukele-exports-gang-fight-haiti-popular-acclaim-concern/"
+    },
+    {
+      "title": "Washington Post reports tensions between Salvadoran troops and the anti-gang force (en anglais)",
+      "site": "Le Soulouquois",
+      "date": "29 nov. 2026",
+      "href": "https://lesoulouquois.com/wapo-salvadoran-troops-frg-tensions/"
+    },
     {
       "title": "Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes",
       "site": "franceinfo",

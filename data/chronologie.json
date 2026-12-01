@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 30 novembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 1er décembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -275,6 +275,16 @@
       "date": "30 nov. 2026",
       "sort": "2026-11-30",
       "event": "La PNH et la Task Force de la Primature lancent vers 3 h du matin une opération dans le fief du chef de gang Renel Destina, dit « Ti Lapli », à Grand-Ravine. Sur X, le premier ministre Alix Didier Fils-Aimé affirme que les forces ont pris le contrôle du bloc Maranatha et que la police, l'armée, la FRG et les militaires salvadoriens poursuivront les opérations; aucun bilan officiel n'était communiqué en matinée (Le Quotidien 509)"
+    },
+    {
+      "date": "29 nov. 2026",
+      "sort": "2026-11-29-b",
+      "event": "Le Washington Post rapporte que les quelque 2 500 soldats salvadoriens opèrent indépendamment de la FRG. Selon un haut responsable diplomatique cité par le quotidien, lors d'une attaque de gangs contre une base avancée de la FRG au nord de l'aéroport, la FRG avait demandé un appui par drone pour localiser les tirs; les Salvadoriens ont plutôt engagé des hélicoptères, dont les tirs sont tombés à environ 200 verges (quelque 180 m) du personnel de la FRG, et un incident impliquant des soldats tchadiens aurait ensuite tourné à la confrontation armée entre forces alliées. La présidence salvadorienne et le premier ministre haïtien n'ont pas répondu au journal (Washington Post, Le Soulouquois)"
+    },
+    {
+      "date": "30 nov. 2026",
+      "sort": "2026-11-30-b",
+      "event": "Nayib Bukele annonce sur X une première relève : sur les 2 500 militaires salvadoriens en Haïti, 96 ont choisi de rentrer et ont été remplacés par 96 militaires choisis parmi 5 119 volontaires; l'effectif reste donc le même (EFE, AP). Le même jour, 665 nouveaux soldats, dont 99 femmes, sont diplômés des Forces armées d'Haïti au camp Vertières (Primature); la cheffe du Bureau d'appui de l'ONU (UNSOH), Daniela Kroslak, salue la réouverture du boulevard du 15 Octobre par la PNH et la FRG"
     }
   ]
 }

@@ -1,13 +1,73 @@
 {
  "posts": [
   {
+   "slug": "cep-refuse-delai-depot-des-pieces-expire",
+   "title": "Le CEP aurait refusé tout délai supplémentaire : le dépôt des pièces aurait expiré le 30 novembre",
+   "claim": "« Fin du dépôt des dossiers. Le délai a expiré hier soir pour les candidats à la présidence et aux législatives. Malgré les plaintes de plusieurs organisations politiques et candidats [...], le CEP a refusé d'accorder un délai supplémentaire. »",
+   "circulated": "X, dans la revue de presse matinale d'un compte d'information économique (1er déc. 2026, peu partagée), alors que d'autres publications présentaient aussi la prolongation comme « une semaine supplémentaire »",
+   "verdict": "Faux",
+   "facts": "C'est l'inverse. Dans sa note de presse CEP/DC/107-2526, datée du 30 novembre 2026 à Pétion-Ville et publiée sur son site et sur son compte X officiel, le Conseil électoral provisoire (CEP) « annonce la prorogation jusqu'au 10 décembre 2026 du délai accordé aux candidats à la présidence, au sénat et à la députation pour le dépôt de leurs pièces de candidature ». Le CEP explique cette décision par des requêtes de plusieurs partis et groupements politiques et par les difficultés signalées dans l'obtention de certaines pièces exigées. La même note précise que les candidats aux collectivités territoriales (maire, CASEC, ASEC) ont jusqu'au 30 décembre 2026 pour finaliser leur inscription en ligne et déposer leurs pièces auprès des Bureaux électoraux communaux (BEC). Le Nouvelliste a rapporté la prolongation le 30 novembre, quelques heures avant l'échéance initiale. La prolongation est de dix jours (du 30 novembre au 10 décembre), et non d'« une semaine ». Le CEP n'a pas précisé si les étapes suivantes du calendrier, dont l'affichage de la liste préliminaire prévu le 15 décembre, seront décalées (Le Nouvelliste); les dates des scrutins (18 juillet et 4 octobre 2027) ne sont pas modifiées. Le 1er décembre au matin, le tableau public du CEP enregistrait d'ailleurs encore de nouvelles inscriptions aux collectivités territoriales.",
+   "sources": [
+    {
+     "title": "Note de presse CEP/DC/107-2526 : le CEP proroge au 10 décembre 2026 le délai de dépôt des pièces des candidats à la présidence et aux législatives (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "30 nov. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/11/NOTE-107-DELAI-DEPOT-DES-PIECES.pdf",
+     "primary": true
+    },
+    {
+     "title": "Le CEP proroge au 10 décembre 2026 le délai de dépôt des pièces des candidats à la présidence et aux législatives",
+     "site": "CEP Haïti",
+     "date": "30 nov. 2026",
+     "href": "https://cephaiti.ht/le-cep-proroge-au-10-decembre-2026-le-delai-de-depot-des-pieces-des-candidats-a-la-presidence-et-aux-legislatives-les-candidats-aux-collectivites-territoriales-ont-jusquau-30-decembre-pour-fi/"
+    },
+    {
+     "title": "Annonce de la note sur X",
+     "site": "X (@cep_haiti)",
+     "date": "1er déc. 2026",
+     "href": "https://x.com/cep_haiti/status/2127727727935467738"
+    },
+    {
+     "title": "Le dépôt des pièces des candidats prolongé au 10 décembre",
+     "site": "Le Nouvelliste",
+     "date": "30 nov. 2026",
+     "href": "https://www.lenouvelliste.com/article/274418/le-depot-des-pieces-des-candidats-prolonge-au-10-decembre"
+    },
+    {
+     "title": "Élections : le CEP accorde un délai supplémentaire aux candidats à la présidence et au Parlement",
+     "site": "Le Nouvelliste",
+     "date": "30 nov. 2026",
+     "href": "https://lenouvelliste.com/article/274412/elections-le-cep-accorde-un-delai-supplementaire-aux-candidats-a-la-presidence-et-au-parlement"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "1er déc. 2026",
+     "href": "https://x.com/AyitiEco/status/2127730084098249021"
+    }
+   ],
+   "order": 0,
+   "date": "2026-12-01",
+   "date_display": "1er décembre 2026",
+   "date_precision": "day",
+   "updated": "2026-12-01",
+   "section": "elections"
+  },
+  {
    "slug": "depot-des-pieces-deja-clos",
    "title": "Le dépôt des pièces des candidats à la présidence et aux législatives serait déjà clos",
    "claim": "« Le dépôt des pièces des candidats à la présidence et aux législatives est clos, tout comme l'inscription en ligne des candidats aux collectivités territoriales »",
    "circulated": "X (publication d'un média en ligne, 26 nov. 2026, peu partagée), à quatre jours de l'échéance",
    "verdict": "Faux",
-   "facts": "Au 26 novembre 2026, rien n'était clos. Dans sa note de presse CEP/DC/102-2526 du 26 novembre 2026 (qui remplace la note 101-2526 du 25 novembre), le Conseil électoral provisoire (CEP) rappelle que le délai de dépôt des pièces requises pour les candidats à la présidence, au Sénat et à la députation « arrivera à échéance le lundi 30 novembre 2026 », et que l'inscription en ligne des candidats aux collectivités territoriales (maire, CASEC, ASEC) « prendra fin le 30 novembre 2026, à minuit ». La note précise aussi que les Bureaux électoraux communaux (BEC) continuent de recevoir les pièces des candidats aux collectivités territoriales jusqu'au 30 décembre 2026. Ces dates sont conformes au calendrier électoral actualisé publié le 28 octobre 2026. La publication semble avoir mal lu le titre de la note du CEP, qui annonce la « fin » de ces étapes sans qu'elle soit déjà arrivée. Au 27 novembre au matin, le tableau public du CEP continuait d'ailleurs d'enregistrer de nouvelles inscriptions aux collectivités territoriales. Le CEP n'a annoncé aucun report de ces échéances.",
+   "facts": "Au 26 novembre 2026, rien n'était clos. Dans sa note de presse CEP/DC/102-2526 du 26 novembre 2026 (qui remplace la note 101-2526 du 25 novembre), le Conseil électoral provisoire (CEP) rappelle que le délai de dépôt des pièces requises pour les candidats à la présidence, au Sénat et à la députation « arrivera à échéance le lundi 30 novembre 2026 », et que l'inscription en ligne des candidats aux collectivités territoriales (maire, CASEC, ASEC) « prendra fin le 30 novembre 2026, à minuit ». La note précise aussi que les Bureaux électoraux communaux (BEC) continuent de recevoir les pièces des candidats aux collectivités territoriales jusqu'au 30 décembre 2026. Ces dates sont conformes au calendrier électoral actualisé publié le 28 octobre 2026. La publication semble avoir mal lu le titre de la note du CEP, qui annonce la « fin » de ces étapes sans qu'elle soit déjà arrivée. Au 27 novembre au matin, le tableau public du CEP continuait d'ailleurs d'enregistrer de nouvelles inscriptions aux collectivités territoriales. Le CEP n'a annoncé aucun report de ces échéances. Mise à jour du 1er décembre 2026 : par sa note de presse CEP/DC/107-2526 du 30 novembre 2026, le CEP a finalement prorogé au 10 décembre 2026 le délai de dépôt des pièces des candidats à la présidence, au Sénat et à la députation, et donné jusqu'au 30 décembre aux candidats aux collectivités territoriales pour finaliser leur inscription en ligne et déposer leurs pièces. Le dépôt n'était donc pas clos le 26 novembre, et il ne l'est toujours pas.",
    "sources": [
+    {
+     "title": "Note de presse CEP/DC/107-2526 : prorogation au 10 décembre 2026 du délai de dépôt des pièces (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "30 nov. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/11/NOTE-107-DELAI-DEPOT-DES-PIECES.pdf",
+     "primary": false
+    },
     {
      "title": "Note de presse CEP/DC/102-2526 : dépôt des pièces des candidats à la présidence et aux législatives et fin de l'inscription en ligne des candidats aux collectivités territoriales (PDF)",
      "site": "Conseil électoral provisoire",
@@ -40,12 +100,13 @@
      "href": "https://x.com/lequotidien509/status/2125998025348702669"
     }
    ],
-   "order": 0,
+   "order": 1,
    "date": "2026-11-27",
    "date_display": "27 novembre 2026",
    "date_precision": "day",
-   "updated": "2026-11-27",
-   "section": "elections"
+   "updated": "2026-12-01",
+   "section": "elections",
+   "updated_display": "1er décembre 2026"
   },
   {
    "slug": "dominique-dupuy-nationalite-canadienne",

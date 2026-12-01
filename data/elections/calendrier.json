@@ -10,12 +10,16 @@
    "label": "Fin de l'inscription en ligne des candidats à la présidence, au Sénat et à la Chambre des députés (minuit)"
   },
   {
-   "date": "2026-11-30",
-   "label": "Fin du dépôt des pièces requises (présidentielle, sénatoriales, députation) et de l'inscription en ligne des candidats aux collectivités territoriales"
+   "date": "2026-12-10",
+   "label": "Fin du dépôt des pièces requises (présidentielle, sénatoriales, députation), délai prorogé du 30 novembre au 10 décembre par la note CEP/DC/107-2526 du 30 novembre 2026"
   },
   {
    "date": "2026-12-15",
-   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation)"
+   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), selon le calendrier du 28 octobre; le CEP n'a pas précisé si cette date sera modifiée après la prorogation du dépôt des pièces"
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Fin de l'inscription en ligne et du dépôt des pièces des candidats aux collectivités territoriales (maire, CASEC, ASEC) auprès des BEC (note CEP/DC/107-2526)"
   },
   {
    "date": "2027-01-11",
@@ -51,9 +55,9 @@
   },
   {
    "ref": "13.3",
-   "activite": "Inscription en ligne des candidats aux collectivités territoriales",
+   "activite": "Inscription en ligne des candidats aux collectivités territoriales (fin repoussée du 30 nov. au 30 déc. 2026 par la note CEP/DC/107-2526)",
    "debut": "2026-08-20",
-   "fin": "2026-11-30"
+   "fin": "2026-12-30"
   },
   {
    "ref": "13.5",
@@ -63,9 +67,9 @@
   },
   {
    "ref": "13.4",
-   "activite": "Dépôt des pièces requises pour les présidentielle, sénatoriale, députation",
+   "activite": "Dépôt des pièces requises pour les présidentielle, sénatoriale, députation (fin prorogée du 30 nov. au 10 déc. 2026 par la note CEP/DC/107-2526)",
    "debut": "2026-09-01",
-   "fin": "2026-11-30"
+   "fin": "2026-12-10"
   },
   {
    "ref": "13.6",
@@ -205,6 +209,13 @@
    "resume": "Premier tour et ratification populaire le 18 juillet 2027; second tour et élections des collectivités territoriales le 4 octobre 2027.",
    "href": "https://cephaiti.ht/publication-du-calendrier-electoral-actualise/",
    "statut": "En vigueur"
+  },
+  {
+   "date_publication": "2026-11-30",
+   "titre": "Note CEP/DC/107-2526 : prorogation au 10 décembre du dépôt des pièces des candidats à la présidence et aux législatives",
+   "resume": "Le dépôt des pièces des candidats à la présidence, au Sénat et à la députation est prorogé au 10 décembre 2026; les candidats aux collectivités territoriales ont jusqu'au 30 décembre pour finaliser leur inscription en ligne et déposer leurs pièces. Les dates des scrutins (18 juillet et 4 octobre 2027) ne sont pas modifiées.",
+   "href": "https://cephaiti.ht/wp-content/uploads/2026/11/NOTE-107-DELAI-DEPOT-DES-PIECES.pdf",
+   "statut": "En vigueur (modifie deux échéances)"
   }
  ]
 }

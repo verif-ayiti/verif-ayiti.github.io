@@ -55,7 +55,7 @@
       "claim": "« PRIMICIA CONFIRMADA AL 100% : Bukele envía más tropas a Haití » : le président salvadorien enverrait un nouveau renfort de soldats, avec plus d'équipement tactique et d'armes, et des mouvements préparatoires auraient déjà été détectés à l'aéroport; la PNH aurait aussi conclu un « accord secret » avec le gang Chen Mechan contre 400 Mawozo",
       "circulated": "X, en espagnol, dans un « reporte de situación » du compte César Moreno (@CesarMorenoOK1) du 28 nov. 2026, vu plus de 91 000 fois, puis repris en français (« Bukele préparerait une nouvelle offensive militaire contre les gangs ! », plus de 6 000 vues)",
       "verdict": "Non vérifié",
-      "facts": "La publication s'appuie uniquement sur des « sources de renseignement » et des « sources sur le terrain » anonymes, sans document ni image. Au 29 novembre 2026, aucune annonce d'un nouveau contingent de soldats n'a été trouvée sur les comptes officiels du président Nayib Bukele, du Secrétariat de presse de la Présidence ni de la Force armée salvadorienne, ni du côté du gouvernement haïtien : les dernières publications officielles salvadoriennes sur Haïti (27-28 nov.) relaient des reportages de France 24 et de NTN24 sur l'effet de l'offensive. Le dernier renfort annoncé officiellement est l'envoi de véhicules blindés, le 21 novembre (Secrétariat de presse de la Présidence, Diario El Salvador). Le contingent salvadorien compte plus de 2 000 militaires (Bukele a évoqué 2 500 soldats le 20 novembre, selon l'EFE), dont environ 200 relèvent de la FRG; le gouvernement haïtien a indiqué le 25 novembre qu'il resterait jusqu'en octobre 2027. Quant au prétendu « accord secret » entre la PNH et le gang Chen Mechan, il n'est confirmé par aucune source officielle ni aucun média vérifiable. Un nouveau renfort reste possible, mais il n'est pas confirmé à ce jour, contrairement à ce qu'affirme la publication.",
+      "facts": "La publication s'appuie uniquement sur des « sources de renseignement » et des « sources sur le terrain » anonymes, sans document ni image. Au 29 novembre 2026, aucune annonce d'un nouveau contingent de soldats n'a été trouvée sur les comptes officiels du président Nayib Bukele, du Secrétariat de presse de la Présidence ni de la Force armée salvadorienne, ni du côté du gouvernement haïtien : les dernières publications officielles salvadoriennes sur Haïti (27-28 nov.) relaient des reportages de France 24 et de NTN24 sur l'effet de l'offensive. Le dernier renfort annoncé officiellement est l'envoi de véhicules blindés, le 21 novembre (Secrétariat de presse de la Présidence, Diario El Salvador). Le contingent salvadorien compte plus de 2 000 militaires (Bukele a évoqué 2 500 soldats le 20 novembre, selon l'EFE), dont environ 200 relèvent de la FRG; le gouvernement haïtien a indiqué le 25 novembre qu'il resterait jusqu'en octobre 2027. Quant au prétendu « accord secret » entre la PNH et le gang Chen Mechan, il n'est confirmé par aucune source officielle ni aucun média vérifiable. Un nouveau renfort reste possible, mais il n'est pas confirmé à ce jour, contrairement à ce qu'affirme la publication. Mise à jour du 1er décembre 2026 : le 30 novembre, Nayib Bukele a annoncé sur X une première relève dans le contingent : sur les 2 500 militaires salvadoriens déployés en Haïti, 96 ont choisi de rentrer et sont déjà au Salvador; ils ont été remplacés par 96 militaires sélectionnés parmi 5 119 volontaires, et « les 96 relèves sont déjà en Haïti » (EFE, AP). Le même jour, le compte César Moreno a présenté cette annonce comme la confirmation de son « anticipo ». Or une relève de 96 soldats remplace des militaires partis et maintient l'effectif : ce n'est pas l'envoi de « plus de troupes » annoncé le 28 novembre. Au 1er décembre, aucune annonce officielle d'un renfort supplémentaire n'a été trouvée; le verdict reste donc « non vérifié ».",
       "date": "2026-11-29",
       "date_display": "29 novembre 2026",
       "date_precision": "day",
@@ -87,9 +87,39 @@
           "date": "28 nov. 2026",
           "href": "https://x.com/SecPrensaSV/status/2126661045729230940",
           "primary": false
+        },
+        {
+          "title": "Publication de Nayib Bukele sur la relève de 96 militaires en Haïti (en espagnol)",
+          "site": "X (@nayibbukele)",
+          "date": "30 nov. 2026",
+          "href": "https://x.com/nayibbukele/status/2127509378894844008",
+          "primary": true
+        },
+        {
+          "title": "Bukele afirma que la misión militar en Haití es voluntaria y que se relevaron 96 soldados (en espagnol)",
+          "site": "EFE",
+          "date": "30 nov. 2026",
+          "href": "https://efe.com/mundo/2026-11-30/bukele-mision-militar-el-salvador-haiti/",
+          "primary": false
+        },
+        {
+          "title": "El Salvador releva a 96 militares de misión para rescatar a cuatro técnicos desaparecidos en Haití (en espagnol)",
+          "site": "AP",
+          "date": "30 nov. 2026",
+          "href": "https://apnews.com/article/el-salvador-haiti-militares-relevos-pandillas-3f4530a11e1839573006ba4e89ac29c3",
+          "primary": false
+        },
+        {
+          "title": "Reporte de situación – Haití (30/11/2026) (publication analysée, en espagnol)",
+          "site": "X (César Moreno)",
+          "date": "30 nov. 2026",
+          "href": "https://x.com/CesarMorenoOK1/status/2127527766207729745",
+          "primary": false
         }
       ],
-      "order": 0
+      "order": 0,
+      "updated": "2026-12-01",
+      "updated_display": "1er décembre 2026"
     },
     {
       "slug": "video-nettoyage-rues-port-au-prince-offensive-bukele",
