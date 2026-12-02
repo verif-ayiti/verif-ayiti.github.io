@@ -1,5 +1,5 @@
 {
- "intro": "Échéances principales du calendrier électoral actualisé 2026-2027, publié par le Conseil électoral provisoire (CEP) le 28 octobre 2026. Le document officiel compte 40 étapes; seules les principales sont reprises ici, avec leur numéro dans le calendrier.",
+ "intro": "Échéances principales du calendrier électoral actualisé 2026-2027, publié par le Conseil électoral provisoire (CEP) le 28 octobre 2026 et modifié par les notes de presse CEP/DC/107-2526 (30 novembre 2026) et CEP/DC/109/26-27 (1er décembre 2026). Le document officiel compte 40 étapes; seules les principales sont reprises ici, avec leur numéro dans le calendrier.",
  "publication": "2026-10-28",
  "source_pdf": "https://cephaiti.ht/wp-content/uploads/2026/10/CALENDRIER-ACTUALISE-2026-2027.pdf",
  "source_annonce": "https://cephaiti.ht/publication-du-calendrier-electoral-actualise/",
@@ -14,16 +14,20 @@
    "label": "Fin du dépôt des pièces requises (présidentielle, sénatoriales, députation), délai prorogé du 30 novembre au 10 décembre par la note CEP/DC/107-2526 du 30 novembre 2026"
   },
   {
-   "date": "2026-12-15",
-   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), selon le calendrier du 28 octobre; le CEP n'a pas précisé si cette date sera modifiée après la prorogation du dépôt des pièces"
+   "date": "2026-12-26",
+   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre"
   },
   {
    "date": "2026-12-30",
    "label": "Fin de l'inscription en ligne et du dépôt des pièces des candidats aux collectivités territoriales (maire, CASEC, ASEC) auprès des BEC (note CEP/DC/107-2526)"
   },
   {
-   "date": "2027-01-11",
-   "label": "Publication de la liste définitive des candidats (président, sénateurs, députés)"
+   "date": "2027-01-15",
+   "label": "Affichage de la liste préliminaire des candidats aux collectivités territoriales (note CEP/DC/109/26-27)"
+  },
+  {
+   "date": "2027-01-18",
+   "label": "Publication de la liste définitive des candidats (président, sénateurs, députés), reportée du 11 au 18 janvier 2027 par la note CEP/DC/109/26-27"
   },
   {
    "date": "2027-07-18",
@@ -67,39 +71,51 @@
   },
   {
    "ref": "13.4",
-   "activite": "Dépôt des pièces requises pour les présidentielle, sénatoriale, députation (fin prorogée du 30 nov. au 10 déc. 2026 par la note CEP/DC/107-2526)",
+   "activite": "Dépôt des pièces requises pour les présidentielle, sénatoriale, députation (fin prorogée du 30 nov. au 10 déc. 2026 par la note CEP/DC/107-2526, confirmée par la note CEP/DC/109/26-27)",
    "debut": "2026-09-01",
    "fin": "2026-12-10"
   },
   {
    "ref": "13.6",
-   "activite": "Analyse des dossiers : présidentielle, sénatoriale, députation",
+   "activite": "Analyse des dossiers : présidentielle, sénatoriale, députation (fin repoussée du 15 au 25 déc. 2026 par la note CEP/DC/109/26-27)",
    "debut": "2026-12-01",
-   "fin": "2026-12-15"
+   "fin": "2026-12-25"
   },
   {
-   "ref": "13.8",
-   "activite": "Affichage de la liste préliminaire : présidentielle, sénatoriale, députation",
-   "debut": "2026-12-15",
-   "fin": "2026-12-15"
-  },
-  {
-   "ref": "13.21",
-   "activite": "Publication de la liste définitive pour président, sénateurs et députés",
-   "debut": "2027-01-11",
-   "fin": "2027-01-11"
-  },
-  {
-   "ref": "13.23",
-   "activite": "Affichage de la liste préliminaire : élections collectivités territoriales",
-   "debut": "2027-01-14",
+   "ref": "13.7",
+   "activite": "Analyse des dossiers : élections collectivités territoriales (selon l'annexe de la note CEP/DC/109/26-27)",
+   "debut": "2026-12-01",
    "fin": "2027-01-14"
   },
   {
+   "ref": "13.8",
+   "activite": "Affichage de la liste préliminaire : présidentielle, sénatoriale, députation (reporté du 15 au 26 déc. 2026 par la note CEP/DC/109/26-27)",
+   "debut": "2026-12-26",
+   "fin": "2026-12-26"
+  },
+  {
+   "ref": "13.9",
+   "activite": "Dépôt des contestations : président, sénateur, député (72 h proposées)",
+   "debut": "2026-12-26",
+   "fin": "2026-12-28"
+  },
+  {
+   "ref": "13.21",
+   "activite": "Publication de la liste définitive pour président, sénateurs et députés (reportée du 11 au 18 janv. 2027 par la note CEP/DC/109/26-27)",
+   "debut": "2027-01-18",
+   "fin": "2027-01-18"
+  },
+  {
+   "ref": "13.23",
+   "activite": "Affichage de la liste préliminaire : élections collectivités territoriales (reporté du 14 au 15 janv. 2027 par la note CEP/DC/109/26-27)",
+   "debut": "2027-01-15",
+   "fin": "2027-01-15"
+  },
+  {
    "ref": "13.35",
-   "activite": "Publication de la liste définitive : collectivités territoriales",
-   "debut": "2027-02-08",
-   "fin": "2027-02-08"
+   "activite": "Publication de la liste définitive : collectivités territoriales (reportée du 8 au 9 févr. 2027 par la note CEP/DC/109/26-27)",
+   "debut": "2027-02-09",
+   "fin": "2027-02-09"
   },
   {
    "ref": "20.3",
@@ -208,14 +224,22 @@
    "titre": "Publication du calendrier électoral actualisé",
    "resume": "Premier tour et ratification populaire le 18 juillet 2027; second tour et élections des collectivités territoriales le 4 octobre 2027.",
    "href": "https://cephaiti.ht/publication-du-calendrier-electoral-actualise/",
-   "statut": "En vigueur"
+   "statut": "En vigueur (certaines échéances modifiées par les notes 107 et 109)"
   },
   {
    "date_publication": "2026-11-30",
    "titre": "Note CEP/DC/107-2526 : prorogation au 10 décembre du dépôt des pièces des candidats à la présidence et aux législatives",
    "resume": "Le dépôt des pièces des candidats à la présidence, au Sénat et à la députation est prorogé au 10 décembre 2026; les candidats aux collectivités territoriales ont jusqu'au 30 décembre pour finaliser leur inscription en ligne et déposer leurs pièces. Les dates des scrutins (18 juillet et 4 octobre 2027) ne sont pas modifiées.",
    "href": "https://cephaiti.ht/wp-content/uploads/2026/11/NOTE-107-DELAI-DEPOT-DES-PIECES.pdf",
-   "statut": "En vigueur (modifie deux échéances)"
+   "statut": "En vigueur"
+  },
+  {
+   "date_publication": "2026-12-01",
+   "titre": "Note CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral à la suite de la prorogation du dépôt des pièces",
+   "resume": "Le CEP réaménage l'analyse des dossiers et les listes de candidats : liste préliminaire (présidence, Sénat, députation) le 26 décembre 2026 au lieu du 15 décembre, contestations du 26 au 28 décembre, liste définitive le 18 janvier 2027 au lieu du 11 janvier; pour les collectivités territoriales, liste préliminaire le 15 janvier et liste définitive le 9 février 2027. L'annexe ne modifie que les étapes 13.3 à 13.36; le premier tour reste fixé au 18 juillet 2027 (Le Nouvelliste).",
+   "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf",
+   "statut": "En vigueur (modifie les échéances 13.6 à 13.36)"
   }
- ]
+ ],
+ "source_modifications": "https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf"
 }

@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 1er décembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 2 décembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -274,7 +274,7 @@
     {
       "date": "30 nov. 2026",
       "sort": "2026-11-30",
-      "event": "La PNH et la Task Force de la Primature lancent vers 3 h du matin une opération dans le fief du chef de gang Renel Destina, dit « Ti Lapli », à Grand-Ravine. Sur X, le premier ministre Alix Didier Fils-Aimé affirme que les forces ont pris le contrôle du bloc Maranatha et que la police, l'armée, la FRG et les militaires salvadoriens poursuivront les opérations; aucun bilan officiel n'était communiqué en matinée (Le Quotidien 509)"
+      "event": "La PNH et la Task Force de la Primature lancent vers 3 h du matin une opération dans le fief du chef de gang Renel Destina, dit « Ti Lapli », à Grand-Ravine. Sur X, le premier ministre Alix Didier Fils-Aimé affirme que les forces ont pris le contrôle du bloc Maranatha et que la police, l'armée, la FRG et les militaires salvadoriens poursuivront les opérations; aucun bilan officiel n'était communiqué en matinée (Le Quotidien 509). Le 1er décembre, RFI rapporte, selon la police, la saisie de 22 armes longues, trois armes de poing, des milliers de cartouches et 58 chargeurs, et plusieurs membres du gang tués ou grièvement blessés, sans bilan chiffré; selon RFI, l'intervention a mobilisé des unités de la PNH, la Task Force, des soldats des FAd'H et des militaires salvadoriens, tandis que la BBC juge non établie la participation salvadorienne (RFI, BBC)"
     },
     {
       "date": "29 nov. 2026",
@@ -285,6 +285,11 @@
       "date": "30 nov. 2026",
       "sort": "2026-11-30-b",
       "event": "Nayib Bukele annonce sur X une première relève : sur les 2 500 militaires salvadoriens en Haïti, 96 ont choisi de rentrer et ont été remplacés par 96 militaires choisis parmi 5 119 volontaires; l'effectif reste donc le même (EFE, AP). Le même jour, 665 nouveaux soldats, dont 99 femmes, sont diplômés des Forces armées d'Haïti au camp Vertières (Primature); la cheffe du Bureau d'appui de l'ONU (UNSOH), Daniela Kroslak, salue la réouverture du boulevard du 15 Octobre par la PNH et la FRG"
+    },
+    {
+      "date": "1er déc. 2026",
+      "sort": "2026-12-01",
+      "event": "Le Nouvelliste rapporte le début d'« opérations tests » à la frontière dominicaine, à Ouanaminthe, par des agents de la firme Evergreen Trading System Limited, sous contrat avec l'État haïtien, « en collaboration avec la Douane et la Polifront, sans la participation des Forces armées », avant une extension prévue à Belladère. Le même jour, des publications virales présentent ces hommes armés comme des « soldats d'Erik Prince » de la Task Force venus établir une base (voir la vérification)"
     }
   ]
 }

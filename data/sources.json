@@ -1,6 +1,36 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 1er décembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 2 décembre 2026.",
   "links": [
+    {
+      "title": "Contrat pour sécuriser la frontière : début des « opérations tests »",
+      "site": "Le Nouvelliste",
+      "date": "1er déc. 2026",
+      "href": "https://lenouvelliste.com/article/274461/contrat-pour-securiser-la-frontiere-debut-des-operations-tests"
+    },
+    {
+      "title": "Haïti : nouvelle opération de la police dans l'un des bastions des gangs à Port-au-Prince",
+      "site": "RFI",
+      "date": "1er déc. 2026",
+      "href": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-ha%C3%AFti-nouvelle-op%C3%A9ration-de-la-police-dans-l-un-des-bastions-des-gangs-%C3%A0-port-au-prince"
+    },
+    {
+      "title": "Haiti's security forces raid notorious gang stronghold (en anglais)",
+      "site": "BBC News",
+      "date": "1er déc. 2026",
+      "href": "https://www.bbc.com/news/articles/cm3eg0j8v9xzo"
+    },
+    {
+      "title": "Erik Prince en Haïti : la sécurité à vendre ?",
+      "site": "Nancy Roc (Substack)",
+      "date": "20 nov. 2026",
+      "href": "https://nancyroc.substack.com/p/erik-prince-en-haiti-la-securite"
+    },
+    {
+      "title": "Haití entrega a empresas extranjeras vigilancia fronteriza; ONU advierte (en espagnol)",
+      "site": "10Noticias (République dominicaine)",
+      "date": "30 oct. 2026",
+      "href": "https://www.10noticias.com.do/destacadas/haiti-entrega-a-empresas-extranjeras-vigilancia-fronteriza-onu-advierte-2/"
+    },
     {
       "title": "Publication de Nayib Bukele sur la relève de 96 militaires en Haïti (en espagnol)",
       "site": "X (@nayibbukele)",

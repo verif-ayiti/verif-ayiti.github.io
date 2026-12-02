@@ -1,6 +1,57 @@
 {
   "posts": [
     {
+      "slug": "soldats-erik-prince-task-force-base-frontiere-ouanaminthe",
+      "title": "Des « soldats d'Erik Prince » de la Task Force auraient débarqué à Ouanaminthe pour installer une base à la frontière",
+      "claim": "« Plizyè sòlda ERIC PRINCE yo ki nan Task Force la debake sou fontyè Wanament Dajabón nan lide pou vin etabli yon baz pou sekirize fontyè Ayiti ak Sendomeng » (plusieurs soldats d'Erik Prince de la Task Force auraient débarqué à la frontière Ouanaminthe-Dajabón pour y établir une base); certaines versions situent cette base à Dajabón, du côté dominicain",
+      "circulated": "X depuis le 1er déc. 2026, avec une vidéo d'hommes armés créditée à Haiti Buzz (plus de 20 000 vues pour Artibonito Infos, plus de 15 000 pour CD News, environ 7 000 pour Radio Télé Saint-Michel), puis reprises en espagnol en République dominicaine et en anglais",
+      "verdict": "Trompeur",
+      "facts": "Le compte rendu de presse disponible rattache ce déploiement à un autre contrat que celui de la Task Force antigangs. Le 1er décembre 2026, Le Nouvelliste rapporte que des « opérations tests » à des points de passage officiels et des patrouilles à des points de passage illégaux ont commencé à la frontière terrestre avec la République dominicaine, à Ouanaminthe, dans le cadre du contrat entre l'État haïtien et la firme Evergreen Trading System Limited LLC; le quotidien illustre l'article avec la légende « Des agents de la firme Evergreen déployés à la frontière au niveau de Ouanaminthe ». Selon une source proche du dossier citée par Le Nouvelliste, ces opérations se font « en collaboration avec la Douane et la Polifront, sans la participation des Forces armées » et doivent s'étendre « sous peu » à Belladère, le gouvernement souhaitant « dans un premier temps, concentrer les efforts sur la sécurisation des frontières ». Le contrat d'Evergreen, signé le 4 février 2026, porte sur la modernisation des douanes, des services migratoires et de la surveillance de la frontière (Nancy Roc, 10Noticias). La Task Force de la Primature, qui s'appuie sur la société militaire privée Vectus Global d'Erik Prince, est une structure distincte engagée dans les opérations contre les gangs (AP, Reuters). Les deux dossiers ne sont pas sans lien : selon l'International Crisis Group, cité par la journaliste Nancy Roc, le directeur général d'Evergreen, Vincent Roy Gordon, dirige aussi Windward Holdings Limited, l'entreprise qui aurait signé le premier contrat de sécurité lié à Vectus Global; Erik Prince a par ailleurs affirmé en 2025 que son contrat de dix ans prévoyait aussi la perception des recettes douanières à la frontière (10Noticias). Mais au 2 décembre 2026, ni le gouvernement haïtien, ni la PNH, ni les autorités dominicaines n'ont annoncé l'installation d'une « base » de la Task Force à Ouanaminthe, et aucune source fiable ne fait état d'une base à Dajabón, du côté dominicain. Plusieurs publications reconnaissent d'ailleurs relayer des « informations qui circulent ». Présenter ces hommes comme des « soldats d'Erik Prince » de la Task Force venus établir une base est donc trompeur : la presse haïtienne les rattache au contrat frontalier d'Evergreen, une société liée à l'entourage d'Erik Prince, mais distincte de la Task Force antigangs; l'identité exacte des personnes visibles dans la vidéo n'a pas été confirmée officiellement.",
+      "date": "2026-12-02",
+      "date_display": "2 décembre 2026",
+      "date_precision": "day",
+      "sources": [
+        {
+          "title": "Contrat pour sécuriser la frontière : début des « opérations tests »",
+          "site": "Le Nouvelliste",
+          "date": "1er déc. 2026",
+          "href": "https://lenouvelliste.com/article/274461/contrat-pour-securiser-la-frontiere-debut-des-operations-tests",
+          "primary": true
+        },
+        {
+          "title": "Erik Prince en Haïti : la sécurité à vendre ?",
+          "site": "Nancy Roc (Substack)",
+          "date": "20 nov. 2026",
+          "href": "https://nancyroc.substack.com/p/erik-prince-en-haiti-la-securite",
+          "primary": false
+        },
+        {
+          "title": "Haití entrega a empresas extranjeras vigilancia fronteriza; ONU advierte (en espagnol)",
+          "site": "10Noticias (République dominicaine)",
+          "date": "30 oct. 2026",
+          "href": "https://www.10noticias.com.do/destacadas/haiti-entrega-a-empresas-extranjeras-vigilancia-fronteriza-onu-advierte-2/",
+          "primary": false
+        },
+        {
+          "title": "Publication analysée (en créole)",
+          "site": "X (Artibonito Infos)",
+          "date": "1er déc. 2026",
+          "href": "https://x.com/ArtibonitoInfos/status/2127821660841488802",
+          "primary": false
+        },
+        {
+          "title": "Publication analysée (base « à Dajabón, côté dominicain »)",
+          "site": "X (Radio Télé Saint-Michel)",
+          "date": "1er déc. 2026",
+          "href": "https://x.com/saintmichelfm/status/2127839029886349367",
+          "primary": false
+        }
+      ],
+      "order": 0,
+      "updated": "2026-12-02",
+      "updated_display": "2 décembre 2026"
+    },
+    {
       "slug": "barbecue-cherizier-enfui-en-jamaique",
       "title": "Jimmy « Barbecue » Chérizier se serait enfui en Jamaïque",
       "claim": "Le chef de la coalition de gangs Viv Ansanm, Jimmy Chérizier, dit « Barbecue », aurait fui Haïti par la mer avec plusieurs hommes armés et aurait été aperçu en Jamaïque, à Old Harbour (paroisse de St Catherine), après l'arrivée des troupes salvadoriennes",
