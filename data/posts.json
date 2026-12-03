@@ -1,6 +1,129 @@
 {
   "posts": [
     {
+      "slug": "300-soldats-salvadoriens-prennent-controle-marine-haitienne-killick",
+      "title": "300 commandos salvadoriens auraient « pris le contrôle » de la Marine haïtienne à la base Amiral Killick",
+      "claim": "« 300 comandos salvadoreños toman el control en la Marina Haitiana » : à partir du 2 décembre, un contingent de 300 militaires salvadoriens se déploierait dans la base navale Amiral Killick (Bizoton, Carrefour) pour y établir une présence navale fixe sur la baie de Port-au-Prince",
+      "circulated": "X, le 2 déc. 2026, dans un « rapport de situation » en espagnol présenté comme « information réservée / sources sur le terrain » (plus de 27 000 vues), qui renvoie vers une vidéo YouTube",
+      "verdict": "Trompeur",
+      "facts": "Des militaires salvadoriens ont bien été installés à la base Amiral Killick, mais rien ne confirme le chiffre de 300 et ils n'en ont pas « pris le contrôle ». Dans un communiqué du mercredi 2 décembre 2026, la Police nationale d'Haïti (PNH) indique avoir assuré le transport des troupes salvadoriennes depuis le port de Port-au-Prince (Autorité portuaire nationale) jusqu'à la base Amiral Killick, à Carrefour, et précise que c'est sa Garde côtière qui « coordonne actuellement l'installation des militaires salvadoriens sur ce site » (Le Nouvelliste). La base Killick est celle de la Garde côtière, une unité de la PNH. Le communiqué ne donne ni le nombre de militaires, ni la durée de leur présence, ni leurs missions (Infobae, Vant Bèf Info); aucune source officielle haïtienne ou salvadorienne consultée ne mentionne 300 soldats. Le déploiement s'inscrit dans une offensive conjointe contre le gang de Carrefour : le même jour, le premier ministre Alix Didier Fils-Aimé a écrit sur X que la PNH, l'armée, la Task Force et les soldats salvadoriens « marchent sur les bandits à Carrefour », et l'AFP rapporte que la police a imputé aux gangs l'incendie d'un commissariat inoccupé. Le 3 décembre, Nayib Bukele a affirmé sur X qu'une opération conjointe de la PNH, de la Task Force, de la Garde côtière haïtienne et des forces salvadoriennes avait mené la veille un assaut par la mer pour « prendre et sécuriser » la centrale électrique et le quartier général de la Garde côtière à Carrefour. Il s'agit donc d'une opération menée avec la police haïtienne, et non d'une prise de contrôle d'une institution haïtienne par le Salvador. Aucun bilan officiel (morts, arrestations) n'avait été publié par la PNH au matin du 3 décembre.",
+      "date": "2026-12-03",
+      "date_display": "3 décembre 2026",
+      "date_precision": "day",
+      "sources": [
+        {
+          "title": "Sécurité : la PNH assure le transport des troupes salvadoriennes vers la base Amiral Killick à Carrefour",
+          "site": "Le Nouvelliste",
+          "date": "2 déc. 2026",
+          "href": "https://www.lenouvelliste.com/article/274490/securite-la-pnh-assure-le-transport-des-troupes-salvadoriennes-vers-la-base-amiral-killick-a-carrefour",
+          "primary": true
+        },
+        {
+          "title": "Nouvelle opération des autorités dans une localité contrôlée par les gangs en Haïti (AFP)",
+          "site": "Outre-mer La 1ère",
+          "date": "3 déc. 2026",
+          "href": "https://la1ere.franceinfo.fr/nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-en-haiti-1763939.html",
+          "primary": false
+        },
+        {
+          "title": "Tropas salvadoreñas llegan a Carrefour para apoyar las operaciones contra las bandas armadas en Haití (en espagnol)",
+          "site": "Infobae",
+          "date": "2 déc. 2026",
+          "href": "https://www.infobae.com/el-salvador/2026/12/02/tropas-salvadorenas-llegan-a-carrefour-para-apoyar-las-operaciones-contra-las-bandas-armadas-en-haiti/",
+          "primary": false
+        },
+        {
+          "title": "« PNH, Lame, Tas Fòs la ak solda salvadoryen yo ap mache sou bandi yo nan Kafou » (en créole)",
+          "site": "X (Alix Didier Fils-Aimé)",
+          "date": "2 déc. 2026",
+          "href": "https://x.com/citoyendidier/status/2128194852626092535",
+          "primary": false
+        },
+        {
+          "title": "Assaut par la mer sur la centrale électrique et le QG de la Garde côtière à Carrefour (en créole)",
+          "site": "X (Nayib Bukele)",
+          "date": "3 déc. 2026",
+          "href": "https://x.com/nayibbukele/status/2128474655497371762",
+          "primary": false
+        },
+        {
+          "title": "Publication analysée (en espagnol)",
+          "site": "X (César Moreno)",
+          "date": "2 déc. 2026",
+          "href": "https://x.com/CesarMorenoOK1/status/2128150708864040964",
+          "primary": false
+        }
+      ],
+      "order": 0,
+      "updated": "2026-12-03",
+      "updated_display": "3 décembre 2026"
+    },
+    {
+      "slug": "hopital-general-rouvert-grace-aux-soldats-salvadoriens",
+      "title": "L'Hôpital général aurait rouvert après avoir été « récupéré » par les soldats salvadoriens",
+      "claim": "« Haití reabrió un importante hospital público en Puerto Príncipe después de que las tropas de El Salvador ayudaran a expulsar a las pandillas de la zona » (Haïti a rouvert un grand hôpital public après que les troupes du Salvador ont aidé à chasser les gangs); selon une autre version, l'Hôpital universitaire d'État « a rouvert ses portes après avoir été récupéré cette semaine » lors d'une opération conjointe de la force multinationale antigangs et de l'armée salvadorienne",
+      "circulated": "X, du 2 au 3 déc. 2026, surtout en espagnol : plus de 51 000 vues pour Alerta News 24, environ 6 500 pour Diario El Salvador, et des reprises en français présentant la réouverture comme un « effet Bukele »",
+      "verdict": "Trompeur",
+      "facts": "La réouverture est réelle mais partielle, et rien ne l'attribue à une opération salvadorienne. Selon Le Nouvelliste, l'Hôpital de l'Université d'État d'Haïti (HUEH), dit Hôpital général, fermé depuis le 29 février 2024 après des attaques de gangs, a repris progressivement ses activités le mercredi 2 décembre 2026, mais il « n'a pas encore réintégré son bâtiment habituel » : les consultations ont débuté dans les locaux de l'Hôpital militaire, en attendant que l'ancien site puisse de nouveau accueillir des patients. Seules les consultations externes ont repris; les urgences, les salles d'opération, la dialyse et plusieurs services spécialisés ne sont pas encore disponibles (Gazette Haïti, L'Observatoire). Le ministère de la Santé parle du « début de la reprise progressive des activités » et d'une « première phase ». La date du 2 décembre avait été annoncée dès le 25 novembre par le ministre de la Santé, Sinal Bertrand, lors d'un point de presse avec le directeur général de l'OMS (NAGO). Le premier ministre Alix Didier Fils-Aimé, présent avec le directeur général de la PNH, a présenté la reprise comme un retour des services de l'État au centre-ville (Gazette Haïti), et la police a annoncé un « premier dispositif de sécurité » autour de l'établissement (AFP). Ni le ministère de la Santé, ni la Primature, ni la PNH, ni la Force de répression des gangs (FRG) n'ont attribué cette réouverture à une opération menée « cette semaine » par les soldats salvadoriens. Le contexte sécuritaire a certes évolué : les forces de sécurité ont intensifié leurs opérations dans certaines zones du centre-ville (L'Observatoire), et quelque 2 500 soldats salvadoriens sont en Haïti depuis fin octobre, en dehors de la FRG (AFP). Mais l'hôpital n'a pas retrouvé ses locaux historiques, et le lien de cause à effet avancé dans ces publications n'est pas étayé.",
+      "date": "2026-12-03",
+      "date_display": "3 décembre 2026",
+      "date_precision": "day",
+      "sources": [
+        {
+          "title": "Réouverture partielle de l'HUEH, après plus de deux ans de fermeture",
+          "site": "Le Nouvelliste",
+          "date": "2 déc. 2026",
+          "href": "https://www.lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture",
+          "primary": true
+        },
+        {
+          "title": "L'Hôpital général reprend ses activités, le gouvernement annonce le retour des services publics au centre-ville",
+          "site": "Gazette Haïti",
+          "date": "2 déc. 2026",
+          "href": "https://www.gazettehaiti.com/node/14624",
+          "primary": false
+        },
+        {
+          "title": "Hôpital général : le retour timide d'un symbole de la santé publique haïtienne",
+          "site": "L'Observatoire",
+          "date": "3 déc. 2026",
+          "href": "https://www.lobservatoire.info/hopital-general-le-retour-timide-dun-symbole-de-la-sante-publique-haitienne/",
+          "primary": false
+        },
+        {
+          "title": "Hôpital général : le ministère de la Santé lance la première phase de la reprise",
+          "site": "NAGO News",
+          "date": "26 nov. 2026 (mis à jour le 2 déc.)",
+          "href": "https://news.nago.tv/hopital-general-le-ministre-sinal-bertrand-annonce-une-reouverture-prochaine-meme-a-50-ou-60",
+          "primary": false
+        },
+        {
+          "title": "Nouvelle opération des autorités dans une localité contrôlée par les gangs en Haïti (AFP)",
+          "site": "Outre-mer La 1ère",
+          "date": "3 déc. 2026",
+          "href": "https://la1ere.franceinfo.fr/nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-en-haiti-1763939.html",
+          "primary": false
+        },
+        {
+          "title": "Publication analysée (en espagnol)",
+          "site": "X (Alerta News 24)",
+          "date": "2 déc. 2026",
+          "href": "https://x.com/AlertaNews24/status/2128338938641399872",
+          "primary": false
+        },
+        {
+          "title": "Publication analysée (en espagnol)",
+          "site": "X (Diario El Salvador)",
+          "date": "2 déc. 2026",
+          "href": "https://x.com/elsalvador/status/2128183855433895970",
+          "primary": false
+        }
+      ],
+      "order": 1,
+      "updated": "2026-12-03",
+      "updated_display": "3 décembre 2026"
+    },
+    {
       "slug": "soldats-erik-prince-task-force-base-frontiere-ouanaminthe",
       "title": "Des « soldats d'Erik Prince » de la Task Force auraient débarqué à Ouanaminthe pour installer une base à la frontière",
       "claim": "« Plizyè sòlda ERIC PRINCE yo ki nan Task Force la debake sou fontyè Wanament Dajabón nan lide pou vin etabli yon baz pou sekirize fontyè Ayiti ak Sendomeng » (plusieurs soldats d'Erik Prince de la Task Force auraient débarqué à la frontière Ouanaminthe-Dajabón pour y établir une base); certaines versions situent cette base à Dajabón, du côté dominicain",
