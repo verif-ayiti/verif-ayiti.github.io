@@ -889,11 +889,11 @@
       "claim": "Des chiens robots armés déployés par Bukele attaquent les criminels en Haïti et sèment la panique chez les gangs",
       "circulated": "X (publications en français et en portugais, plus de 10 000 et 18 000 vues, 15 nov.)",
       "verdict": "Trompeur",
-      "facts": "Ajout 16 nov. : des chiens robots équipés de fusils apparaissent bien dans la vidéo publiée sur X par Nayib Bukele le 12 nov., lors de la reprise du stade Sylvio-Cator, une opération menée dans le cadre de l'accord bilatéral Haïti-Salvador, hors FRG. Mais la vidéo les montre seulement en train de circuler dans des couloirs et des escaliers : elle ne les montre pas tirer, et aucune preuve vérifiée de façon indépendante n'établit qu'ils ont attaqué des membres de gangs ou participé à un combat (Newsweek). Le gouvernement salvadorien n'a précisé ni le fabricant, ni l'armement, ni la manière dont les robots sont commandés, ni leur rôle dans l'opération (Newsweek, Fox News). Le Salvador avait présenté en septembre une unité canine robotique, d'abord décrite comme servant à détecter des substances illicites. Aucune source ne documente une « panique » des gangs causée par ces robots.",
+      "facts": "Ajout 16 nov. : des chiens robots équipés de fusils apparaissent bien dans la vidéo publiée sur X par Nayib Bukele le 12 nov., lors de la reprise du stade Sylvio-Cator, une opération menée dans le cadre de l'accord bilatéral Haïti-Salvador, hors FRG. Mais la vidéo les montre seulement en train de circuler dans des couloirs et des escaliers : elle ne les montre pas tirer, et aucune preuve vérifiée de façon indépendante n'établit qu'ils ont attaqué des membres de gangs ou participé à un combat (Newsweek). Le gouvernement salvadorien n'a précisé ni le fabricant, ni l'armement, ni la manière dont les robots sont commandés, ni leur rôle dans l'opération (Newsweek, Fox News). Le Salvador avait présenté en septembre une unité canine robotique, d'abord décrite comme servant à détecter des substances illicites. Aucune source ne documente une « panique » des gangs causée par ces robots. Ajout 4 déc. : une nouvelle vidéo publiée sur X par Nayib Bukele fin novembre montre cette fois un chien robot armé tirer deux coups de feu dans un bâtiment lors d'un raid de nuit, avant d'y entrer devant un groupe de soldats salvadoriens qui sécurisent ensuite les lieux (Fox News, 30 nov.). The Telegraph (3 déc.) y voit l'une des premières utilisations de cette technologie en combat réel, mais précise qu'on ignore si la machine a tué quelqu'un. Le tir d'un chien robot en opération est donc désormais documenté par des images officielles salvadoriennes; en revanche, aucune source indépendante n'établit qu'il a atteint des membres de gangs, et rien ne documente toujours une « panique » des gangs causée par ces robots. Le verdict « Trompeur » porte sur cette exagération.",
       "date": "2026-11-16",
       "date_display": "16 novembre 2026",
       "date_precision": "day",
-      "updated": "2026-11-16",
+      "updated": "2026-12-04",
       "sources": [
         {
           "title": "Des chiens robots armés apparaissent dans l'offensive en Haïti",
@@ -915,9 +915,24 @@
           "date": "nov. 2026",
           "href": "https://www.foxnews.com/world/robot-dogs-mounted-rifles-deployed-anti-gang-stadium-operation-haiti",
           "primary": false
+        },
+        {
+          "title": "Des chiens robots armés déployés aux côtés des troupes salvadoriennes contre les gangs en Haïti (en anglais)",
+          "site": "Fox News",
+          "date": "30 nov. 2026",
+          "href": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti",
+          "primary": false
+        },
+        {
+          "title": "Un chien robot armé envoyé au combat contre les gangs (en anglais)",
+          "site": "The Telegraph",
+          "date": "3 déc. 2026",
+          "href": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/",
+          "primary": false
         }
       ],
-      "order": 0
+      "order": 0,
+      "updated_display": "4 décembre 2026"
     },
     {
       "slug": "supporters-haitiens-scandent-bukele-miami",

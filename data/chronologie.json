@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 2 décembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 4 décembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -197,6 +197,11 @@
       "event": "Des publications virales sur X affirment que des gangs ont décapité un enfant à Saut-d'Eau (Sodo) pour avoir crié « Vive Bukele »; l'âge, l'identité et le mobile varient selon les versions et aucune source officielle ne les confirme (verdict : non vérifié)"
     },
     {
+      "date": "21 nov. 2026",
+      "sort": "2026-11-21-b",
+      "event": "Nayib Bukele publie sur X des images d'un nouveau lot de véhicules tout-terrain blindés envoyés à ses troupes en Haïti (au moins 20 selon Diario El Salvador); la présidence salvadorienne dit qu'il renforce la recherche des quatre aérotechniciens disparus"
+    },
+    {
       "date": "22 nov. 2026",
       "sort": "2026-11-22",
       "event": "La FRG mène des opérations simultanées à Cité Soleil (un présumé membre de gang tué, un blessé), à Tabarre près du pont Marassa (au moins six présumés membres de gangs tués, cinq fusils saisis) et au nord de Gros-Morne (Artibonite). Le premier ministre Alix Didier Fils-Aimé visite la base des soldats salvadoriens. Nayib Bukele nomme les trois militaires morts le 20 nov. et annonce un fonds d'un million de dollars pour leurs familles"
@@ -205,11 +210,6 @@
       "date": "18-22 nov. 2026",
       "sort": "2026-11-22-b",
       "event": "Des vidéos montrent des membres du gang 400 Mawozo exhibant à Croix-des-Bouquets un drone présenté comme salvadorien et intercepté; des comptes sur X affirment au contraire qu'il appartient à Vectus Global. Aucune source officielle ne confirme l'une ou l'autre version (verdict : non vérifié)"
-    },
-    {
-      "date": "21 nov. 2026",
-      "sort": "2026-11-21-b",
-      "event": "Nayib Bukele publie sur X des images d'un nouveau lot de véhicules tout-terrain blindés envoyés à ses troupes en Haïti (au moins 20 selon Diario El Salvador); la présidence salvadorienne dit qu'il renforce la recherche des quatre aérotechniciens disparus"
     },
     {
       "date": "23 nov. 2026",
@@ -222,14 +222,14 @@
       "event": "Une vidéo montrant des soldats salvadoriens mettant à genoux des membres de gangs capturés en Haïti, partagée près de 8 000 fois, a été générée par intelligence artificielle (AFP Factual, verdict : faux)"
     },
     {
-      "date": "14-24 nov. 2026",
-      "sort": "2026-11-24-b",
-      "event": "Une vidéo montrant des soldats salvadoriens transportant en camion des membres de gangs menottés, partagée plus de 700 fois, a été générée par intelligence artificielle; aucun des deux gouvernements n'a diffusé d'images d'arrestations (AFP Factual, verdict : faux)"
-    },
-    {
       "date": "24 nov. 2026",
       "sort": "2026-11-24",
       "event": "Le premier ministre Alix Didier Fils-Aimé défend sur X l'accord avec le Salvador au nom de « l'urgence sécuritaire nationale », en réponse à Amnesty International, qui demande que l'accord soit rendu public (AFP). Le porte-parole de la FRG, Igor Rugwiza, annonce sur Radio Télé Galaxie que les patrouilles fixes et mobiles de la force s'étendront progressivement jusqu'à Saint-Marc, tout en reconnaissant que la mission ne peut pas intervenir simultanément partout (Vant Bèf Info)"
+    },
+    {
+      "date": "14-24 nov. 2026",
+      "sort": "2026-11-24-b",
+      "event": "Une vidéo montrant des soldats salvadoriens transportant en camion des membres de gangs menottés, partagée plus de 700 fois, a été générée par intelligence artificielle; aucun des deux gouvernements n'a diffusé d'images d'arrestations (AFP Factual, verdict : faux)"
     },
     {
       "date": "25 nov. 2026",
@@ -272,14 +272,14 @@
       "event": "Sur X, en créole haïtien, le président salvadorien Nayib Bukele lance un nouvel ultimatum aux gangs : « déposez vos armes, quittez les gangs, fuyez, rendez-nous nos techniciens vivants, et nous partirons », faute de quoi « ce qui viendra par la suite sera désagréable ». Les quatre Salvadoriens de la FRG enlevés le 18 octobre (des techniciens, selon Al Jazeera; des militaires, selon franceinfo) n'ont toujours pas été retrouvés (franceinfo, Al Jazeera)"
     },
     {
-      "date": "30 nov. 2026",
-      "sort": "2026-11-30",
-      "event": "La PNH et la Task Force de la Primature lancent vers 3 h du matin une opération dans le fief du chef de gang Renel Destina, dit « Ti Lapli », à Grand-Ravine. Sur X, le premier ministre Alix Didier Fils-Aimé affirme que les forces ont pris le contrôle du bloc Maranatha et que la police, l'armée, la FRG et les militaires salvadoriens poursuivront les opérations; aucun bilan officiel n'était communiqué en matinée (Le Quotidien 509). Le 1er décembre, RFI rapporte, selon la police, la saisie de 22 armes longues, trois armes de poing, des milliers de cartouches et 58 chargeurs, et plusieurs membres du gang tués ou grièvement blessés, sans bilan chiffré; selon RFI, l'intervention a mobilisé des unités de la PNH, la Task Force, des soldats des FAd'H et des militaires salvadoriens, tandis que la BBC juge non établie la participation salvadorienne (RFI, BBC)"
-    },
-    {
       "date": "29 nov. 2026",
       "sort": "2026-11-29-b",
       "event": "Le Washington Post rapporte que les quelque 2 500 soldats salvadoriens opèrent indépendamment de la FRG. Selon un haut responsable diplomatique cité par le quotidien, lors d'une attaque de gangs contre une base avancée de la FRG au nord de l'aéroport, la FRG avait demandé un appui par drone pour localiser les tirs; les Salvadoriens ont plutôt engagé des hélicoptères, dont les tirs sont tombés à environ 200 verges (quelque 180 m) du personnel de la FRG, et un incident impliquant des soldats tchadiens aurait ensuite tourné à la confrontation armée entre forces alliées. La présidence salvadorienne et le premier ministre haïtien n'ont pas répondu au journal (Washington Post, Le Soulouquois)"
+    },
+    {
+      "date": "30 nov. 2026",
+      "sort": "2026-11-30",
+      "event": "La PNH et la Task Force de la Primature lancent vers 3 h du matin une opération dans le fief du chef de gang Renel Destina, dit « Ti Lapli », à Grand-Ravine. Sur X, le premier ministre Alix Didier Fils-Aimé affirme que les forces ont pris le contrôle du bloc Maranatha et que la police, l'armée, la FRG et les militaires salvadoriens poursuivront les opérations; aucun bilan officiel n'était communiqué en matinée (Le Quotidien 509). Le 1er décembre, RFI rapporte, selon la police, la saisie de 22 armes longues, trois armes de poing, des milliers de cartouches et 58 chargeurs, et plusieurs membres du gang tués ou grièvement blessés, sans bilan chiffré; selon RFI, l'intervention a mobilisé des unités de la PNH, la Task Force, des soldats des FAd'H et des militaires salvadoriens, tandis que la BBC juge non établie la participation salvadorienne (RFI, BBC)"
     },
     {
       "date": "30 nov. 2026",
@@ -302,9 +302,14 @@
       "event": "Offensive à Carrefour : selon le premier ministre Alix Didier Fils-Aimé, la PNH, l'armée, la Task Force et les soldats salvadoriens « marchent sur les bandits » de cette commune tenue depuis des années par un gang; la PNH dit avoir transporté des militaires salvadoriens du port de Port-au-Prince à la base Amiral Killick, où sa Garde côtière coordonne leur installation, sans en préciser le nombre ni la mission, et impute aux gangs l'incendie d'un commissariat inoccupé (Le Nouvelliste, AFP). Le même jour, l'Hôpital de l'Université d'État d'Haïti (Hôpital général) reprend partiellement ses activités, dans les locaux de l'Hôpital militaire (Le Nouvelliste), et la FRG mène au petit matin une opération à Sarthe, au nord de l'aéroport : un membre de gang tué, deux armes saisies, 40 personnes appréhendées et un soldat de la FRG blessé (FRG sur X). Voir les vérifications sur les « 300 commandos » de Killick et sur la réouverture de l'hôpital"
     },
     {
+      "date": "2 déc. 2026",
+      "sort": "2026-12-02",
+      "event": "Les Forces armées d'Haïti (FAd'H) reprennent le contrôle du Pénitencier national, au centre-ville de Port-au-Prince, et y installent un poste avancé, annonce l'armée le lendemain sur X et Instagram, vidéo à l'appui; la plus grande prison du pays était à l'abandon depuis l'attaque des gangs de mars 2024. L'armée ne donne aucun bilan ni effectif (AFP via La 1ère, NAGO News, Reuters)"
+    },
+    {
       "date": "3 déc. 2026",
       "sort": "2026-12-03",
-      "event": "Nayib Bukele affirme sur X que la PNH, la Task Force, la Garde côtière haïtienne et les forces salvadoriennes ont mené la veille un assaut par la mer pour « prendre et sécuriser » la centrale électrique et le quartier général de la Garde côtière à Carrefour, et que « toutes les menaces » ont été neutralisées; aucun bilan officiel de la PNH n'était publié en matinée"
+      "event": "Nayib Bukele affirme sur X que la PNH, la Task Force, la Garde côtière haïtienne et les forces salvadoriennes ont mené la veille un assaut par la mer pour « prendre et sécuriser » la centrale électrique et le quartier général de la Garde côtière à Carrefour, et que « toutes les menaces » ont été neutralisées; il ajoute en créole « Nou fèk kòmanse » (« nous ne faisons que commencer »). Une reconstitution animée diffusée par Bukele montre les soldats traversant la baie en bateau, appuyés par deux hélicoptères; il ne donne aucun bilan humain (Reuters, Le Nouvelliste)"
     }
   ]
 }

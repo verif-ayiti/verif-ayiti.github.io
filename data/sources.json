@@ -1,6 +1,42 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 2 décembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 4 décembre 2026.",
   "links": [
+    {
+      "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs (en anglais)",
+      "site": "Reuters",
+      "date": "3 déc. 2026",
+      "href": "https://www.reuters.com/5f374b32b07b/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/"
+    },
+    {
+      "title": "Nayib Bukele promet de sévir contre les criminels à Carrefour",
+      "site": "Le Nouvelliste",
+      "date": "3 déc. 2026",
+      "href": "https://lenouvelliste.com/article/274543/nayib-bukele-promet-de-sevir-contre-les-criminels-a-carrefour"
+    },
+    {
+      "title": "Haïti : l'armée reprend le contrôle du pénitencier national",
+      "site": "La 1ère (AFP)",
+      "date": "4 déc. 2026",
+      "href": "https://la1ere.franceinfo.fr/haiti-l-armee-reprend-le-controle-du-penitencier-national-1764317.html"
+    },
+    {
+      "title": "Les FAd'H prennent le contrôle du Pénitencier national et y installent un poste avancé",
+      "site": "NAGO News",
+      "date": "3 déc. 2026",
+      "href": "https://news.nago.tv/les-fadh-prennent-le-controle-du-penitencier-national-et-y-installent-un-poste-avance"
+    },
+    {
+      "title": "Un chien robot armé envoyé au combat contre les gangs (en anglais)",
+      "site": "The Telegraph",
+      "date": "3 déc. 2026",
+      "href": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/"
+    },
+    {
+      "title": "Des chiens robots armés déployés aux côtés des troupes salvadoriennes contre les gangs en Haïti (en anglais)",
+      "site": "Fox News",
+      "date": "30 nov. 2026",
+      "href": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti"
+    },
     {
       "title": "Contrat pour sécuriser la frontière : début des « opérations tests »",
       "site": "Le Nouvelliste",
