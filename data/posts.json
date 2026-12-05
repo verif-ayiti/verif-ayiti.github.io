@@ -1,6 +1,55 @@
 {
   "posts": [
     {
+      "slug": "fuite-operation-carrefour-enquete-interne-primature",
+      "title": "Une « fuite » aurait compromis l'opération de Carrefour, et le premier ministre ne ferait que « simuler » une enquête interne",
+      "claim": "« El Primer Ministro simula \"investigaciones internas\" mientras mantiene intacta a la cúpula » : selon des « sources internes », le premier ministre préparerait des enquêtes pour savoir s'il y a eu une fuite dans l'opération, une « brèche de sécurité » qui aurait mis en danger les soldats salvadoriens et « obligé à replanifier le débarquement » à la base navale; « le scandale occupe aujourd'hui tous les médias haïtiens »",
+      "circulated": "X, le 4 déc. 2026, dans un « rapport de situation » en espagnol présenté comme « information réservée / sources sur le terrain » (plus de 55 000 vues), qui renvoie vers une diffusion en direct sur YouTube",
+      "verdict": "Non vérifié",
+      "facts": "Aucune source officielle ne confirme ni une fuite de renseignements avant l'opération de Carrefour, ni l'ouverture d'une enquête interne. Au matin du 5 décembre 2026, aucune déclaration de la Primature, de la Police nationale d'Haïti (PNH) ou du gouvernement salvadorien à ce sujet n'a été trouvée. Le seul média trouvé qui évoque une enquête, le site Radar News (4 déc.), le fait au conditionnel et « selon nos informations » : le premier ministre Alix Didier Fils-Aimé « aurait fait savoir aux autorités salvadoriennes qu'une enquête interne était en cours ». Le même site mentionne une note vocale devenue virale, attribuée au chef de gang Krisla, dans laquelle il évoquerait une opération à venir et demanderait à ses hommes de bloquer la zone, mais précise que « l'authenticité de cet enregistrement et l'origine des informations qui y sont évoquées restent à établir ». Le site dominicain Relámpago Informativo fait état d'une inquiétude dans la population au sujet de possibles fuites, tout en soulignant que l'information publique disponible ne permet ni d'identifier des responsables ni de confirmer l'existence d'un réseau de fuites. Rien n'étaye non plus l'affirmation selon laquelle une fuite aurait « obligé à replanifier » le débarquement à la base navale : selon la PNH, c'est sa Garde côtière qui a coordonné l'installation des militaires salvadoriens à la base Amiral Killick, à Carrefour, le 2 décembre (Le Nouvelliste), et Nayib Bukele a présenté le lendemain l'assaut mené par la mer comme un succès, affirmant que les forces avaient « neutralisé toutes les menaces » (Al Jazeera). Enfin, l'idée que le premier ministre « simule » une enquête relève du jugement et ne peut pas être vérifiée. Faute de confirmation officielle ou de reportage indépendant, ces affirmations restent non vérifiées. Le même message affirme aussi que la réouverture de l'Hôpital général serait une « farce » : voir notre vérification sur l'Hôpital général, mise à jour le 5 décembre.",
+      "date": "2026-12-05",
+      "date_display": "5 décembre 2026",
+      "date_precision": "day",
+      "sources": [
+        {
+          "title": "Haïti-Salvador : des fuites présumées mettent le pouvoir d'Alix Fils-Aimé dans l'embarras",
+          "site": "Radar News",
+          "date": "4 déc. 2026",
+          "href": "https://radarnews-haiti.com/haiti-salvador-des-fuites-presumees-mettent-le-pouvoir-dalix-fils-aime-dans-lembarras/",
+          "primary": true
+        },
+        {
+          "title": "Preocupación en Haití por filtraciones que alertarían a pandilleros (en espagnol)",
+          "site": "Relámpago Informativo",
+          "date": "4 déc. 2026",
+          "href": "https://www.relampagoinformativo.net/internacionales/2026/12/preocupacion-en-haiti-por-filtraciones-que-alertarian-a-pandilleros/",
+          "primary": false
+        },
+        {
+          "title": "Sécurité : la PNH assure le transport des troupes salvadoriennes vers la base Amiral Killick à Carrefour",
+          "site": "Le Nouvelliste",
+          "date": "2 déc. 2026",
+          "href": "https://www.lenouvelliste.com/article/274490/securite-la-pnh-assure-le-transport-des-troupes-salvadoriennes-vers-la-base-amiral-killick-a-carrefour",
+          "primary": false
+        },
+        {
+          "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs (en anglais)",
+          "site": "Al Jazeera",
+          "date": "4 déc. 2026",
+          "href": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs",
+          "primary": false
+        },
+        {
+          "title": "Reporte de situación – Haití (04/12/2026) (publication analysée, en espagnol)",
+          "site": "X (César Moreno)",
+          "date": "4 déc. 2026",
+          "href": "https://x.com/CesarMorenoOK1/status/2128891734906302861",
+          "primary": false
+        }
+      ],
+      "order": 0
+    },
+    {
       "slug": "300-soldats-salvadoriens-prennent-controle-marine-haitienne-killick",
       "title": "300 commandos salvadoriens auraient « pris le contrôle » de la Marine haïtienne à la base Amiral Killick",
       "claim": "« 300 comandos salvadoreños toman el control en la Marina Haitiana » : à partir du 2 décembre, un contingent de 300 militaires salvadoriens se déploierait dans la base navale Amiral Killick (Bizoton, Carrefour) pour y établir une présence navale fixe sur la baie de Port-au-Prince",
@@ -64,7 +113,7 @@
       "claim": "« Haití reabrió un importante hospital público en Puerto Príncipe después de que las tropas de El Salvador ayudaran a expulsar a las pandillas de la zona » (Haïti a rouvert un grand hôpital public après que les troupes du Salvador ont aidé à chasser les gangs); selon une autre version, l'Hôpital universitaire d'État « a rouvert ses portes après avoir été récupéré cette semaine » lors d'une opération conjointe de la force multinationale antigangs et de l'armée salvadorienne",
       "circulated": "X, du 2 au 3 déc. 2026, surtout en espagnol : plus de 51 000 vues pour Alerta News 24, environ 6 500 pour Diario El Salvador, et des reprises en français présentant la réouverture comme un « effet Bukele »",
       "verdict": "Trompeur",
-      "facts": "La réouverture est réelle mais partielle, et rien ne l'attribue à une opération salvadorienne. Selon Le Nouvelliste, l'Hôpital de l'Université d'État d'Haïti (HUEH), dit Hôpital général, fermé depuis le 29 février 2024 après des attaques de gangs, a repris progressivement ses activités le mercredi 2 décembre 2026, mais il « n'a pas encore réintégré son bâtiment habituel » : les consultations ont débuté dans les locaux de l'Hôpital militaire, en attendant que l'ancien site puisse de nouveau accueillir des patients. Seules les consultations externes ont repris; les urgences, les salles d'opération, la dialyse et plusieurs services spécialisés ne sont pas encore disponibles (Gazette Haïti, L'Observatoire). Le ministère de la Santé parle du « début de la reprise progressive des activités » et d'une « première phase ». La date du 2 décembre avait été annoncée dès le 25 novembre par le ministre de la Santé, Sinal Bertrand, lors d'un point de presse avec le directeur général de l'OMS (NAGO). Le premier ministre Alix Didier Fils-Aimé, présent avec le directeur général de la PNH, a présenté la reprise comme un retour des services de l'État au centre-ville (Gazette Haïti), et la police a annoncé un « premier dispositif de sécurité » autour de l'établissement (AFP). Ni le ministère de la Santé, ni la Primature, ni la PNH, ni la Force de répression des gangs (FRG) n'ont attribué cette réouverture à une opération menée « cette semaine » par les soldats salvadoriens. Le contexte sécuritaire a certes évolué : les forces de sécurité ont intensifié leurs opérations dans certaines zones du centre-ville (L'Observatoire), et quelque 2 500 soldats salvadoriens sont en Haïti depuis fin octobre, en dehors de la FRG (AFP). Mais l'hôpital n'a pas retrouvé ses locaux historiques, et le lien de cause à effet avancé dans ces publications n'est pas étayé.",
+      "facts": "La réouverture est réelle mais partielle, et rien ne l'attribue à une opération salvadorienne. Selon Le Nouvelliste, l'Hôpital de l'Université d'État d'Haïti (HUEH), dit Hôpital général, fermé depuis le 29 février 2024 après des attaques de gangs, a repris progressivement ses activités le mercredi 2 décembre 2026, mais il « n'a pas encore réintégré son bâtiment habituel » : les consultations ont débuté dans les locaux de l'Hôpital militaire, en attendant que l'ancien site puisse de nouveau accueillir des patients. Seules les consultations externes ont repris; les urgences, les salles d'opération, la dialyse et plusieurs services spécialisés ne sont pas encore disponibles (Gazette Haïti, L'Observatoire). Le ministère de la Santé parle du « début de la reprise progressive des activités » et d'une « première phase ». La date du 2 décembre avait été annoncée dès le 25 novembre par le ministre de la Santé, Sinal Bertrand, lors d'un point de presse avec le directeur général de l'OMS (NAGO). Le premier ministre Alix Didier Fils-Aimé, présent avec le directeur général de la PNH, a présenté la reprise comme un retour des services de l'État au centre-ville (Gazette Haïti), et la police a annoncé un « premier dispositif de sécurité » autour de l'établissement (AFP). Ni le ministère de la Santé, ni la Primature, ni la PNH, ni la Force de répression des gangs (FRG) n'ont attribué cette réouverture à une opération menée « cette semaine » par les soldats salvadoriens. Le contexte sécuritaire a certes évolué : les forces de sécurité ont intensifié leurs opérations dans certaines zones du centre-ville (L'Observatoire), et quelque 2 500 soldats salvadoriens sont en Haïti depuis fin octobre, en dehors de la FRG (AFP). Mais l'hôpital n'a pas retrouvé ses locaux historiques, et le lien de cause à effet avancé dans ces publications n'est pas étayé. Ajout 5 déc. : le 4 décembre, un compte X qui diffuse des « rapports de situation » en espagnol (plus de 55 000 vues) a affirmé l'inverse : la réouverture serait une « farce », le bâtiment principal serait « fermé et en ruines, sans un seul médecin ni infirmière », et les autorités n'auraient inauguré qu'« une annexe improvisée à côté de l'Hôpital militaire ». C'est en partie exact et en partie faux. L'HUEH n'a effectivement pas réintégré son bâtiment historique et les consultations se tiennent dans les locaux de l'Hôpital militaire, ce que Le Nouvelliste et la direction de l'hôpital avaient indiqué dès le 2 décembre. Mais des patients y sont bien reçus : selon L'Observatoire, des consultations en médecine interne, en orthopédie, en ORL, en dermatologie et en médecine générale, des examens de laboratoire, la radiologie et une pharmacie de base sont offerts, et la relance repose sur des médecins et des membres du personnel souvent mobilisés à titre volontaire, selon le directeur exécutif de l'HUEH, le Dr Lunick Santiague. L'anecdote d'une enseigne mal orthographiée qu'il aurait fallu repeindre n'a pas pu être vérifiée. Les deux récits opposés sont donc trompeurs : il s'agit d'une reprise réelle mais partielle, dans des locaux provisoires.",
       "date": "2026-12-03",
       "date_display": "3 décembre 2026",
       "date_precision": "day",
@@ -117,11 +166,18 @@
           "date": "2 déc. 2026",
           "href": "https://x.com/elsalvador/status/2128183855433895970",
           "primary": false
+        },
+        {
+          "title": "Reporte de situación – Haití (04/12/2026) (publication analysée, en espagnol)",
+          "site": "X (César Moreno)",
+          "date": "4 déc. 2026",
+          "href": "https://x.com/CesarMorenoOK1/status/2128891734906302861",
+          "primary": false
         }
       ],
       "order": 1,
-      "updated": "2026-12-03",
-      "updated_display": "3 décembre 2026"
+      "updated": "2026-12-05",
+      "updated_display": "5 décembre 2026"
     },
     {
       "slug": "soldats-erik-prince-task-force-base-frontiere-ouanaminthe",

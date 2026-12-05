@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 4 décembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 5 décembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -310,6 +310,21 @@
       "date": "3 déc. 2026",
       "sort": "2026-12-03",
       "event": "Nayib Bukele affirme sur X que la PNH, la Task Force, la Garde côtière haïtienne et les forces salvadoriennes ont mené la veille un assaut par la mer pour « prendre et sécuriser » la centrale électrique et le quartier général de la Garde côtière à Carrefour, et que « toutes les menaces » ont été neutralisées; il ajoute en créole « Nou fèk kòmanse » (« nous ne faisons que commencer »). Une reconstitution animée diffusée par Bukele montre les soldats traversant la baie en bateau, appuyés par deux hélicoptères; il ne donne aucun bilan humain (Reuters, Le Nouvelliste)"
+    },
+    {
+      "date": "3 déc. 2026",
+      "sort": "2026-12-03-b",
+      "event": "La FRG annonce avoir remis à la justice haïtienne 40 personnes soupçonnées d'appartenir à des gangs; avec le ministère de la Justice et de la Sécurité publique, elle co-organise un atelier réunissant policiers, procureurs et enquêteurs des départements du Centre, de l'Ouest et de l'Artibonite pour améliorer les procédures de remise des suspects, le partage d'informations et la coordination de la chaîne pénale (FRG sur X)"
+    },
+    {
+      "date": "4 déc. 2026",
+      "sort": "2026-12-04",
+      "event": "En visite dans l'Artibonite, le commandant adjoint de la FRG, le brigadier-général Elon Clarke, dénonce les méthodes d'intimidation des gangs (cercueils contenant des restes humains déposés sur les routes, barricades, tranchées) et affirme que des membres de gangs ont tenté d'échapper aux contrôles en se déguisant en femmes; la FRG dit avoir rétabli l'accès à près de 22 km de la route nationale 5, entre Carrefour Kanifis et Bassin Bleu, et démantelé six barrages de gangs (Le Reflet)"
+    },
+    {
+      "date": "4 déc. 2026",
+      "sort": "2026-12-04-b",
+      "event": "Un « rapport de situation » viral sur X (plus de 55 000 vues) affirme qu'une fuite a compromis l'opération de Carrefour et que le premier ministre « simule » une enquête interne; aucune source officielle ne confirme ni la fuite ni l'enquête, évoquées seulement au conditionnel par un site haïtien (verdict : non vérifié)"
     }
   ]
 }

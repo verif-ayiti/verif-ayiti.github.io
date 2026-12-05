@@ -1,6 +1,42 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 4 décembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 5 décembre 2026.",
   "links": [
+    {
+      "title": "La FRG remet 40 suspects à la justice haïtienne et co-organise un atelier avec le ministère de la Justice (en anglais)",
+      "site": "X (FRG/GSF)",
+      "date": "4 déc. 2026",
+      "href": "https://x.com/GSForceHaiti/status/2129012769269932480"
+    },
+    {
+      "title": "Artibonite : Elon Clarke décrit les méthodes de guerre psychologique utilisées par les groupes armés contre les soldats de la FRG",
+      "site": "Le Reflet",
+      "date": "déc. 2026",
+      "href": "https://www.lerefletht.com/post/artibonite-elon-clarke-d%C3%A9crit-les-m%C3%A9thodes-de-guerre-psychologique-utilis%C3%A9es-par-les-groupes-arm%C3%A9s"
+    },
+    {
+      "title": "Haïti-Salvador : des fuites présumées mettent le pouvoir d'Alix Fils-Aimé dans l'embarras",
+      "site": "Radar News",
+      "date": "4 déc. 2026",
+      "href": "https://radarnews-haiti.com/haiti-salvador-des-fuites-presumees-mettent-le-pouvoir-dalix-fils-aime-dans-lembarras/"
+    },
+    {
+      "title": "Preocupación en Haití por filtraciones que alertarían a pandilleros (en espagnol)",
+      "site": "Relámpago Informativo",
+      "date": "4 déc. 2026",
+      "href": "https://www.relampagoinformativo.net/internacionales/2026/12/preocupacion-en-haiti-por-filtraciones-que-alertarian-a-pandilleros/"
+    },
+    {
+      "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs (en anglais)",
+      "site": "Al Jazeera",
+      "date": "4 déc. 2026",
+      "href": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+    },
+    {
+      "title": "Hôpital général : le retour timide d'un symbole de la santé publique haïtienne",
+      "site": "L'Observatoire",
+      "date": "3 déc. 2026",
+      "href": "https://www.lobservatoire.info/hopital-general-le-retour-timide-dun-symbole-de-la-sante-publique-haitienne/"
+    },
     {
       "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs (en anglais)",
       "site": "Reuters",
