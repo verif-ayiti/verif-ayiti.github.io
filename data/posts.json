@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "slug": "base-krisla-entierement-detruite-confirmation-100",
+      "title": "La base de Krisla à Carrefour aurait été « entièrement détruite », « confirmation à 100 % »",
+      "claim": "« Confirmación al 100 % desde el terreno » : les forces déployées auraient « détruit entièrement » la base centrale de Christ-Roi Chéry, alias « Krisla », chef du gang Ti Bwa à Carrefour; Krisla aurait prévu d'infiltrer la base navale salvadorienne avec « plus de vingt femmes » pour capturer des soldats, et une « décision politique et exécutive » prévoirait la réouverture de la route Port-au-Prince–Jacmel pour le 1er janvier 2027",
+      "circulated": "X, le 6 déc. 2026, dans un nouveau « rapport de situation » en espagnol présenté comme « information réservée / sources sur le terrain » (plus de 4 000 vues et 20 partages en quelques heures), du même compte que les rapports déjà vérifiés ici",
+      "verdict": "Non vérifié",
+      "facts": "Une partie du message correspond à des faits rapportés : le 5 décembre 2026, la Police nationale d'Haïti (PNH) a annoncé avoir repris le contrôle de l'axe routier reliant Lamentin, à Carrefour, et démantelé plusieurs postes de péage et barricades, des travaux de déblayage se poursuivant (Télé Pluriel); le 3 décembre, elle avait déjà fait état d'une progression avec la Task Force dans la zone de Lamentin et appelé la population à éviter les zones d'affrontements (Juno7). En revanche, aucune source officielle ni aucun média vérifiable ne confirme la « destruction complète » de la base centrale de Krisla : au 6 décembre au matin, la PNH, la Force de répression des gangs (FRG) et la présidence salvadorienne n'avaient rien annoncé de tel, et le site Rezo Nòdwès, qui résume le rapport de situation de la veille, parle seulement de la « localisation d'une propriété » occupée par Krisla. Le prétendu plan d'infiltration de la base navale par « plus de vingt femmes » repose uniquement sur des « informations réservées » que l'auteur ne présente pas, et aucune annonce gouvernementale d'une réouverture de la route vers Jacmel pour le 1er janvier n'a été trouvée. Faute de confirmation officielle ou de reportage indépendant, ces affirmations restent non vérifiées.",
+      "date": "2026-12-06",
+      "date_display": "6 décembre 2026",
+      "date_precision": "day",
+      "sources": [
+        {
+          "title": "Actualité à la une du 5 décembre 2026 : la PNH annonce avoir repris le contrôle de l'axe routier reliant Lamentin, à Carrefour",
+          "site": "Télé Pluriel",
+          "date": "5 déc. 2026",
+          "href": "https://teleplurielhaiti.com/actualite-a-la-une-du-5-decembre-2026-la-police-nationale-dhaiti-annonce-avoir-repris-le-controle-de-laxe-routier-reliant-lamentin-a-carrefour/",
+          "primary": true
+        },
+        {
+          "title": "Carrefour : la PNH intensifie les patrouilles et appelle la population à éviter les zones d'affrontements",
+          "site": "Juno7",
+          "date": "déc. 2026",
+          "href": "https://www.juno7.ht/pnh-patrouilles-a-carrefour-prudence/",
+          "primary": false
+        },
+        {
+          "title": "Haïti – Offensive antigang du 5 décembre : un proche de Ti Lapli grièvement blessé, des arrestations dans l'Artibonite et le Pénitencier national en réaménagement",
+          "site": "Rezo Nòdwès",
+          "date": "5 déc. 2026",
+          "href": "https://rezonodwes.com/2026/12/haiti-offensive-antigang-du-5-decembre-un-proche-de-ti-lapli-grievement-blesse-des-arrestations-dans-lartibonite-et-le-penitencier-national-en-reamenagement/",
+          "primary": false
+        },
+        {
+          "title": "Reporte de situación – Haití (06/12/2026) (publication analysée, en espagnol)",
+          "site": "X (César Moreno)",
+          "date": "6 déc. 2026",
+          "href": "https://x.com/CesarMorenoOK1/status/2129538574957609075",
+          "primary": false
+        }
+      ],
+      "order": 0
+    },
+    {
       "slug": "fuite-operation-carrefour-enquete-interne-primature",
       "title": "Une « fuite » aurait compromis l'opération de Carrefour, et le premier ministre ne ferait que « simuler » une enquête interne",
       "claim": "« El Primer Ministro simula \"investigaciones internas\" mientras mantiene intacta a la cúpula » : selon des « sources internes », le premier ministre préparerait des enquêtes pour savoir s'il y a eu une fuite dans l'opération, une « brèche de sécurité » qui aurait mis en danger les soldats salvadoriens et « obligé à replanifier le débarquement » à la base navale; « le scandale occupe aujourd'hui tous les médias haïtiens »",

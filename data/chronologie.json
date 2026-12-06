@@ -1,5 +1,5 @@
 {
-  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 5 décembre 2026.",
+  "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 6 décembre 2026.",
   "events": [
     {
       "date": "Oct. 2023",
@@ -325,6 +325,16 @@
       "date": "4 déc. 2026",
       "sort": "2026-12-04-b",
       "event": "Un « rapport de situation » viral sur X (plus de 55 000 vues) affirme qu'une fuite a compromis l'opération de Carrefour et que le premier ministre « simule » une enquête interne; aucune source officielle ne confirme ni la fuite ni l'enquête, évoquées seulement au conditionnel par un site haïtien (verdict : non vérifié)"
+    },
+    {
+      "date": "5 déc. 2026",
+      "sort": "2026-12-05",
+      "event": "La PNH annonce avoir repris le contrôle de l'axe routier reliant Lamentin, à Carrefour, et démantelé plusieurs postes de péage et barricades (Télé Pluriel). Le vice-président salvadorien Félix Ulloa annonce que la République dominicaine a approuvé le don de cinq véhicules blindés, fabriqués à San Cristóbal, au contingent salvadorien en Haïti (Infobae)"
+    },
+    {
+      "date": "6 déc. 2026",
+      "sort": "2026-12-06",
+      "event": "Un nouveau « rapport de situation » viral sur X affirme, « confirmation à 100 % », que la base centrale du chef de gang Krisla à Carrefour a été entièrement détruite; aucune source officielle ne le confirme (verdict : non vérifié)"
     }
   ]
 }

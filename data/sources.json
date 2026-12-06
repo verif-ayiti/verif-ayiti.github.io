@@ -1,5 +1,5 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 5 décembre 2026.",
+  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 6 décembre 2026.",
   "links": [
     {
       "title": "La FRG remet 40 suspects à la justice haïtienne et co-organise un atelier avec le ministère de la Justice (en anglais)",
@@ -1092,6 +1092,30 @@
       "site": "Gazette Haïti",
       "date": "2 déc. 2026",
       "href": "https://www.gazettehaiti.com/node/14624"
+    },
+    {
+      "title": "Actualité à la une du 5 décembre 2026 : la PNH annonce avoir repris le contrôle de l'axe routier reliant Lamentin, à Carrefour",
+      "site": "Télé Pluriel",
+      "date": "5 déc. 2026",
+      "href": "https://teleplurielhaiti.com/actualite-a-la-une-du-5-decembre-2026-la-police-nationale-dhaiti-annonce-avoir-repris-le-controle-de-laxe-routier-reliant-lamentin-a-carrefour/"
+    },
+    {
+      "title": "Carrefour : la PNH intensifie les patrouilles et appelle la population à éviter les zones d'affrontements",
+      "site": "Juno7",
+      "date": "déc. 2026",
+      "href": "https://www.juno7.ht/pnh-patrouilles-a-carrefour-prudence/"
+    },
+    {
+      "title": "Haïti – Offensive antigang du 5 décembre : un proche de Ti Lapli grièvement blessé, des arrestations dans l'Artibonite et le Pénitencier national en réaménagement",
+      "site": "Rezo Nòdwès",
+      "date": "5 déc. 2026",
+      "href": "https://rezonodwes.com/2026/12/haiti-offensive-antigang-du-5-decembre-un-proche-de-ti-lapli-grievement-blesse-des-arrestations-dans-lartibonite-et-le-penitencier-national-en-reamenagement/"
+    },
+    {
+      "title": "República Dominicana donará cinco vehículos blindados al contingente salvadoreño en Haití (en espagnol)",
+      "site": "Infobae",
+      "date": "6 déc. 2026",
+      "href": "https://www.infobae.com/el-salvador/2026/12/06/republica-dominicana-donara-cinco-vehiculos-blindados-al-contingente-salvadoreno-en-haiti-afirmo-felix-ulloa/"
     }
   ]
 }

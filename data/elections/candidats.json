@@ -1,12 +1,12 @@
 {
- "snapshot_utc": "2026-12-05T13:20:41Z",
- "snapshot_display": "5 décembre 2026 à 8 h 20 (heure d'Haïti, UTC−5)",
- "snapshot_note": "Relevé effectué après la clôture des inscriptions en ligne pour la présidentielle, le Sénat et la députation (15 novembre 2026 à minuit). Dans sa note de presse CEP/DC/096-2526 du 16 novembre 2026, le CEP a annoncé 33 candidats à la présidence, 535 au Sénat et 1 855 à la députation. Par sa note de presse CEP/DC/107-2526 du 30 novembre 2026, le CEP a prorogé jusqu'au 10 décembre 2026 le délai de dépôt des pièces pour ces candidats (il expirait le 30 novembre), et indique que les candidats aux collectivités territoriales (maire, CASEC, ASEC) ont jusqu'au 30 décembre 2026 pour finaliser leur inscription en ligne et déposer leurs pièces auprès des Bureaux électoraux communaux (BEC) : les chiffres de ces trois postes continuent donc d'augmenter. Par sa note de presse CEP/DC/109/26-27 du 1er décembre 2026, le CEP a réaménagé les échéances suivantes : la liste préliminaire des candidats à la présidence, au Sénat et à la députation sera affichée le 26 décembre 2026 (au lieu du 15 décembre) et la liste définitive publiée le 18 janvier 2027 (au lieu du 11 janvier); le premier tour reste fixé au 18 juillet 2027. Les chiffres du tableau sont préliminaires. Le 5 décembre, le tableau du CEP indique toujours 33 inscriptions à la présidence (30 hommes, 3 femmes), mais la liste nominative n'a pas pu être consultée ce jour-là (accès à l'API des candidats refusé); la liste ci-dessous est donc celle renvoyée par le CEP le 4 décembre (33 inscriptions, identique aux relevés du 24 novembre et des 1er, 2 et 3 décembre).",
+ "snapshot_utc": "2026-12-06T13:14:23Z",
+ "snapshot_display": "6 décembre 2026 à 8 h 14 (heure d'Haïti, UTC−5)",
+ "snapshot_note": "Relevé effectué après la clôture des inscriptions en ligne pour la présidentielle, le Sénat et la députation (15 novembre 2026 à minuit). Dans sa note de presse CEP/DC/096-2526 du 16 novembre 2026, le CEP a annoncé 33 candidats à la présidence, 535 au Sénat et 1 855 à la députation. Par sa note de presse CEP/DC/107-2526 du 30 novembre 2026, le CEP a prorogé jusqu'au 10 décembre 2026 le délai de dépôt des pièces pour ces candidats (il expirait le 30 novembre), et indique que les candidats aux collectivités territoriales (maire, CASEC, ASEC) ont jusqu'au 30 décembre 2026 pour finaliser leur inscription en ligne et déposer leurs pièces auprès des Bureaux électoraux communaux (BEC) : les chiffres de ces trois postes continuent donc d'augmenter. Par sa note de presse CEP/DC/109/26-27 du 1er décembre 2026, le CEP a réaménagé les échéances suivantes : la liste préliminaire des candidats à la présidence, au Sénat et à la députation sera affichée le 26 décembre 2026 (au lieu du 15 décembre) et la liste définitive publiée le 18 janvier 2027 (au lieu du 11 janvier); le premier tour reste fixé au 18 juillet 2027. Les chiffres du tableau sont préliminaires. Les 5 et 6 décembre, le tableau du CEP indique toujours 33 inscriptions à la présidence (30 hommes, 3 femmes), mais la liste nominative n'a pas pu être consultée ces jours-là (accès à l'API des candidats refusé); la liste ci-dessous est donc celle renvoyée par le CEP le 4 décembre (33 inscriptions, identique aux relevés du 24 novembre et des 1er, 2 et 3 décembre).",
  "source_tableau": "https://tableau.cephaiti.ht/",
  "source_api": "https://tableau.cephaiti.ht/api/tableau/candidats?poste=Président",
  "avis_cep": "Les données affichées sont dynamiques et strictement préliminaires. La liste officielle et définitive des candidats sera publiée par le CEP uniquement après le processus de vérification et de validation des dossiers.",
  "statut_affiche": "Inscrit en ligne (non validé par le CEP)",
- "total_tableau": 21727,
+ "total_tableau": 21978,
  "postes": [
   {
    "poste": "Président",
@@ -28,21 +28,21 @@
   },
   {
    "poste": "Maire",
-   "inscrits": 4337,
-   "hommes": 2760,
-   "femmes": 1577
+   "inscrits": 4385,
+   "hommes": 2784,
+   "femmes": 1601
   },
   {
    "poste": "CASEC",
-   "inscrits": 7898,
-   "hommes": 5173,
-   "femmes": 2725
+   "inscrits": 8017,
+   "hommes": 5246,
+   "femmes": 2771
   },
   {
    "poste": "ASEC",
-   "inscrits": 7070,
-   "hommes": 4198,
-   "femmes": 2872
+   "inscrits": 7154,
+   "hommes": 4247,
+   "femmes": 2907
   }
  ],
  "president": [
