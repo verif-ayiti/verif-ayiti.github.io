@@ -1,1121 +1,1145 @@
 {
-  "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 6 décembre 2026.",
-  "links": [
-    {
-      "title": "La FRG remet 40 suspects à la justice haïtienne et co-organise un atelier avec le ministère de la Justice (en anglais)",
-      "site": "X (FRG/GSF)",
-      "date": "4 déc. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2129012769269932480"
-    },
-    {
-      "title": "Artibonite : Elon Clarke décrit les méthodes de guerre psychologique utilisées par les groupes armés contre les soldats de la FRG",
-      "site": "Le Reflet",
-      "date": "déc. 2026",
-      "href": "https://www.lerefletht.com/post/artibonite-elon-clarke-d%C3%A9crit-les-m%C3%A9thodes-de-guerre-psychologique-utilis%C3%A9es-par-les-groupes-arm%C3%A9s"
-    },
-    {
-      "title": "Haïti-Salvador : des fuites présumées mettent le pouvoir d'Alix Fils-Aimé dans l'embarras",
-      "site": "Radar News",
-      "date": "4 déc. 2026",
-      "href": "https://radarnews-haiti.com/haiti-salvador-des-fuites-presumees-mettent-le-pouvoir-dalix-fils-aime-dans-lembarras/"
-    },
-    {
-      "title": "Preocupación en Haití por filtraciones que alertarían a pandilleros (en espagnol)",
-      "site": "Relámpago Informativo",
-      "date": "4 déc. 2026",
-      "href": "https://www.relampagoinformativo.net/internacionales/2026/12/preocupacion-en-haiti-por-filtraciones-que-alertarian-a-pandilleros/"
-    },
-    {
-      "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs (en anglais)",
-      "site": "Al Jazeera",
-      "date": "4 déc. 2026",
-      "href": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
-    },
-    {
-      "title": "Hôpital général : le retour timide d'un symbole de la santé publique haïtienne",
-      "site": "L'Observatoire",
-      "date": "3 déc. 2026",
-      "href": "https://www.lobservatoire.info/hopital-general-le-retour-timide-dun-symbole-de-la-sante-publique-haitienne/"
-    },
-    {
-      "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs (en anglais)",
-      "site": "Reuters",
-      "date": "3 déc. 2026",
-      "href": "https://www.reuters.com/5f374b32b07b/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/"
-    },
-    {
-      "title": "Nayib Bukele promet de sévir contre les criminels à Carrefour",
-      "site": "Le Nouvelliste",
-      "date": "3 déc. 2026",
-      "href": "https://lenouvelliste.com/article/274543/nayib-bukele-promet-de-sevir-contre-les-criminels-a-carrefour"
-    },
-    {
-      "title": "Haïti : l'armée reprend le contrôle du pénitencier national",
-      "site": "La 1ère (AFP)",
-      "date": "4 déc. 2026",
-      "href": "https://la1ere.franceinfo.fr/haiti-l-armee-reprend-le-controle-du-penitencier-national-1764317.html"
-    },
-    {
-      "title": "Les FAd'H prennent le contrôle du Pénitencier national et y installent un poste avancé",
-      "site": "NAGO News",
-      "date": "3 déc. 2026",
-      "href": "https://news.nago.tv/les-fadh-prennent-le-controle-du-penitencier-national-et-y-installent-un-poste-avance"
-    },
-    {
-      "title": "Un chien robot armé envoyé au combat contre les gangs (en anglais)",
-      "site": "The Telegraph",
-      "date": "3 déc. 2026",
-      "href": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/"
-    },
-    {
-      "title": "Des chiens robots armés déployés aux côtés des troupes salvadoriennes contre les gangs en Haïti (en anglais)",
-      "site": "Fox News",
-      "date": "30 nov. 2026",
-      "href": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti"
-    },
-    {
-      "title": "Contrat pour sécuriser la frontière : début des « opérations tests »",
-      "site": "Le Nouvelliste",
-      "date": "1er déc. 2026",
-      "href": "https://lenouvelliste.com/article/274461/contrat-pour-securiser-la-frontiere-debut-des-operations-tests"
-    },
-    {
-      "title": "Haïti : nouvelle opération de la police dans l'un des bastions des gangs à Port-au-Prince",
-      "site": "RFI",
-      "date": "1er déc. 2026",
-      "href": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-ha%C3%AFti-nouvelle-op%C3%A9ration-de-la-police-dans-l-un-des-bastions-des-gangs-%C3%A0-port-au-prince"
-    },
-    {
-      "title": "Haiti's security forces raid notorious gang stronghold (en anglais)",
-      "site": "BBC News",
-      "date": "1er déc. 2026",
-      "href": "https://www.bbc.com/news/articles/cm3eg0j8v9xzo"
-    },
-    {
-      "title": "Erik Prince en Haïti : la sécurité à vendre ?",
-      "site": "Nancy Roc (Substack)",
-      "date": "20 nov. 2026",
-      "href": "https://nancyroc.substack.com/p/erik-prince-en-haiti-la-securite"
-    },
-    {
-      "title": "Haití entrega a empresas extranjeras vigilancia fronteriza; ONU advierte (en espagnol)",
-      "site": "10Noticias (République dominicaine)",
-      "date": "30 oct. 2026",
-      "href": "https://www.10noticias.com.do/destacadas/haiti-entrega-a-empresas-extranjeras-vigilancia-fronteriza-onu-advierte-2/"
-    },
-    {
-      "title": "Publication de Nayib Bukele sur la relève de 96 militaires en Haïti (en espagnol)",
-      "site": "X (@nayibbukele)",
-      "date": "30 nov. 2026",
-      "href": "https://x.com/nayibbukele/status/2127509378894844008"
-    },
-    {
-      "title": "Bukele afirma que la misión militar en Haití es voluntaria y que se relevaron 96 soldados (en espagnol)",
-      "site": "EFE",
-      "date": "30 nov. 2026",
-      "href": "https://efe.com/mundo/2026-11-30/bukele-mision-militar-el-salvador-haiti/"
-    },
-    {
-      "title": "El Salvador releva a 96 militares de misión para rescatar a cuatro técnicos desaparecidos en Haití (en espagnol)",
-      "site": "AP",
-      "date": "30 nov. 2026",
-      "href": "https://apnews.com/article/el-salvador-haiti-militares-relevos-pandillas-3f4530a11e1839573006ba4e89ac29c3"
-    },
-    {
-      "title": "Communiqué : Forces armées d'Haïti, 665 nouveaux soldats gradués",
-      "site": "X (Primature)",
-      "date": "30 nov. 2026",
-      "href": "https://x.com/PrimatureHT/status/2127497459987325258"
-    },
-    {
-      "title": "Daniela Kroslak (UNSOH) salue la réouverture du boulevard du 15 Octobre",
-      "site": "X (UNSOH)",
-      "date": "30 nov. 2026",
-      "href": "https://x.com/UNSOHaiti/status/2127520697551364559"
-    },
-    {
-      "title": "El Salvador's Bukele exports gang fight to Haiti to popular acclaim, concern (en anglais)",
-      "site": "Washington Post",
-      "date": "29 nov. 2026",
-      "href": "https://www.washingtonpost.com/world/2026/11/29/el-salvadors-bukele-exports-gang-fight-haiti-popular-acclaim-concern/"
-    },
-    {
-      "title": "Washington Post reports tensions between Salvadoran troops and the anti-gang force (en anglais)",
-      "site": "Le Soulouquois",
-      "date": "29 nov. 2026",
-      "href": "https://lesoulouquois.com/wapo-salvadoran-troops-frg-tensions/"
-    },
-    {
-      "title": "Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes",
-      "site": "franceinfo",
-      "date": "29 nov. 2026",
-      "href": "https://www.franceinfo.fr/monde/ameriques/le-president-salvadorien-nayib-bukele-met-de-nouveau-en-garde-les-gangs-haitiens-et-leur-demande-de-deposer-les-armes_8306046.html"
-    },
-    {
-      "title": "Bukele threatens Haitian gang members if they do not surrender (en anglais)",
-      "site": "Al Jazeera",
-      "date": "29 nov. 2026",
-      "href": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
-    },
-    {
-      "title": "Opération de la Task Force et de la PNH dans le fief de Ti Lapli à Maranatha",
-      "site": "Le Quotidien 509",
-      "date": "30 nov. 2026",
-      "href": "https://lequotidien509.com/operation-de-la-task-force-et-de-la-pnh-dans-le-fief-de-ti-lapli-a-maranatha/"
-    },
-    {
-      "title": "JCF probing claims of armed Haitian gang members in St Thomas, warns against sharing unverified information (en anglais)",
-      "site": "Jamaica Gleaner",
-      "date": "25 nov. 2026",
-      "href": "https://jamaica-gleaner.com/article/news/20261125/jcf-probing-claims-armed-haitian-gang-members-st-thomas-warns-against-sharing"
-    },
-    {
-      "title": "JCF probing reports of Haitian gang members in St Thomas, Old Harbour (en anglais)",
-      "site": "Jamaica Observer",
-      "date": "25 nov. 2026",
-      "href": "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
-    },
-    {
-      "title": "'We can't intercept them all' - Chang warns of Haitian gangsters eyeing Jamaica with gaps in coastal security (en anglais)",
-      "site": "Jamaica Gleaner",
-      "date": "28 nov. 2026",
-      "href": "https://jamaica-gleaner.com/article/news/20261128/we-cant-intercept-them-all-chang-warns-haitian-gangsters-eyeing-jamaica-gaps"
-    },
-    {
-      "title": "Jamaïque : la police n'a pas retrouvé « Barbecue »; le ministre de la Sécurité prend les signalements au sérieux",
-      "site": "Rezo Nòdwès",
-      "date": "28 nov. 2026",
-      "href": "https://rezonodwes.com/2026/11/jamaique-la-police-na-pas-retrouve-barbecue-le-ministre-de-la-securite-prend-les-signalements-au-serieux/"
-    },
-    {
-      "title": "Circula en redes sociales información no confirmada sobre huida de Barbecue hacia Jamaica (en espagnol)",
-      "site": "Proceso (République dominicaine)",
-      "date": "28 nov. 2026",
-      "href": "https://proceso.com.do/2026/11/28/circula-en-redes-sociales-informacion-no-confirmada-sobre-huida-de-barbecue-hacia-jamaica/"
-    },
-    {
-      "title": "Las tropas salvadoreñas permanecerán en Haití hasta octubre de 2027 bajo el mando del Gobierno haitiano (en espagnol)",
-      "site": "Infobae",
-      "date": "26 nov. 2026",
-      "href": "https://www.infobae.com/el-salvador/2026/11/26/las-tropas-salvadorenas-permaneceran-en-haiti-hasta-octubre-de-2027-bajo-el-mando-del-gobierno-haitiano/"
-    },
-    {
-      "title": "Un video de pandilleros capturados por militares salvadoreños en Haití fue creado con IA (en espagnol)",
-      "site": "AFP Factual",
-      "date": "23 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D8DM7KE"
-    },
-    {
-      "title": "Le Gouvernement reçoit dix véhicules blindés du BANUH au profit de la FRG (communiqué)",
-      "site": "Primature (X)",
-      "date": "23 nov. 2026",
-      "href": "https://x.com/PrimatureHT/status/2124995789395030505"
-    },
-    {
-      "title": "Le gouvernement reçoit dix véhicules blindés de l'ONU pour la Force de répression des gangs",
-      "site": "NAGO News",
-      "date": "23 nov. 2026",
-      "href": "https://news.nago.tv/le-gouvernement-recoit-dix-vehicules-blindes-de-l-onu-pour-la-frg"
-    },
-    {
-      "title": "Bilan des opérations de la FRG au nord de Gros-Morne (Pandou) (en anglais)",
-      "site": "Force de répression des gangs (X)",
-      "date": "23 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2124982363612451181"
-    },
-    {
-      "title": "La FRG poursuit son offensive à Port-au-Prince et à Gros-Morne",
-      "site": "Le Nouvelliste",
-      "date": "23 nov. 2026",
-      "href": "https://beta.lenouvelliste.com/article/274189/a"
-    },
-    {
-      "title": "Bukele envía vehículos blindados a Haití (en espagnol)",
-      "site": "Diario El Salvador",
-      "date": "23 nov. 2026",
-      "href": "https://diarioelsalvador.com/depais/bukele-envia-vehiculos-blindados-a-haiti/879388"
-    },
-    {
-      "title": "Fuerza de Supresión de Pandillas lanza 3 operativos en Haití (EFE) (en espagnol)",
-      "site": "Hoy",
-      "date": "23 nov. 2026",
-      "href": "https://hoy.com.do/el-mundo/fuerza-supresion-pandillas-lanza-3-operativos-haiti_1109521.html"
-    },
-    {
-      "title": "Les gangs exhibent un drone présenté comme « kamikaze » intercepté à Croix-des-Bouquets",
-      "site": "El Día",
-      "date": "18 nov. 2026",
-      "href": "https://eldia.com.do/haitianos-celebran-supuesta-interceptacion-de-dron-kamikaze-y-piden-paz-en-territorio-de-los-400-mawozo/"
-    },
-    {
-      "title": "« Ce n'est pas un drone salvadorien » : les révélations de César Moreno embarrassent les gangs",
-      "site": "L'Observatoire",
-      "date": "22 nov. 2026",
-      "href": "https://www.lobservatoire.info/ce-nest-pas-un-drone-salvadorien-les-revelations-de-cesar-moreno-embarrassent-les-gangs/"
-    },
-    {
-      "title": "Fil d'analyse du drone (modèle agricole Hylio ARES/HYL-150 modifié, exploitant inconnu) (en anglais)",
-      "site": "Pernicious Propaganda (X)",
-      "date": "22 nov. 2026",
-      "href": "https://x.com/natsecboogie/status/2124651064305570094"
-    },
-    {
-      "title": "Hommage aux trois militaires morts; essais de drones portant des grenades au Salvador (en espagnol)",
-      "site": "Nayib Bukele (X)",
-      "date": "22 nov. 2026",
-      "href": "https://x.com/nayibbukele/status/2124679341732941992"
-    },
-    {
-      "title": "Haiti: Drone Strikes Put Residents at Risk (en anglais)",
-      "site": "Human Rights Watch",
-      "date": "10 mars 2026",
-      "href": "https://www.hrw.org/news/2026/03/10/haiti-drone-strikes-put-residents-at-risk"
-    },
-    {
-      "title": "Opérations simultanées de la FRG à Cité Soleil, Tabarre et au nord de Gros-Morne",
-      "site": "Force de répression des gangs (X)",
-      "date": "22 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2124616662641188876"
-    },
-    {
-      "title": "Au moins six présumés membres de gangs tués près du pont Marassa (Tabarre)",
-      "site": "Force de répression des gangs (X)",
-      "date": "22 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2124661464510148763"
-    },
-    {
-      "title": "Visite du premier ministre à la base des soldats salvadoriens (en créole)",
-      "site": "Alix Didier Fils-Aimé (X)",
-      "date": "22 nov. 2026",
-      "href": "https://x.com/citoyendidier/status/2124669727792386097"
-    },
-    {
-      "title": "Fonds d'un million de dollars pour les familles des trois militaires morts (en espagnol)",
-      "site": "Nayib Bukele (X)",
-      "date": "22 nov. 2026",
-      "href": "https://x.com/nayibbukele/status/2124679446368043240"
-    },
-    {
-      "title": "Fuerza antipandillas lanza operaciones en Haití contra bandas armadas (EFE)",
-      "site": "Diario Libre",
-      "date": "22 nov. 2026",
-      "href": "https://www.diariolibre.com/mundo/haiti/2026/11/22/fuerza-antipandillas-lanza-operaciones-en-haiti-contra-bandas-armadas/3728489"
-    },
-    {
-      "title": "Violences à Saut-d'eau : de nouvelles images choc circulent, des témoignages font état d'exactions contre des civils",
-      "site": "Alternance Media",
-      "date": "21 nov. 2026",
-      "href": "https://alternance-media.com/police-justice/violences-a-saut-deau-de-nouvelles-images-choc-circulent-des-temoignages-font-etat-dexactions-contre-des-civils/"
-    },
-    {
-      "title": "Un enfant de 8 ans aurait été décapité, selon des témoignages",
-      "site": "Leboninfos",
-      "date": "21 nov. 2026",
-      "href": "https://leboninfos.eu/enfant-decapite-saut-deau-haiti/"
-    },
-    {
-      "title": "Rapport sur la chute de Mirebalais et de Saut-d'Eau (en anglais)",
-      "site": "RNDDH",
-      "date": "11 avr. 2025",
-      "href": "https://web.rnddh.org/wp-content/uploads/2025/04/3-Rap.Chute-Mirebalais-et-Saut-d_eau.ENG_.11Avr2025.pdf"
-    },
-    {
-      "title": "Las pandillas haitianas vengan el apoyo a Bukele con el asesinato de al menos 10 personas en Puerto Príncipe",
-      "site": "El País",
-      "date": "17 nov. 2026",
-      "href": "https://elpais.com/america/2026-11-17/las-pandillas-haitianas-vengan-el-apoyo-a-bukele-con-el-asesinato-de-al-menos-10-personas-en-puerto-principe.html"
-    },
-    {
-      "title": "Annonce de la détonation dans un campement en Haïti (2 morts, 2 blessés)",
-      "site": "Force armée du Salvador (X)",
-      "date": "20 nov. 2026",
-      "href": "https://x.com/FUERZARMADASV/status/2123840742472704297"
-    },
-    {
-      "title": "Mise à jour : un troisième militaire meurt en République dominicaine",
-      "site": "Force armée du Salvador (X)",
-      "date": "20 nov. 2026",
-      "href": "https://x.com/FUERZARMADASV/status/2123960254153019559"
-    },
-    {
-      "title": "Condoléances aux familles des militaires salvadoriens",
-      "site": "Force de répression des gangs (X)",
-      "date": "20 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2123936393667735661"
-    },
-    {
-      "title": "Nouvelle base au nord de l'aéroport, sur la RN1",
-      "site": "Force de répression des gangs (X)",
-      "date": "19 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2123568237111619879"
-    },
-    {
-      "title": "Two Salvadoran soldiers killed, two hurt in Haiti explosion",
-      "site": "Miami Herald",
-      "date": "20 nov. 2026",
-      "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318180232.html"
-    },
-    {
-      "title": "Three Salvadoran soldiers killed in Haiti while handling explosives",
-      "site": "Al Jazeera / AP",
-      "date": "21 nov. 2026",
-      "href": "https://www.aljazeera.com/news/2026/11/20/two-salvadoran-soldiers-killed-in-haiti-while-handling-explosives"
-    },
-    {
-      "title": "Deux militaires salvadoriens périssent dans une explosion, deux autres blessés",
-      "site": "Le Nouvelliste",
-      "date": "20 nov. 2026",
-      "href": "https://lenouvelliste.com/article/274115/deux-militaires-salvadoriens-perissent-dans-une-explosion-deux-autres-blesses"
-    },
-    {
-      "title": "Haití acuerda construir tres cárceles con empresas salvadoreñas tras visita al Cecot",
-      "site": "Diario Libre / EFE",
-      "date": "20 nov. 2026",
-      "href": "https://www.diariolibre.com/mundo/america-latina/2026/11/20/haiti-acuerda-construir-tres-carceles-con-empresas-salvadorenas/3727303"
-    },
-    {
-      "title": "Video de reparto de agua en Costa de Marfil se vincula falsamente al despliegue militar en Haití",
-      "site": "AFP Factual",
-      "date": "20 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D87L39E"
-    },
-    {
-      "title": "Ley especial transitoria para la participación de la Fuerza Armada de El Salvador en la Fuerza de Supresión de Pandillas (GSF) en Haití (décret n° 679)",
-      "site": "Centre de documentation judiciaire (jurisprudencia.gob.sv)",
-      "date": "émis le 29 sept. 2026, publié le 30 sept. 2026",
-      "href": "https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&cesta=0&data=DocumentosBoveda%2FD%2F2%2F2020-2029%2F2026%2F09%2F116CCC.PDF&fecha=30%2F09%2F2026&number=1141964&numero=LEY%3DESPECIAL%3DTRANSITORIA%3DPARA%3DLA%3DPARTICIPACION%3DDE%3DLA%3DFUERZA%3DARMADA%3DDE%3DEL%3DSALVADOR%3DEN%3DLA%3DFUERZA%3DDE%3DSUPRESION%3DDE%3DPANDILLAS%3D%28GSP%29%3DEN%3DHAITI&singlePage=false%27"
-    },
-    {
-      "title": "Congreso salvadoreño autoriza que militares participen en fuerza antipandillas en Haití",
-      "site": "AP",
-      "date": "29 sept. 2026",
-      "href": "https://apnews.com/article/el-salvador-haiti-fuerza-antipandillas-ee5f88b1a70b56ea1f8235fb10bd3d46"
-    },
-    {
-      "title": "Vigente ley que autoriza participación militar en fuerza antipandillas de Haití",
-      "site": "El Mundo (Salvador)",
-      "date": "16 oct. 2026",
-      "href": "https://diario.elmundo.sv/politica/vigente-ley-que-autoriza-participacion-militar-en-fuerza-antipandillas-de-haiti"
-    },
-    {
-      "title": "Haiti police operation kills 34 suspected gang members in capital",
-      "site": "Reuters (ThePrint)",
-      "date": "19 nov. 2026",
-      "href": "https://theprint.in/world/haiti-police-operation-kills-34-suspected-gang-members-in-capital/3103758/"
-    },
-    {
-      "title": "Martissant : 34 présumés bandits tués lors d'une opération de la PNH",
-      "site": "Le Nouvelliste",
-      "date": "19 nov. 2026",
-      "href": "https://lenouvelliste.com/article/274052/martissant-34-presumes-bandits-tues-lors-dune-operation-de-la-pnh"
-    },
-    {
-      "title": "Heavy fighting erupts in Haiti as armed forces fight gangs to regain control of key corridor",
-      "site": "AP",
-      "date": "19 nov. 2026",
-      "href": "https://apnews.com/article/haiti-martissant-police-el-salvador-pnh-gangs-69cedb174f2b429b2ca0e9d5dadd4acb"
-    },
-    {
-      "title": "La police d'Haïti dit avoir tué 34 membres de gang à Port-au-Prince",
-      "site": "France 24 / AFP",
-      "date": "19 nov. 2026",
-      "href": "https://www.france24.com/fr/am%C3%A9riques/20261119-haiti-police-tue-34-membres-gang-port-au-prince-ti-lapli"
-    },
-    {
-      "title": "El Salvador's president confirms and celebrates attack on home of key Haitian gang leader",
-      "site": "AP (NBC News)",
-      "date": "18 nov. 2026",
-      "href": "https://www.nbcnews.com/world/haiti/el-salvadors-president-confirms-celebrates-attack-home-key-haitian-gan-rcna610142"
-    },
-    {
-      "title": "À Haïti, des troupes salvadoriennes détruisent le domicile d'un chef de gang",
-      "site": "Le Temps / AFP",
-      "date": "18 nov. 2026",
-      "href": "https://www.letemps.ch/monde/ameriques/a-haiti-des-troupes-salvadoriennes-detruisent-le-domicile-d-un-chef-de-gang"
-    },
-    {
-      "title": "Le Salvador détruit la luxueuse résidence du chef de gang de Canaan, Jeff Larose",
-      "site": "HaïtiLibre",
-      "date": "18 nov. 2026",
-      "href": "https://www.haitilibre.com/article-48926-haiti-flash-le-salvador-detruit-la-luxueuse-residence-du-puissant-chef-terroriste-de-canaan-jeff-larose.html"
-    },
-    {
-      "title": "Qui peut se présenter à la présidence d'Haïti ?",
-      "site": "The Haitian Times",
-      "date": "7 août 2026",
-      "href": "https://haitiantimes.com/fr/2026/08/07/Qui-peut-%C3%AAtre-pr%C3%A9sident-d%27Ha%C3%AFti-/"
-    },
-    {
-      "title": "Comprendre le statut de résident permanent",
-      "site": "Gouvernement du Canada (IRCC)",
-      "date": "consulté le 19 nov. 2026",
-      "href": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/residents-permanents/statut.html"
-    },
-    {
-      "title": "« Merci Bukele » : habitants et gouvernement demandent au Salvador de continuer à aider Haïti",
-      "site": "France 24 / AFP",
-      "date": "18 nov. 2026",
-      "href": "https://www.france24.com/fr/am%C3%A9riques/20261118-haiti-manifestation-soutien-soldats-salvador-nayib-bukele-gangs"
-    },
-    {
-      "title": "Haïti : le Conseil des ministres entérine l'accord de coopération avec le Salvador",
-      "site": "RHINEWS",
-      "date": "17 nov. 2026",
-      "href": "https://www.rhinews.com/politique/haiti-le-conseil-des-ministres-enterine-laccord-de-cooperation-avec-le-salvador/"
-    },
-    {
-      "title": "Haïti approuve un accord de coopération bilatérale avec le Salvador (texte non divulgué)",
-      "site": "Infobae",
-      "date": "18 nov. 2026",
-      "href": "https://www.infobae.com/el-salvador/2026/11/18/haiti-aprueba-acuerdo-de-cooperacion-bilateral-con-el-salvador-en-medio-de-despliegue-militar-contra-pandillas/"
-    },
-    {
-      "title": "Note de presse CEP/DC/096-2526 : clôture de l'enregistrement en ligne des candidats",
-      "site": "CEP sur X",
-      "date": "17 nov. 2026",
-      "href": "https://x.com/cep_haiti/status/2122654572565148032"
-    },
-    {
-      "title": "Le Salvador se retirera d'Haïti une fois les aviateurs retrouvés, selon un ministre",
-      "site": "AFP (Jamaica Observer)",
-      "date": "16 nov. 2026",
-      "href": "https://www.jamaicaobserver.com/2026/11/16/el-salvador-withdraw-haiti-airmen-rescued-says-minister/"
-    },
-    {
-      "title": "Haïti salue le déploiement des troupes salvadoriennes avant des pourparlers avec Bukele",
-      "site": "Reuters (El Nuevo Herald)",
-      "date": "16 nov. 2026",
-      "href": "https://www.elnuevoherald.com/noticias/estados-unidos/article318107220.html"
-    },
-    {
-      "title": "Salvador : Patrick Pélissier participe à la Conférence internationale sur l'État et la démocratie",
-      "site": "Le Nouvelliste",
-      "date": "16 nov. 2026",
-      "href": "https://lenouvelliste.com/article/273939/salvador-patrick-pelissier-participe-a-la-conference-internationale-sur-letat-et-la-democratie"
-    },
-    {
-      "title": "Haïti – Salvador : un accord bilatéral existe, Bukele refuse de le publier",
-      "site": "Le Quotidien 509",
-      "date": "16 nov. 2026",
-      "href": "https://lequotidien509.com/haiti-salvador-un-accord-bilateral-existe-bukele-refuse-de-le-publier-fils-aime-renouvelle-son-soutien-aux-forces-salvadoriennes/"
-    },
-    {
-      "title": "Le Salvador écarte la publication de l'accord militaire pour opérer en Haïti",
-      "site": "Prensa Latina",
-      "date": "16 nov. 2026",
-      "href": "https://www.prensa-latina.cu/2026/11/16/el-salvador-descarta-divulgar-acuerdo-militar-para-operar-en-haiti/"
-    },
-    {
-      "title": "Haïti : cinq membres présumés de gang tués dans une opération internationale",
-      "site": "La DH (AP)",
-      "date": "16 nov. 2026",
-      "href": "https://www.dhnet.be/actu/monde/2026/11/16/haiti-cinq-membres-presumes-de-gang-tues-dans-une-operation-internationale-LOV6G2AV7RCJXMCQJSLXOPCCPY/"
-    },
-    {
-      "title": "Une arrestation au Congo-Brazzaville présentée comme une opération contre les gangs en Haïti",
-      "site": "AFP Factual",
-      "date": "13 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D7CG2G3"
-    },
-    {
-      "title": "Première offensive de la FRG dans l'Artibonite (Gros-Morne)",
-      "site": "Miami Herald",
-      "date": "15 nov. 2026",
-      "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318093599.html"
-    },
-    {
-      "title": "Opérations de la FRG au nord de Gros-Morne (Carnifice)",
-      "site": "FRG sur X",
-      "date": "15 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2122100516897370254"
-    },
-    {
-      "title": "Opération de la FRG dans l'Artibonite : cinq morts; massacre de Morne-Robert",
-      "site": "Diario Libre (EFE)",
-      "date": "15 nov. 2026",
-      "href": "https://www.diariolibre.com/mundo/haiti/2026/11/15/operacion-de-la-gsf-en-artibonito-deja-cinco-muertos-entre-pandilleros/3721564"
-    },
-    {
-      "title": "Gros-Morne : Fils-Aimé salue une opération PNH-FRG avec les forces sri-lankaises",
-      "site": "NAGO News",
-      "date": "15 nov. 2026",
-      "href": "https://news.nago.tv/en/gros-morne-fils-aime-salue-une-operation-pnh-frg-avec-les-forces-sri-lankaises"
-    },
-    {
-      "title": "Le ministre de la Justice représentera le premier ministre au Salvador",
-      "site": "Infobae (EFE)",
-      "date": "15 nov. 2026",
-      "href": "https://www.infobae.com/america/agencias/2026/11/15/ministro-de-justicia-representara-a-primer-ministro-de-haiti-en-conferencia-en-el-salvador/"
-    },
-    {
-      "title": "Des chiens robots armés apparaissent dans l'offensive en Haïti",
-      "site": "Newsweek",
-      "date": "nov. 2026",
-      "href": "https://www.newsweek.com/machine-gun-dog-robots-haiti-el-salvador-12712398"
-    },
-    {
-      "title": "Des supporters haïtiens scandent « Bukele » à Miami",
-      "site": "NAGO News",
-      "date": "15 nov. 2026",
-      "href": "https://news.nago.tv/es/bukele-bukele-des-supporters-haitiens-scandent-le-nom-du-president-salvadorien-a-miami"
-    },
-    {
-      "title": "Panne de Microsoft Outlook : note de presse du CEP (CEP/DC/095-2526)",
-      "site": "CEP sur X",
-      "date": "14 nov. 2026",
-      "href": "https://x.com/cep_haiti/status/2121917393228140794"
-    },
-    {
-      "title": "Opération de la FRG à Fort-Dimanche : 18 armes saisies",
-      "site": "NAGO News",
-      "date": "14 nov. 2026",
-      "href": "https://news.nago.tv/la-frg-saisit-18-armes-lors-d-une-operation-a-fort-dimanche"
-    },
-    {
-      "title": "Le Canada mobilise plus de 100 partenaires en appui à la FRG",
-      "site": "Le Nouvelliste",
-      "date": "13 nov. 2026",
-      "href": "https://lenouvelliste.com/en/article/273884/haiti-canada-mobilizes-over-100-international-partners-in-support-of-the-gsf"
-    },
-    {
-      "title": "812 militaires ivoiriens attendus au sein de la FRG",
-      "site": "KOACI",
-      "date": "14 nov. 2026",
-      "href": "https://www.koaci.com/article/2026/11/14/cote-divoire/societe/cote-divoire-un-contingent-ivoirien-enfin-deploye-en-haiti_202611.html"
-    },
-    {
-      "title": "Conférence au Salvador : Fils-Aimé retiré de la liste des intervenants",
-      "site": "Haitian Globe",
-      "date": "14 nov. 2026",
-      "href": "https://www.haitianglobe.com/article/conf-rence-au-salvador-les-16-et-17-novembre-fils-aim-et-bellerive-ne-figurent-plus-sur-la-liste-des-intervenants-la-table-ronde-sur-ha-ti"
-    },
-    {
-      "title": "Cinq forces face aux gangs en Haïti",
-      "site": "EFE",
-      "date": "15 nov. 2026",
-      "href": "https://efe.com/mundo/2026-11-15/enfrentamientos-bandas-armadas-haiti/"
-    },
-    {
-      "title": "La PNH annonce la reprise du stade Sylvio-Cator",
-      "site": "Juno7",
-      "date": "12 nov. 2026",
-      "href": "https://www.juno7.ht/pnh-reprise-stade-sylvio-cator-bukele/"
-    },
-    {
-      "title": "Stade Sylvio-Cator : Bukele parle de crânes humains",
-      "site": "Infobae",
-      "date": "13 nov. 2026",
-      "href": "https://www.infobae.com/el-salvador/2026/11/13/bukele-afirmo-que-tropas-salvadorenas-usaran-un-estadio-de-haiti-como-base-descubrimos-varios-craneos-humanos/"
-    },
-    {
-      "title": "Reprise du stade : vérification indépendante impossible",
-      "site": "The Haitian Times",
-      "date": "12 nov. 2026",
-      "href": "https://haitiantimes.com/2026/11/12/haiti-el-salvador-forces-retake-sylvio-cator-stadium/"
-    },
-    {
-      "title": "Opération de la FRG à Cité Soleil",
-      "site": "Le Nouvelliste",
-      "date": "12 nov. 2026",
-      "href": "https://lenouvelliste.com/en/article/273867/cite-soleil-a-suspected-gang-member-killed-and-weapons-seized-during-an-frg-operation"
-    },
-    {
-      "title": "Le G7 appuie la FRG",
-      "site": "Miami Herald",
-      "date": "nov. 2026",
-      "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318038032.html"
-    },
-    {
-      "title": "Vidéo d'Angola relayée par un média hondurien",
-      "site": "Honduras Verifica",
-      "date": null,
-      "href": "https://hondurasverifica.org/este-video-de-supuestos-militares-salvadorenos-en-haiti-es-falso-las-imagenes-corresponden-a-disturbios-en-angola/"
-    },
-    {
-      "title": "Opération de la FRG au nord de l'aéroport",
-      "site": "FRG sur X",
-      "date": "11 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2120651306624745714"
-    },
-    {
-      "title": "Le Salvador conteste les objections du Département d'État",
-      "site": "Axios",
-      "date": "10 nov. 2026",
-      "href": "https://www.axios.com/2026/11/10/el-salvador-state-department-haiti-gangs"
-    },
-    {
-      "title": "Le RNDDH dément une demande américaine de suspension",
-      "site": "Le Quotidien 509",
-      "date": "11 nov. 2026",
-      "href": "https://lequotidien509.com/haiti-securite-le-rnddh-dement-toute-demande-americaine-de-suspension-des-operations-salvadoriennes/"
-    },
-    {
-      "title": "Fils-Aimé au Salvador les 16 et 17 nov.",
-      "site": "El Diario de Hoy",
-      "date": null,
-      "href": "https://www.elsalvador.com/noticias/nacional/tropas-salvadorenas-haiti-futuro/1302808/2026/"
-    },
-    {
-      "title": "Frappes de drones au large de l'Arcahaie",
-      "site": "Radiographie",
-      "date": "9 nov. 2026",
-      "href": "https://radiographieht.com/plusieurs-dizaines-de-membres-de-gangs-tues-en-pleine-mer-a-arcahaie/"
-    },
-    {
-      "title": "Résolution 2793 : transition MSS vers FRG",
-      "site": "ONU, press.un.org",
-      "date": "30 sept. 2025",
-      "href": "https://press.un.org/en/2025/sc16185.doc.htm"
-    },
-    {
-      "title": "Résolution 2829 : renouvellement jusqu'au 31 mars 2027",
-      "site": "ONU, press.un.org",
-      "date": "29 sept. 2026",
-      "href": "https://press.un.org/en/2026/sc16466.doc.htm"
-    },
-    {
-      "title": "Premier rapport d'étape de la FRG (S/2026/732)",
-      "site": "HaitiDocs",
-      "date": "sept. 2026",
-      "href": "https://www.haitidocs.org/doc/gsf-annual-progress-report-2026"
-    },
-    {
-      "title": "Remarques après le renouvellement du mandat",
-      "site": "Ambassade des États-Unis en Haïti",
-      "date": null,
-      "href": "https://ht.usembassy.gov/remarks-following-the-adoption-of-a-un-security-council-resolution-to-renew-the-gang-suppression-force-mandate/"
-    },
-    {
-      "title": "Bukele dit avoir détruit le QG de 400 Mawozo",
-      "site": "BBC News Mundo",
-      "date": "10 nov. 2026",
-      "href": "https://www.bbc.com/mundo/articles/c98r7xd65z7ko"
-    },
-    {
-      "title": "Frappe contre 400 Mawozo et appel d'Amnistie internationale",
-      "site": "Al Jazeera",
-      "date": "10 nov. 2026",
-      "href": "https://www.aljazeera.com/news/2026/11/10/salvadoran-troops-target-haitian-gang-leaving-20-dead"
-    },
-    {
-      "title": "Abinader appuie Bukele; la FRG répond sur la coordination",
-      "site": "AP",
-      "date": "10 nov. 2026",
-      "href": "https://apnews.com/article/dominican-republic-abinader-salvador-haiti-gangs-troops-55c1bdb8c82fce3b5d49ad33e6d8c194"
-    },
-    {
-      "title": "Le premier ministre haïtien ira au Salvador",
-      "site": "AP",
-      "date": "10 nov. 2026",
-      "href": "https://apnews.com/article/haiti-gangs-el-salvador-bukele-filsaime-c0986699cb1d618aed28f406d5a6975d"
-    },
-    {
-      "title": "Le Salvador envoie 2 000 soldats; l'ONU précise le cadre",
-      "site": "ONU Info",
-      "date": "3 nov. 2026",
-      "href": "https://news.un.org/en/story/2026/11/1168728"
-    },
-    {
-      "title": "L'ONU se distancie du renfort salvadorien",
-      "site": "Miami Herald",
-      "date": null,
-      "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article317899359.html"
-    },
-    {
-      "title": "Le premier ministre s'exprime sur les troupes salvadoriennes",
-      "site": "AP",
-      "date": "3 nov. 2026",
-      "href": "https://apnews.com/article/haiti-prime-minister-el-salvador-gangs-un-fefbf2e40c1eef1cac6b0281cef961d0"
-    },
-    {
-      "title": "Le premier ministre confirme la mort de Mathias Saintil",
-      "site": "Reuters",
-      "date": "6 nov. 2026",
-      "href": "https://www.reuters.com/3fec1b0a85a0/world/americas/haiti-pm-says-gang-leader-mathias-saintil-dead-2026-11-07/"
-    },
-    {
-      "title": "« Un chef de gang en moins » : version de la PNH",
-      "site": "Al Jazeera",
-      "date": "7 nov. 2026",
-      "href": "https://www.aljazeera.com/news/2026/11/7/one-less-gang-leader-haitis-prime-minister-celebrates-police-operation"
-    },
-    {
-      "title": "La FRG précise sous quel commandement opèrent les Salvadoriens",
-      "site": "Infobae",
-      "date": "7 nov. 2026",
-      "href": "https://www.infobae.com/el-salvador/2026/11/07/el-portavoz-de-la-fuerza-aclaro-bajo-que-mando-operan-los-militares-salvadorenos-en-haiti/"
-    },
-    {
-      "title": "400 Mawozo contacte l'organisme de désarmement",
-      "site": "AP",
-      "date": "6 nov. 2026",
-      "href": "https://apnews.com/article/haiti-400-mawozo-gang-disarmament-bukele-salvador-defa482a4dd9d0304833dac9c797e864"
-    },
-    {
-      "title": "Rumeur de rituel et de complot autour des quatre Salvadoriens",
-      "site": "Diario al Día",
-      "date": "6 nov. 2026",
-      "href": "https://diarioaldia.com/surge-version-sobre-los-cuatro-salvadorenos-desaparecidos-en-haiti/"
-    },
-    {
-      "title": "La FRG dément la disparition d'un soldat tchadien",
-      "site": "Ayiti Info+",
-      "date": null,
-      "href": "https://www.ayiti-info.com/article.php?slug=frg-restes-humains-soldat-tchadien-vivant-haiti-2026"
-    },
-    {
-      "title": "Photo de la capture de Wilson Joseph générée par IA",
-      "site": "Lead Stories",
-      "date": "6 nov. 2026",
-      "href": "https://leadstories.com/hoax-alert/2026/11/fact-check-fake-image-showing-capture-of-wilson-joseph-was-made-with-google-ai.html"
-    },
-    {
-      "title": "Kenken : rectification d'un média sur la capture annoncée",
-      "site": "100% Noticias",
-      "date": "nov. 2026",
-      "href": "https://100noticias.tv/internacionales/150330-kenken-haiti-captura-militares-salvadorenos/"
-    },
-    {
-      "title": "Frappe de drones contre la résidence de Lanmò Sanjou",
-      "site": "Miami Herald",
-      "date": "9 nov. 2026",
-      "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article317992703.html"
-    },
-    {
-      "title": "Rubio : la FRG doit réussir, « pas de plan B »",
-      "site": "Miami Herald",
-      "date": "9 nov. 2026",
-      "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318005705.html"
-    },
-    {
-      "title": "Défense, PNH et FRG renforcent leur coordination",
-      "site": "Le Nouvelliste",
-      "date": "9 nov. 2026",
-      "href": "https://lenouvelliste.com/en/article/273721/security-defense-pnh-and-frg-strengthen-their-coordination-against-armed-groups"
-    },
-    {
-      "title": "Les troupes de Bukele opèrent sans règles claires",
-      "site": "El País",
-      "date": "9 nov. 2026",
-      "href": "https://elpais.com/america/2026-11-09/las-tropas-de-bukele-en-haiti-operan-sin-reglas-claras-ni-fecha-de-retorno-son-su-propia-fuerza.html"
-    },
-    {
-      "title": "Destruction rapportée de la résidence de Lanmò Sanjou",
-      "site": "Enfòmem",
-      "date": "8 nov. 2026",
-      "href": "https://enfomem.com/croix-des-bouquets-la-residence-du-caid-lanmo-san-jou-reduite-en-ruines-lors-dune-operation-policiere/"
-    },
-    {
-      "title": "Renforts attendus : Ivoiriens et Bangladais",
-      "site": "Le Nouvelliste",
-      "date": "6 nov. 2026",
-      "href": "https://lenouvelliste.com/article/273667/le-renforcement-des-capacites-des-forces-de-securite-se-poursuit"
-    },
-    {
-      "title": "4 000 soldats internationaux sur le terrain, selon le gouvernement",
-      "site": "Radio Télé Caramel",
-      "date": "8 nov. 2026",
-      "href": "https://caramelhaiti.com/securite-renforts-internationaux-forces-haitiennes/"
-    },
-    {
-      "title": "21 jours après, les quatre Salvadoriens restent disparus",
-      "site": "El Diario de Hoy",
-      "date": "8 nov. 2026",
-      "href": "https://www.elsalvador.com/noticias/nacional/cuatro-militares-salvadorenos-desaparecidos-haiti/1303076/2026/"
-    },
-    {
-      "title": "Vidéo du Kazakhstan faussement liée à Haïti",
-      "site": "AFP Factual",
-      "date": "5 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D6KK7ZR"
-    },
-    {
-      "title": "Trois vidéos d'Afrique faussement liées à Haïti",
-      "site": "AFP Factual",
-      "date": "4 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D6GA863"
-    },
-    {
-      "title": "525 tonnes d'équipements pour le contingent bangladais",
-      "site": "Le Nouvelliste",
-      "date": "5 nov. 2026",
-      "href": "https://lenouvelliste.com/article/273620/lallemagne-facilite-lacheminement-de-525-tonnes-dequipements-destines-a-la-force-de-repression-des-gangs-en-haiti"
-    },
-    {
-      "title": "Rumeur Kenken : prudence sur l'identité et l'absence de confirmation",
-      "site": "Diario al Día",
-      "date": "5 nov. 2026",
-      "href": "https://diarioaldia.com/jean-saint-louis/"
-    },
-    {
-      "title": "Excónsul dit fausse la « mission de paix » annoncée par 400 Mawozo",
-      "site": "El Nuevo Diario",
-      "date": "5 nov. 2026",
-      "href": "https://elnuevodiario.com.do/exconsul-califica-de-falsa-supuesta-llegada-de-mision-de-paz-de-la-onu-a-haiti/"
-    },
-    {
-      "title": "Véhicule calciné des quatre Salvadoriens retrouvé à Santo",
-      "site": "AP",
-      "date": "4 nov. 2026",
-      "href": "https://apnews.com/article/haiti-el-salvador-gangs-bukele-0302160e058789506d72c9e2a6c1bfc9"
-    },
-    {
-      "title": "Bukele met en avant l'intervention militaire en Haïti",
-      "site": "Al Jazeera",
-      "date": "5 nov. 2026",
-      "href": "https://www.aljazeera.com/news/2026/11/5/el-salvadors-bukele-touts-military-intervention-in-haiti"
-    },
-    {
-      "title": "Entrevue AP avec Lanmò Sanjou",
-      "site": "AP",
-      "date": "nov. 2026",
-      "href": "https://apnews.com/article/lanmo-sanjou-letter-un-gang-violence-wilson-josph-374dfb531e5c919c3139649c7d63cefe"
-    },
-    {
-      "title": "ONU: la grande majorité des militaires salvadoriens ne relève pas de la FRG",
-      "site": "Le Nouvelliste",
-      "date": "3 nov. 2026",
-      "href": "https://lenouvelliste.com/article/273523/onu-la-grande-majorite-des-militaires-salvadoriens-ne-releve-par-de-la-frg"
-    },
-    {
-      "title": "Vidéo d'exercice en Équateur",
-      "site": "AFP Factual",
-      "date": null,
-      "href": "https://factual.afp.com/doc.afp.com.D4LH2KE"
-    },
-    {
-      "title": "Vidéo d'affrontements en Angola",
-      "site": "AFP Factual",
-      "date": "28 oct. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D4QG3CQ"
-    },
-    {
-      "title": "Vidéo de bagarre en Sierra Leone",
-      "site": "AFP Factual",
-      "date": "27 oct. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D4M23G7"
-    },
-    {
-      "title": "Vidéo de foule au Burkina Faso",
-      "site": "AFP Factual",
-      "date": "28 oct. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D4R29CV"
-    },
-    {
-      "title": "L'ONU entre appels au dialogue des gangs et offensive salvadorienne",
-      "site": "ONU Info (fr)",
-      "date": "nov. 2026",
-      "href": "https://news.un.org/fr/story/2026/11/1159776"
-    },
-    {
-      "title": "La PNH lance une opération dans la plaine du Cul-de-Sac",
-      "site": "Le Nouvelliste",
-      "date": "3 nov. 2026",
-      "href": "https://lenouvelliste.com/en/article/273497/security-the-pnh-launches-a-large-scale-operation-in-the-cul-de-sac-plain"
-    },
-    {
-      "title": "Bukele dément les accusations de bombardements",
-      "site": "Lambi News",
-      "date": null,
-      "href": "https://www.lambinews.com/articles/haiti-accuse-de-bombardements-contre-des-civils-bukele-defend-ses-soldats-et-denonce-de-fausses-informations"
-    },
-    {
-      "title": "Vidéo de sauvetage à Durán",
-      "site": "AFP Factual",
-      "date": null,
-      "href": "https://factual.afp.com/doc.afp.com.D4V37G4"
-    },
-    {
-      "title": "Vidéo filmée à Usulután",
-      "site": "AFP Factual",
-      "date": null,
-      "href": "https://factual.afp.com/doc.afp.com.D4YL9NQ"
-    },
-    {
-      "title": "Prévisions mensuelles Haïti, sept. 2026",
-      "site": "Security Council Report",
-      "date": null,
-      "href": "https://www.securitycouncilreport.org/monthly-forecast/2026-09/haiti-36.php"
-    },
-    {
-      "title": "Point de vue du Kenya sur la MSS",
-      "site": "Présidence du Kenya",
-      "date": null,
-      "href": "https://www.president.go.ke/wp-content/uploads/DURING-THE-HIGH-LEVEL-SIDE-EVENT-ON-THE-MULTINATIONAL-SECURITY-SUPPORT-MISSION-TO-HAITI-KENYAS-PERSPECTIVE.pdf"
-    },
-    {
-      "title": "La FRG met en garde contre les rumeurs",
-      "site": "Amitié FM",
-      "date": null,
-      "href": "https://www.amitiefm.ht/post/la-frg-met-en-garde-contre-les-rumeurs-susceptibles-de-mettre-des-vies-en-danger"
-    },
-    {
-      "title": "Contenus nuisibles en ligne en Haïti (rapport)",
-      "site": "Search for Common Ground",
-      "date": null,
-      "href": "https://cnxus.org/wp-content/uploads/2026/09/261026-SFCG-Haiti-research-report_Eng.pdf"
-    },
-    {
-      "title": "Vidéo IA de soldats salvadoriens transportant des membres de gangs (en espagnol)",
-      "site": "AFP Factual",
-      "date": "24 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D8EF6WF"
-    },
-    {
-      "title": "Le premier ministre haïtien défend l'accord avec le Salvador",
-      "site": "TVA Nouvelles (AFP)",
-      "date": "24 nov. 2026",
-      "href": "https://www.tvanouvelles.ca/2026/11/24/le-premier-ministre-haitien-defend-laccord-avec-le-salvador-face-a-lurgence-securitaire"
-    },
-    {
-      "title": "La FRG annonce une extension progressive de ses opérations jusqu'à Saint-Marc",
-      "site": "Vant Bèf Info",
-      "date": "24 nov. 2026",
-      "href": "https://vantbefinfo.com/securite-la-frg-annonce-une-extension-progressive-de-ses-operations-jusqua-saint-marc/"
-    },
-    {
-      "title": "PNH-FRG : cinq bases opérationnelles avancées prévues dans cinq communes",
-      "site": "Le Nouvelliste",
-      "date": "25 nov. 2026",
-      "href": "https://lenouvelliste.com/article/274253/pnh-frg-cinq-bases-operationnelles-avancees-prevues-dans-cinq-communes"
-    },
-    {
-      "title": "La FRG attend de nouveaux renforts en personnel et en équipements",
-      "site": "Le Nouvelliste",
-      "date": "25 nov. 2026",
-      "href": "https://lenouvelliste.com/article/274263/la-frg-attend-de-nouveaux-renforts-en-personnel-et-en-equipements"
-    },
-    {
-      "title": "Attaque armée à Kenscoff : au moins 10 morts et 7 blessés (en espagnol)",
-      "site": "DW (EFE)",
-      "date": "26 nov. 2026",
-      "href": "https://www.dw.com/es/al-menos-10-muertos-y-siete-heridos-en-un-ataque-de-las-bandas-armadas-en-kenscofff-hait%C3%AD/a-80055834"
-    },
-    {
-      "title": "Le Salvador envisage 2 nouvelles bases militaires à Carrefour et à Gressier",
-      "site": "Savoir d'Haïti",
-      "date": "25 nov. 2026",
-      "href": "https://www.savoir-haiti.info/haiti-le-salvador-envisage-2-nouvelles-bases-militaires-a-carrefour-et-a-gressier"
-    },
-    {
-      "title": "Video de limpieza de calles en Haití se vincula falsamente al despliegue militar de El Salvador (en espagnol)",
-      "site": "AFP Factual",
-      "date": "26 nov. 2026",
-      "href": "https://factual.afp.com/doc.afp.com.D8QB39E"
-    },
-    {
-      "title": "Haïti : les 850 soldats ivoiriens attendent le feu vert",
-      "site": "L'Avenir (Côte d'Ivoire)",
-      "date": "25 nov. 2026",
-      "href": "https://www.lavenir.ci/politique/17236-haiti-les-850-soldats-ivoiriens-attendent-le-feu-vert"
-    },
-    {
-      "title": "Haïti : le Bangladesh et la Côte d'Ivoire annoncés comme prochains renforts de la FRG",
-      "site": "Horizon 360",
-      "date": "27 nov. 2026",
-      "href": "https://horizon360.news/haiti-le-bangladesh-et-la-cote-divoire-annonces-comme-prochains-renforts-de-la-frg/"
-    },
-    {
-      "title": "FRG : la montée en puissance se poursuit, mais les 5 500 personnels restent à atteindre",
-      "site": "Décodage Info",
-      "date": "27 nov. 2026",
-      "href": "https://decodageinfo.com/2026/11/27/frg-la-montee-en-puissance-se-poursuit-mais-les-5-500-personnels-restent-a-atteindre/"
-    },
-    {
-      "title": "Haïti-insécurité : l'Espagne apporte un million d'euros à la Force de répression des gangs",
-      "site": "Zantray News",
-      "date": "27 nov. 2026",
-      "href": "https://zantray-news.com/haiti-insecurite-lespagne-apporte-un-million-deuros-a-la-force-de-repression-des-gangs/"
-    },
-    {
-      "title": "Remerciements de l'UNSOH à l'Espagne pour son soutien à l'UNSOH et à la FRG",
-      "site": "UNSOH (X)",
-      "date": "27 nov. 2026",
-      "href": "https://x.com/UNSOHaiti/status/2126382893932958001"
-    },
-    {
-      "title": "« L'Espagne toujours à côté d'Haïti et des Haïtiens »",
-      "site": "Ambassade d'Espagne en Haïti (X)",
-      "date": "27 nov. 2026",
-      "href": "https://x.com/EmbEspHaiti/status/2126360353441280323"
-    },
-    {
-      "title": "64 policiers militaires guatémaltèques de la FRG formés à la gestion des détenus",
-      "site": "Force de répression des gangs (X)",
-      "date": "27 nov. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2126477815084126460"
-    },
-    {
-      "title": "La PNH assure le transport des troupes salvadoriennes vers la base Amiral Killick à Carrefour",
-      "site": "Le Nouvelliste",
-      "date": "2 déc. 2026",
-      "href": "https://www.lenouvelliste.com/article/274490/securite-la-pnh-assure-le-transport-des-troupes-salvadoriennes-vers-la-base-amiral-killick-a-carrefour"
-    },
-    {
-      "title": "Nouvelle opération des autorités dans une localité contrôlée par les gangs en Haïti (AFP)",
-      "site": "Outre-mer La 1ère",
-      "date": "3 déc. 2026",
-      "href": "https://la1ere.franceinfo.fr/nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-en-haiti-1763939.html"
-    },
-    {
-      "title": "Offensive à Carrefour : PNH, armée, Task Force et soldats salvadoriens (en créole)",
-      "site": "Alix Didier Fils-Aimé (X)",
-      "date": "2 déc. 2026",
-      "href": "https://x.com/citoyendidier/status/2128194852626092535"
-    },
-    {
-      "title": "Assaut par la mer sur la centrale électrique et le QG de la Garde côtière à Carrefour (en créole)",
-      "site": "Nayib Bukele (X)",
-      "date": "3 déc. 2026",
-      "href": "https://x.com/nayibbukele/status/2128474655497371762"
-    },
-    {
-      "title": "Opération de la FRG à Sarthe : un membre de gang tué, 40 personnes appréhendées",
-      "site": "Force de répression des gangs (X)",
-      "date": "2 déc. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2128276090095333430"
-    },
-    {
-      "title": "Visite du commandant de la FRG aux nouvelles bases de Pont-Sondé et de Sarthe",
-      "site": "Force de répression des gangs (X)",
-      "date": "2 déc. 2026",
-      "href": "https://x.com/GSForceHaiti/status/2128125650946941168"
-    },
-    {
-      "title": "Réouverture partielle de l'HUEH, après plus de deux ans de fermeture",
-      "site": "Le Nouvelliste",
-      "date": "2 déc. 2026",
-      "href": "https://www.lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture"
-    },
-    {
-      "title": "L'Hôpital général reprend ses activités",
-      "site": "Gazette Haïti",
-      "date": "2 déc. 2026",
-      "href": "https://www.gazettehaiti.com/node/14624"
-    },
-    {
-      "title": "Actualité à la une du 5 décembre 2026 : la PNH annonce avoir repris le contrôle de l'axe routier reliant Lamentin, à Carrefour",
-      "site": "Télé Pluriel",
-      "date": "5 déc. 2026",
-      "href": "https://teleplurielhaiti.com/actualite-a-la-une-du-5-decembre-2026-la-police-nationale-dhaiti-annonce-avoir-repris-le-controle-de-laxe-routier-reliant-lamentin-a-carrefour/"
-    },
-    {
-      "title": "Carrefour : la PNH intensifie les patrouilles et appelle la population à éviter les zones d'affrontements",
-      "site": "Juno7",
-      "date": "déc. 2026",
-      "href": "https://www.juno7.ht/pnh-patrouilles-a-carrefour-prudence/"
-    },
-    {
-      "title": "Haïti – Offensive antigang du 5 décembre : un proche de Ti Lapli grièvement blessé, des arrestations dans l'Artibonite et le Pénitencier national en réaménagement",
-      "site": "Rezo Nòdwès",
-      "date": "5 déc. 2026",
-      "href": "https://rezonodwes.com/2026/12/haiti-offensive-antigang-du-5-decembre-un-proche-de-ti-lapli-grievement-blesse-des-arrestations-dans-lartibonite-et-le-penitencier-national-en-reamenagement/"
-    },
-    {
-      "title": "República Dominicana donará cinco vehículos blindados al contingente salvadoreño en Haití (en espagnol)",
-      "site": "Infobae",
-      "date": "6 déc. 2026",
-      "href": "https://www.infobae.com/el-salvador/2026/12/06/republica-dominicana-donara-cinco-vehiculos-blindados-al-contingente-salvadoreno-en-haiti-afirmo-felix-ulloa/"
-    }
-  ]
+ "intro": "Sources officielles et médiatiques citées dans les vérifications, à jour au 7 décembre 2026.",
+ "links": [
+  {
+   "title": "Artibonite : la GSF affirme qu'un membre d'un gang, déguisé en femme, a tenté de fuir lors des opérations",
+   "site": "Lune News",
+   "date": "6 déc. 2026",
+   "href": "https://lunenews.com/securite/artibonite-la-gsf-affirme-quun-membre-presume-dun-gang-deguise-en-femme-a-tente-de-fuir-lors-des-operations/"
+  },
+  {
+   "title": "Artibonite : la GSF affirme qu'un membre de gang a tenté de fuir en se faisant passer pour une femme",
+   "site": "Juno7",
+   "date": "6 déc. 2026",
+   "href": "https://www.juno7.ht/artibonite-gsf-tentative-fuite-deguisement/"
+  },
+  {
+   "title": "Note aux correspondants sur Haïti (en anglais)",
+   "site": "ONU, porte-parole du secrétaire général",
+   "date": "2 nov. 2026",
+   "href": "https://www.un.org/sg/en/content/sg/notes-correspondents/2026-11-02/note-correspondents-haiti"
+  },
+  {
+   "title": "Page d'accueil de l'équipe de pays des Nations Unies en Haïti (consultée le 7 déc. 2026, en anglais)",
+   "site": "Nations Unies Haïti",
+   "date": "7 déc. 2026",
+   "href": "https://haiti.un.org/en"
+  },
+  {
+   "title": "La FRG remet 40 suspects à la justice haïtienne et co-organise un atelier avec le ministère de la Justice (en anglais)",
+   "site": "X (FRG/GSF)",
+   "date": "4 déc. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2129012769269932480"
+  },
+  {
+   "title": "Artibonite : Elon Clarke décrit les méthodes de guerre psychologique utilisées par les groupes armés contre les soldats de la FRG",
+   "site": "Le Reflet",
+   "date": "déc. 2026",
+   "href": "https://www.lerefletht.com/post/artibonite-elon-clarke-d%C3%A9crit-les-m%C3%A9thodes-de-guerre-psychologique-utilis%C3%A9es-par-les-groupes-arm%C3%A9s"
+  },
+  {
+   "title": "Haïti-Salvador : des fuites présumées mettent le pouvoir d'Alix Fils-Aimé dans l'embarras",
+   "site": "Radar News",
+   "date": "4 déc. 2026",
+   "href": "https://radarnews-haiti.com/haiti-salvador-des-fuites-presumees-mettent-le-pouvoir-dalix-fils-aime-dans-lembarras/"
+  },
+  {
+   "title": "Preocupación en Haití por filtraciones que alertarían a pandilleros (en espagnol)",
+   "site": "Relámpago Informativo",
+   "date": "4 déc. 2026",
+   "href": "https://www.relampagoinformativo.net/internacionales/2026/12/preocupacion-en-haiti-por-filtraciones-que-alertarian-a-pandilleros/"
+  },
+  {
+   "title": "Salvadoran troops in Haiti seize critical infrastructure from gangs (en anglais)",
+   "site": "Al Jazeera",
+   "date": "4 déc. 2026",
+   "href": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
+  },
+  {
+   "title": "Hôpital général : le retour timide d'un symbole de la santé publique haïtienne",
+   "site": "L'Observatoire",
+   "date": "3 déc. 2026",
+   "href": "https://www.lobservatoire.info/hopital-general-le-retour-timide-dun-symbole-de-la-sante-publique-haitienne/"
+  },
+  {
+   "title": "Haiti and El Salvador forces secure base near Port-au-Prince in win against gangs (en anglais)",
+   "site": "Reuters",
+   "date": "3 déc. 2026",
+   "href": "https://www.reuters.com/5f374b32b07b/world/americas/salvadoran-troops-haiti-secure-strategic-facilities-gangs-2026-12-03/"
+  },
+  {
+   "title": "Nayib Bukele promet de sévir contre les criminels à Carrefour",
+   "site": "Le Nouvelliste",
+   "date": "3 déc. 2026",
+   "href": "https://lenouvelliste.com/article/274543/nayib-bukele-promet-de-sevir-contre-les-criminels-a-carrefour"
+  },
+  {
+   "title": "Haïti : l'armée reprend le contrôle du pénitencier national",
+   "site": "La 1ère (AFP)",
+   "date": "4 déc. 2026",
+   "href": "https://la1ere.franceinfo.fr/haiti-l-armee-reprend-le-controle-du-penitencier-national-1764317.html"
+  },
+  {
+   "title": "Les FAd'H prennent le contrôle du Pénitencier national et y installent un poste avancé",
+   "site": "NAGO News",
+   "date": "3 déc. 2026",
+   "href": "https://news.nago.tv/les-fadh-prennent-le-controle-du-penitencier-national-et-y-installent-un-poste-avance"
+  },
+  {
+   "title": "Un chien robot armé envoyé au combat contre les gangs (en anglais)",
+   "site": "The Telegraph",
+   "date": "3 déc. 2026",
+   "href": "https://www.telegraph.co.uk/world-news/2026/12/03/robot-gun-dogs-combat-first-time-haiti/"
+  },
+  {
+   "title": "Des chiens robots armés déployés aux côtés des troupes salvadoriennes contre les gangs en Haïti (en anglais)",
+   "site": "Fox News",
+   "date": "30 nov. 2026",
+   "href": "https://www.foxnews.com/world/salvadoran-forces-deploy-armed-robot-dogs-alongside-troops-combat-gangs-haiti"
+  },
+  {
+   "title": "Contrat pour sécuriser la frontière : début des « opérations tests »",
+   "site": "Le Nouvelliste",
+   "date": "1er déc. 2026",
+   "href": "https://lenouvelliste.com/article/274461/contrat-pour-securiser-la-frontiere-debut-des-operations-tests"
+  },
+  {
+   "title": "Haïti : nouvelle opération de la police dans l'un des bastions des gangs à Port-au-Prince",
+   "site": "RFI",
+   "date": "1er déc. 2026",
+   "href": "https://www.rfi.fr/fr/am%C3%A9riques/20261201-ha%C3%AFti-nouvelle-op%C3%A9ration-de-la-police-dans-l-un-des-bastions-des-gangs-%C3%A0-port-au-prince"
+  },
+  {
+   "title": "Haiti's security forces raid notorious gang stronghold (en anglais)",
+   "site": "BBC News",
+   "date": "1er déc. 2026",
+   "href": "https://www.bbc.com/news/articles/cm3eg0j8v9xzo"
+  },
+  {
+   "title": "Erik Prince en Haïti : la sécurité à vendre ?",
+   "site": "Nancy Roc (Substack)",
+   "date": "20 nov. 2026",
+   "href": "https://nancyroc.substack.com/p/erik-prince-en-haiti-la-securite"
+  },
+  {
+   "title": "Haití entrega a empresas extranjeras vigilancia fronteriza; ONU advierte (en espagnol)",
+   "site": "10Noticias (République dominicaine)",
+   "date": "30 oct. 2026",
+   "href": "https://www.10noticias.com.do/destacadas/haiti-entrega-a-empresas-extranjeras-vigilancia-fronteriza-onu-advierte-2/"
+  },
+  {
+   "title": "Publication de Nayib Bukele sur la relève de 96 militaires en Haïti (en espagnol)",
+   "site": "X (@nayibbukele)",
+   "date": "30 nov. 2026",
+   "href": "https://x.com/nayibbukele/status/2127509378894844008"
+  },
+  {
+   "title": "Bukele afirma que la misión militar en Haití es voluntaria y que se relevaron 96 soldados (en espagnol)",
+   "site": "EFE",
+   "date": "30 nov. 2026",
+   "href": "https://efe.com/mundo/2026-11-30/bukele-mision-militar-el-salvador-haiti/"
+  },
+  {
+   "title": "El Salvador releva a 96 militares de misión para rescatar a cuatro técnicos desaparecidos en Haití (en espagnol)",
+   "site": "AP",
+   "date": "30 nov. 2026",
+   "href": "https://apnews.com/article/el-salvador-haiti-militares-relevos-pandillas-3f4530a11e1839573006ba4e89ac29c3"
+  },
+  {
+   "title": "Communiqué : Forces armées d'Haïti, 665 nouveaux soldats gradués",
+   "site": "X (Primature)",
+   "date": "30 nov. 2026",
+   "href": "https://x.com/PrimatureHT/status/2127497459987325258"
+  },
+  {
+   "title": "Daniela Kroslak (UNSOH) salue la réouverture du boulevard du 15 Octobre",
+   "site": "X (UNSOH)",
+   "date": "30 nov. 2026",
+   "href": "https://x.com/UNSOHaiti/status/2127520697551364559"
+  },
+  {
+   "title": "El Salvador's Bukele exports gang fight to Haiti to popular acclaim, concern (en anglais)",
+   "site": "Washington Post",
+   "date": "29 nov. 2026",
+   "href": "https://www.washingtonpost.com/world/2026/11/29/el-salvadors-bukele-exports-gang-fight-haiti-popular-acclaim-concern/"
+  },
+  {
+   "title": "Washington Post reports tensions between Salvadoran troops and the anti-gang force (en anglais)",
+   "site": "Le Soulouquois",
+   "date": "29 nov. 2026",
+   "href": "https://lesoulouquois.com/wapo-salvadoran-troops-frg-tensions/"
+  },
+  {
+   "title": "Le président salvadorien Nayib Bukele met de nouveau en garde les gangs haïtiens et leur demande de déposer les armes",
+   "site": "franceinfo",
+   "date": "29 nov. 2026",
+   "href": "https://www.franceinfo.fr/monde/ameriques/le-president-salvadorien-nayib-bukele-met-de-nouveau-en-garde-les-gangs-haitiens-et-leur-demande-de-deposer-les-armes_8306046.html"
+  },
+  {
+   "title": "Bukele threatens Haitian gang members if they do not surrender (en anglais)",
+   "site": "Al Jazeera",
+   "date": "29 nov. 2026",
+   "href": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender"
+  },
+  {
+   "title": "Opération de la Task Force et de la PNH dans le fief de Ti Lapli à Maranatha",
+   "site": "Le Quotidien 509",
+   "date": "30 nov. 2026",
+   "href": "https://lequotidien509.com/operation-de-la-task-force-et-de-la-pnh-dans-le-fief-de-ti-lapli-a-maranatha/"
+  },
+  {
+   "title": "JCF probing claims of armed Haitian gang members in St Thomas, warns against sharing unverified information (en anglais)",
+   "site": "Jamaica Gleaner",
+   "date": "25 nov. 2026",
+   "href": "https://jamaica-gleaner.com/article/news/20261125/jcf-probing-claims-armed-haitian-gang-members-st-thomas-warns-against-sharing"
+  },
+  {
+   "title": "JCF probing reports of Haitian gang members in St Thomas, Old Harbour (en anglais)",
+   "site": "Jamaica Observer",
+   "date": "25 nov. 2026",
+   "href": "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/"
+  },
+  {
+   "title": "'We can't intercept them all' - Chang warns of Haitian gangsters eyeing Jamaica with gaps in coastal security (en anglais)",
+   "site": "Jamaica Gleaner",
+   "date": "28 nov. 2026",
+   "href": "https://jamaica-gleaner.com/article/news/20261128/we-cant-intercept-them-all-chang-warns-haitian-gangsters-eyeing-jamaica-gaps"
+  },
+  {
+   "title": "Jamaïque : la police n'a pas retrouvé « Barbecue »; le ministre de la Sécurité prend les signalements au sérieux",
+   "site": "Rezo Nòdwès",
+   "date": "28 nov. 2026",
+   "href": "https://rezonodwes.com/2026/11/jamaique-la-police-na-pas-retrouve-barbecue-le-ministre-de-la-securite-prend-les-signalements-au-serieux/"
+  },
+  {
+   "title": "Circula en redes sociales información no confirmada sobre huida de Barbecue hacia Jamaica (en espagnol)",
+   "site": "Proceso (République dominicaine)",
+   "date": "28 nov. 2026",
+   "href": "https://proceso.com.do/2026/11/28/circula-en-redes-sociales-informacion-no-confirmada-sobre-huida-de-barbecue-hacia-jamaica/"
+  },
+  {
+   "title": "Las tropas salvadoreñas permanecerán en Haití hasta octubre de 2027 bajo el mando del Gobierno haitiano (en espagnol)",
+   "site": "Infobae",
+   "date": "26 nov. 2026",
+   "href": "https://www.infobae.com/el-salvador/2026/11/26/las-tropas-salvadorenas-permaneceran-en-haiti-hasta-octubre-de-2027-bajo-el-mando-del-gobierno-haitiano/"
+  },
+  {
+   "title": "Un video de pandilleros capturados por militares salvadoreños en Haití fue creado con IA (en espagnol)",
+   "site": "AFP Factual",
+   "date": "23 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D8DM7KE"
+  },
+  {
+   "title": "Le Gouvernement reçoit dix véhicules blindés du BANUH au profit de la FRG (communiqué)",
+   "site": "Primature (X)",
+   "date": "23 nov. 2026",
+   "href": "https://x.com/PrimatureHT/status/2124995789395030505"
+  },
+  {
+   "title": "Le gouvernement reçoit dix véhicules blindés de l'ONU pour la Force de répression des gangs",
+   "site": "NAGO News",
+   "date": "23 nov. 2026",
+   "href": "https://news.nago.tv/le-gouvernement-recoit-dix-vehicules-blindes-de-l-onu-pour-la-frg"
+  },
+  {
+   "title": "Bilan des opérations de la FRG au nord de Gros-Morne (Pandou) (en anglais)",
+   "site": "Force de répression des gangs (X)",
+   "date": "23 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2124982363612451181"
+  },
+  {
+   "title": "La FRG poursuit son offensive à Port-au-Prince et à Gros-Morne",
+   "site": "Le Nouvelliste",
+   "date": "23 nov. 2026",
+   "href": "https://beta.lenouvelliste.com/article/274189/a"
+  },
+  {
+   "title": "Bukele envía vehículos blindados a Haití (en espagnol)",
+   "site": "Diario El Salvador",
+   "date": "23 nov. 2026",
+   "href": "https://diarioelsalvador.com/depais/bukele-envia-vehiculos-blindados-a-haiti/879388"
+  },
+  {
+   "title": "Fuerza de Supresión de Pandillas lanza 3 operativos en Haití (EFE) (en espagnol)",
+   "site": "Hoy",
+   "date": "23 nov. 2026",
+   "href": "https://hoy.com.do/el-mundo/fuerza-supresion-pandillas-lanza-3-operativos-haiti_1109521.html"
+  },
+  {
+   "title": "Les gangs exhibent un drone présenté comme « kamikaze » intercepté à Croix-des-Bouquets",
+   "site": "El Día",
+   "date": "18 nov. 2026",
+   "href": "https://eldia.com.do/haitianos-celebran-supuesta-interceptacion-de-dron-kamikaze-y-piden-paz-en-territorio-de-los-400-mawozo/"
+  },
+  {
+   "title": "« Ce n'est pas un drone salvadorien » : les révélations de César Moreno embarrassent les gangs",
+   "site": "L'Observatoire",
+   "date": "22 nov. 2026",
+   "href": "https://www.lobservatoire.info/ce-nest-pas-un-drone-salvadorien-les-revelations-de-cesar-moreno-embarrassent-les-gangs/"
+  },
+  {
+   "title": "Fil d'analyse du drone (modèle agricole Hylio ARES/HYL-150 modifié, exploitant inconnu) (en anglais)",
+   "site": "Pernicious Propaganda (X)",
+   "date": "22 nov. 2026",
+   "href": "https://x.com/natsecboogie/status/2124651064305570094"
+  },
+  {
+   "title": "Hommage aux trois militaires morts; essais de drones portant des grenades au Salvador (en espagnol)",
+   "site": "Nayib Bukele (X)",
+   "date": "22 nov. 2026",
+   "href": "https://x.com/nayibbukele/status/2124679341732941992"
+  },
+  {
+   "title": "Haiti: Drone Strikes Put Residents at Risk (en anglais)",
+   "site": "Human Rights Watch",
+   "date": "10 mars 2026",
+   "href": "https://www.hrw.org/news/2026/03/10/haiti-drone-strikes-put-residents-at-risk"
+  },
+  {
+   "title": "Opérations simultanées de la FRG à Cité Soleil, Tabarre et au nord de Gros-Morne",
+   "site": "Force de répression des gangs (X)",
+   "date": "22 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2124616662641188876"
+  },
+  {
+   "title": "Au moins six présumés membres de gangs tués près du pont Marassa (Tabarre)",
+   "site": "Force de répression des gangs (X)",
+   "date": "22 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2124661464510148763"
+  },
+  {
+   "title": "Visite du premier ministre à la base des soldats salvadoriens (en créole)",
+   "site": "Alix Didier Fils-Aimé (X)",
+   "date": "22 nov. 2026",
+   "href": "https://x.com/citoyendidier/status/2124669727792386097"
+  },
+  {
+   "title": "Fonds d'un million de dollars pour les familles des trois militaires morts (en espagnol)",
+   "site": "Nayib Bukele (X)",
+   "date": "22 nov. 2026",
+   "href": "https://x.com/nayibbukele/status/2124679446368043240"
+  },
+  {
+   "title": "Fuerza antipandillas lanza operaciones en Haití contra bandas armadas (EFE)",
+   "site": "Diario Libre",
+   "date": "22 nov. 2026",
+   "href": "https://www.diariolibre.com/mundo/haiti/2026/11/22/fuerza-antipandillas-lanza-operaciones-en-haiti-contra-bandas-armadas/3728489"
+  },
+  {
+   "title": "Violences à Saut-d'eau : de nouvelles images choc circulent, des témoignages font état d'exactions contre des civils",
+   "site": "Alternance Media",
+   "date": "21 nov. 2026",
+   "href": "https://alternance-media.com/police-justice/violences-a-saut-deau-de-nouvelles-images-choc-circulent-des-temoignages-font-etat-dexactions-contre-des-civils/"
+  },
+  {
+   "title": "Un enfant de 8 ans aurait été décapité, selon des témoignages",
+   "site": "Leboninfos",
+   "date": "21 nov. 2026",
+   "href": "https://leboninfos.eu/enfant-decapite-saut-deau-haiti/"
+  },
+  {
+   "title": "Rapport sur la chute de Mirebalais et de Saut-d'Eau (en anglais)",
+   "site": "RNDDH",
+   "date": "11 avr. 2025",
+   "href": "https://web.rnddh.org/wp-content/uploads/2025/04/3-Rap.Chute-Mirebalais-et-Saut-d_eau.ENG_.11Avr2025.pdf"
+  },
+  {
+   "title": "Las pandillas haitianas vengan el apoyo a Bukele con el asesinato de al menos 10 personas en Puerto Príncipe",
+   "site": "El País",
+   "date": "17 nov. 2026",
+   "href": "https://elpais.com/america/2026-11-17/las-pandillas-haitianas-vengan-el-apoyo-a-bukele-con-el-asesinato-de-al-menos-10-personas-en-puerto-principe.html"
+  },
+  {
+   "title": "Annonce de la détonation dans un campement en Haïti (2 morts, 2 blessés)",
+   "site": "Force armée du Salvador (X)",
+   "date": "20 nov. 2026",
+   "href": "https://x.com/FUERZARMADASV/status/2123840742472704297"
+  },
+  {
+   "title": "Mise à jour : un troisième militaire meurt en République dominicaine",
+   "site": "Force armée du Salvador (X)",
+   "date": "20 nov. 2026",
+   "href": "https://x.com/FUERZARMADASV/status/2123960254153019559"
+  },
+  {
+   "title": "Condoléances aux familles des militaires salvadoriens",
+   "site": "Force de répression des gangs (X)",
+   "date": "20 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2123936393667735661"
+  },
+  {
+   "title": "Nouvelle base au nord de l'aéroport, sur la RN1",
+   "site": "Force de répression des gangs (X)",
+   "date": "19 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2123568237111619879"
+  },
+  {
+   "title": "Two Salvadoran soldiers killed, two hurt in Haiti explosion",
+   "site": "Miami Herald",
+   "date": "20 nov. 2026",
+   "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318180232.html"
+  },
+  {
+   "title": "Three Salvadoran soldiers killed in Haiti while handling explosives",
+   "site": "Al Jazeera / AP",
+   "date": "21 nov. 2026",
+   "href": "https://www.aljazeera.com/news/2026/11/20/two-salvadoran-soldiers-killed-in-haiti-while-handling-explosives"
+  },
+  {
+   "title": "Deux militaires salvadoriens périssent dans une explosion, deux autres blessés",
+   "site": "Le Nouvelliste",
+   "date": "20 nov. 2026",
+   "href": "https://lenouvelliste.com/article/274115/deux-militaires-salvadoriens-perissent-dans-une-explosion-deux-autres-blesses"
+  },
+  {
+   "title": "Haití acuerda construir tres cárceles con empresas salvadoreñas tras visita al Cecot",
+   "site": "Diario Libre / EFE",
+   "date": "20 nov. 2026",
+   "href": "https://www.diariolibre.com/mundo/america-latina/2026/11/20/haiti-acuerda-construir-tres-carceles-con-empresas-salvadorenas/3727303"
+  },
+  {
+   "title": "Video de reparto de agua en Costa de Marfil se vincula falsamente al despliegue militar en Haití",
+   "site": "AFP Factual",
+   "date": "20 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D87L39E"
+  },
+  {
+   "title": "Ley especial transitoria para la participación de la Fuerza Armada de El Salvador en la Fuerza de Supresión de Pandillas (GSF) en Haití (décret n° 679)",
+   "site": "Centre de documentation judiciaire (jurisprudencia.gob.sv)",
+   "date": "émis le 29 sept. 2026, publié le 30 sept. 2026",
+   "href": "https://www.jurisprudencia.gob.sv/busqueda/showFile.php?bd=2&cesta=0&data=DocumentosBoveda%2FD%2F2%2F2020-2029%2F2026%2F09%2F116CCC.PDF&fecha=30%2F09%2F2026&number=1141964&numero=LEY%3DESPECIAL%3DTRANSITORIA%3DPARA%3DLA%3DPARTICIPACION%3DDE%3DLA%3DFUERZA%3DARMADA%3DDE%3DEL%3DSALVADOR%3DEN%3DLA%3DFUERZA%3DDE%3DSUPRESION%3DDE%3DPANDILLAS%3D%28GSP%29%3DEN%3DHAITI&singlePage=false%27"
+  },
+  {
+   "title": "Congreso salvadoreño autoriza que militares participen en fuerza antipandillas en Haití",
+   "site": "AP",
+   "date": "29 sept. 2026",
+   "href": "https://apnews.com/article/el-salvador-haiti-fuerza-antipandillas-ee5f88b1a70b56ea1f8235fb10bd3d46"
+  },
+  {
+   "title": "Vigente ley que autoriza participación militar en fuerza antipandillas de Haití",
+   "site": "El Mundo (Salvador)",
+   "date": "16 oct. 2026",
+   "href": "https://diario.elmundo.sv/politica/vigente-ley-que-autoriza-participacion-militar-en-fuerza-antipandillas-de-haiti"
+  },
+  {
+   "title": "Haiti police operation kills 34 suspected gang members in capital",
+   "site": "Reuters (ThePrint)",
+   "date": "19 nov. 2026",
+   "href": "https://theprint.in/world/haiti-police-operation-kills-34-suspected-gang-members-in-capital/3103758/"
+  },
+  {
+   "title": "Martissant : 34 présumés bandits tués lors d'une opération de la PNH",
+   "site": "Le Nouvelliste",
+   "date": "19 nov. 2026",
+   "href": "https://lenouvelliste.com/article/274052/martissant-34-presumes-bandits-tues-lors-dune-operation-de-la-pnh"
+  },
+  {
+   "title": "Heavy fighting erupts in Haiti as armed forces fight gangs to regain control of key corridor",
+   "site": "AP",
+   "date": "19 nov. 2026",
+   "href": "https://apnews.com/article/haiti-martissant-police-el-salvador-pnh-gangs-69cedb174f2b429b2ca0e9d5dadd4acb"
+  },
+  {
+   "title": "La police d'Haïti dit avoir tué 34 membres de gang à Port-au-Prince",
+   "site": "France 24 / AFP",
+   "date": "19 nov. 2026",
+   "href": "https://www.france24.com/fr/am%C3%A9riques/20261119-haiti-police-tue-34-membres-gang-port-au-prince-ti-lapli"
+  },
+  {
+   "title": "El Salvador's president confirms and celebrates attack on home of key Haitian gang leader",
+   "site": "AP (NBC News)",
+   "date": "18 nov. 2026",
+   "href": "https://www.nbcnews.com/world/haiti/el-salvadors-president-confirms-celebrates-attack-home-key-haitian-gan-rcna610142"
+  },
+  {
+   "title": "À Haïti, des troupes salvadoriennes détruisent le domicile d'un chef de gang",
+   "site": "Le Temps / AFP",
+   "date": "18 nov. 2026",
+   "href": "https://www.letemps.ch/monde/ameriques/a-haiti-des-troupes-salvadoriennes-detruisent-le-domicile-d-un-chef-de-gang"
+  },
+  {
+   "title": "Le Salvador détruit la luxueuse résidence du chef de gang de Canaan, Jeff Larose",
+   "site": "HaïtiLibre",
+   "date": "18 nov. 2026",
+   "href": "https://www.haitilibre.com/article-48926-haiti-flash-le-salvador-detruit-la-luxueuse-residence-du-puissant-chef-terroriste-de-canaan-jeff-larose.html"
+  },
+  {
+   "title": "Qui peut se présenter à la présidence d'Haïti ?",
+   "site": "The Haitian Times",
+   "date": "7 août 2026",
+   "href": "https://haitiantimes.com/fr/2026/08/07/Qui-peut-%C3%AAtre-pr%C3%A9sident-d%27Ha%C3%AFti-/"
+  },
+  {
+   "title": "Comprendre le statut de résident permanent",
+   "site": "Gouvernement du Canada (IRCC)",
+   "date": "consulté le 19 nov. 2026",
+   "href": "https://www.canada.ca/fr/immigration-refugies-citoyennete/services/residents-permanents/statut.html"
+  },
+  {
+   "title": "« Merci Bukele » : habitants et gouvernement demandent au Salvador de continuer à aider Haïti",
+   "site": "France 24 / AFP",
+   "date": "18 nov. 2026",
+   "href": "https://www.france24.com/fr/am%C3%A9riques/20261118-haiti-manifestation-soutien-soldats-salvador-nayib-bukele-gangs"
+  },
+  {
+   "title": "Haïti : le Conseil des ministres entérine l'accord de coopération avec le Salvador",
+   "site": "RHINEWS",
+   "date": "17 nov. 2026",
+   "href": "https://www.rhinews.com/politique/haiti-le-conseil-des-ministres-enterine-laccord-de-cooperation-avec-le-salvador/"
+  },
+  {
+   "title": "Haïti approuve un accord de coopération bilatérale avec le Salvador (texte non divulgué)",
+   "site": "Infobae",
+   "date": "18 nov. 2026",
+   "href": "https://www.infobae.com/el-salvador/2026/11/18/haiti-aprueba-acuerdo-de-cooperacion-bilateral-con-el-salvador-en-medio-de-despliegue-militar-contra-pandillas/"
+  },
+  {
+   "title": "Note de presse CEP/DC/096-2526 : clôture de l'enregistrement en ligne des candidats",
+   "site": "CEP sur X",
+   "date": "17 nov. 2026",
+   "href": "https://x.com/cep_haiti/status/2122654572565148032"
+  },
+  {
+   "title": "Le Salvador se retirera d'Haïti une fois les aviateurs retrouvés, selon un ministre",
+   "site": "AFP (Jamaica Observer)",
+   "date": "16 nov. 2026",
+   "href": "https://www.jamaicaobserver.com/2026/11/16/el-salvador-withdraw-haiti-airmen-rescued-says-minister/"
+  },
+  {
+   "title": "Haïti salue le déploiement des troupes salvadoriennes avant des pourparlers avec Bukele",
+   "site": "Reuters (El Nuevo Herald)",
+   "date": "16 nov. 2026",
+   "href": "https://www.elnuevoherald.com/noticias/estados-unidos/article318107220.html"
+  },
+  {
+   "title": "Salvador : Patrick Pélissier participe à la Conférence internationale sur l'État et la démocratie",
+   "site": "Le Nouvelliste",
+   "date": "16 nov. 2026",
+   "href": "https://lenouvelliste.com/article/273939/salvador-patrick-pelissier-participe-a-la-conference-internationale-sur-letat-et-la-democratie"
+  },
+  {
+   "title": "Haïti – Salvador : un accord bilatéral existe, Bukele refuse de le publier",
+   "site": "Le Quotidien 509",
+   "date": "16 nov. 2026",
+   "href": "https://lequotidien509.com/haiti-salvador-un-accord-bilateral-existe-bukele-refuse-de-le-publier-fils-aime-renouvelle-son-soutien-aux-forces-salvadoriennes/"
+  },
+  {
+   "title": "Le Salvador écarte la publication de l'accord militaire pour opérer en Haïti",
+   "site": "Prensa Latina",
+   "date": "16 nov. 2026",
+   "href": "https://www.prensa-latina.cu/2026/11/16/el-salvador-descarta-divulgar-acuerdo-militar-para-operar-en-haiti/"
+  },
+  {
+   "title": "Haïti : cinq membres présumés de gang tués dans une opération internationale",
+   "site": "La DH (AP)",
+   "date": "16 nov. 2026",
+   "href": "https://www.dhnet.be/actu/monde/2026/11/16/haiti-cinq-membres-presumes-de-gang-tues-dans-une-operation-internationale-LOV6G2AV7RCJXMCQJSLXOPCCPY/"
+  },
+  {
+   "title": "Une arrestation au Congo-Brazzaville présentée comme une opération contre les gangs en Haïti",
+   "site": "AFP Factual",
+   "date": "13 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D7CG2G3"
+  },
+  {
+   "title": "Première offensive de la FRG dans l'Artibonite (Gros-Morne)",
+   "site": "Miami Herald",
+   "date": "15 nov. 2026",
+   "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318093599.html"
+  },
+  {
+   "title": "Opérations de la FRG au nord de Gros-Morne (Carnifice)",
+   "site": "FRG sur X",
+   "date": "15 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2122100516897370254"
+  },
+  {
+   "title": "Opération de la FRG dans l'Artibonite : cinq morts; massacre de Morne-Robert",
+   "site": "Diario Libre (EFE)",
+   "date": "15 nov. 2026",
+   "href": "https://www.diariolibre.com/mundo/haiti/2026/11/15/operacion-de-la-gsf-en-artibonito-deja-cinco-muertos-entre-pandilleros/3721564"
+  },
+  {
+   "title": "Gros-Morne : Fils-Aimé salue une opération PNH-FRG avec les forces sri-lankaises",
+   "site": "NAGO News",
+   "date": "15 nov. 2026",
+   "href": "https://news.nago.tv/en/gros-morne-fils-aime-salue-une-operation-pnh-frg-avec-les-forces-sri-lankaises"
+  },
+  {
+   "title": "Le ministre de la Justice représentera le premier ministre au Salvador",
+   "site": "Infobae (EFE)",
+   "date": "15 nov. 2026",
+   "href": "https://www.infobae.com/america/agencias/2026/11/15/ministro-de-justicia-representara-a-primer-ministro-de-haiti-en-conferencia-en-el-salvador/"
+  },
+  {
+   "title": "Des chiens robots armés apparaissent dans l'offensive en Haïti",
+   "site": "Newsweek",
+   "date": "nov. 2026",
+   "href": "https://www.newsweek.com/machine-gun-dog-robots-haiti-el-salvador-12712398"
+  },
+  {
+   "title": "Des supporters haïtiens scandent « Bukele » à Miami",
+   "site": "NAGO News",
+   "date": "15 nov. 2026",
+   "href": "https://news.nago.tv/es/bukele-bukele-des-supporters-haitiens-scandent-le-nom-du-president-salvadorien-a-miami"
+  },
+  {
+   "title": "Panne de Microsoft Outlook : note de presse du CEP (CEP/DC/095-2526)",
+   "site": "CEP sur X",
+   "date": "14 nov. 2026",
+   "href": "https://x.com/cep_haiti/status/2121917393228140794"
+  },
+  {
+   "title": "Opération de la FRG à Fort-Dimanche : 18 armes saisies",
+   "site": "NAGO News",
+   "date": "14 nov. 2026",
+   "href": "https://news.nago.tv/la-frg-saisit-18-armes-lors-d-une-operation-a-fort-dimanche"
+  },
+  {
+   "title": "Le Canada mobilise plus de 100 partenaires en appui à la FRG",
+   "site": "Le Nouvelliste",
+   "date": "13 nov. 2026",
+   "href": "https://lenouvelliste.com/en/article/273884/haiti-canada-mobilizes-over-100-international-partners-in-support-of-the-gsf"
+  },
+  {
+   "title": "812 militaires ivoiriens attendus au sein de la FRG",
+   "site": "KOACI",
+   "date": "14 nov. 2026",
+   "href": "https://www.koaci.com/article/2026/11/14/cote-divoire/societe/cote-divoire-un-contingent-ivoirien-enfin-deploye-en-haiti_202611.html"
+  },
+  {
+   "title": "Conférence au Salvador : Fils-Aimé retiré de la liste des intervenants",
+   "site": "Haitian Globe",
+   "date": "14 nov. 2026",
+   "href": "https://www.haitianglobe.com/article/conf-rence-au-salvador-les-16-et-17-novembre-fils-aim-et-bellerive-ne-figurent-plus-sur-la-liste-des-intervenants-la-table-ronde-sur-ha-ti"
+  },
+  {
+   "title": "Cinq forces face aux gangs en Haïti",
+   "site": "EFE",
+   "date": "15 nov. 2026",
+   "href": "https://efe.com/mundo/2026-11-15/enfrentamientos-bandas-armadas-haiti/"
+  },
+  {
+   "title": "La PNH annonce la reprise du stade Sylvio-Cator",
+   "site": "Juno7",
+   "date": "12 nov. 2026",
+   "href": "https://www.juno7.ht/pnh-reprise-stade-sylvio-cator-bukele/"
+  },
+  {
+   "title": "Stade Sylvio-Cator : Bukele parle de crânes humains",
+   "site": "Infobae",
+   "date": "13 nov. 2026",
+   "href": "https://www.infobae.com/el-salvador/2026/11/13/bukele-afirmo-que-tropas-salvadorenas-usaran-un-estadio-de-haiti-como-base-descubrimos-varios-craneos-humanos/"
+  },
+  {
+   "title": "Reprise du stade : vérification indépendante impossible",
+   "site": "The Haitian Times",
+   "date": "12 nov. 2026",
+   "href": "https://haitiantimes.com/2026/11/12/haiti-el-salvador-forces-retake-sylvio-cator-stadium/"
+  },
+  {
+   "title": "Opération de la FRG à Cité Soleil",
+   "site": "Le Nouvelliste",
+   "date": "12 nov. 2026",
+   "href": "https://lenouvelliste.com/en/article/273867/cite-soleil-a-suspected-gang-member-killed-and-weapons-seized-during-an-frg-operation"
+  },
+  {
+   "title": "Le G7 appuie la FRG",
+   "site": "Miami Herald",
+   "date": "nov. 2026",
+   "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318038032.html"
+  },
+  {
+   "title": "Vidéo d'Angola relayée par un média hondurien",
+   "site": "Honduras Verifica",
+   "date": null,
+   "href": "https://hondurasverifica.org/este-video-de-supuestos-militares-salvadorenos-en-haiti-es-falso-las-imagenes-corresponden-a-disturbios-en-angola/"
+  },
+  {
+   "title": "Opération de la FRG au nord de l'aéroport",
+   "site": "FRG sur X",
+   "date": "11 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2120651306624745714"
+  },
+  {
+   "title": "Le Salvador conteste les objections du Département d'État",
+   "site": "Axios",
+   "date": "10 nov. 2026",
+   "href": "https://www.axios.com/2026/11/10/el-salvador-state-department-haiti-gangs"
+  },
+  {
+   "title": "Le RNDDH dément une demande américaine de suspension",
+   "site": "Le Quotidien 509",
+   "date": "11 nov. 2026",
+   "href": "https://lequotidien509.com/haiti-securite-le-rnddh-dement-toute-demande-americaine-de-suspension-des-operations-salvadoriennes/"
+  },
+  {
+   "title": "Fils-Aimé au Salvador les 16 et 17 nov.",
+   "site": "El Diario de Hoy",
+   "date": null,
+   "href": "https://www.elsalvador.com/noticias/nacional/tropas-salvadorenas-haiti-futuro/1302808/2026/"
+  },
+  {
+   "title": "Frappes de drones au large de l'Arcahaie",
+   "site": "Radiographie",
+   "date": "9 nov. 2026",
+   "href": "https://radiographieht.com/plusieurs-dizaines-de-membres-de-gangs-tues-en-pleine-mer-a-arcahaie/"
+  },
+  {
+   "title": "Résolution 2793 : transition MSS vers FRG",
+   "site": "ONU, press.un.org",
+   "date": "30 sept. 2025",
+   "href": "https://press.un.org/en/2025/sc16185.doc.htm"
+  },
+  {
+   "title": "Résolution 2829 : renouvellement jusqu'au 31 mars 2027",
+   "site": "ONU, press.un.org",
+   "date": "29 sept. 2026",
+   "href": "https://press.un.org/en/2026/sc16466.doc.htm"
+  },
+  {
+   "title": "Premier rapport d'étape de la FRG (S/2026/732)",
+   "site": "HaitiDocs",
+   "date": "sept. 2026",
+   "href": "https://www.haitidocs.org/doc/gsf-annual-progress-report-2026"
+  },
+  {
+   "title": "Remarques après le renouvellement du mandat",
+   "site": "Ambassade des États-Unis en Haïti",
+   "date": null,
+   "href": "https://ht.usembassy.gov/remarks-following-the-adoption-of-a-un-security-council-resolution-to-renew-the-gang-suppression-force-mandate/"
+  },
+  {
+   "title": "Bukele dit avoir détruit le QG de 400 Mawozo",
+   "site": "BBC News Mundo",
+   "date": "10 nov. 2026",
+   "href": "https://www.bbc.com/mundo/articles/c98r7xd65z7ko"
+  },
+  {
+   "title": "Frappe contre 400 Mawozo et appel d'Amnistie internationale",
+   "site": "Al Jazeera",
+   "date": "10 nov. 2026",
+   "href": "https://www.aljazeera.com/news/2026/11/10/salvadoran-troops-target-haitian-gang-leaving-20-dead"
+  },
+  {
+   "title": "Abinader appuie Bukele; la FRG répond sur la coordination",
+   "site": "AP",
+   "date": "10 nov. 2026",
+   "href": "https://apnews.com/article/dominican-republic-abinader-salvador-haiti-gangs-troops-55c1bdb8c82fce3b5d49ad33e6d8c194"
+  },
+  {
+   "title": "Le premier ministre haïtien ira au Salvador",
+   "site": "AP",
+   "date": "10 nov. 2026",
+   "href": "https://apnews.com/article/haiti-gangs-el-salvador-bukele-filsaime-c0986699cb1d618aed28f406d5a6975d"
+  },
+  {
+   "title": "Le Salvador envoie 2 000 soldats; l'ONU précise le cadre",
+   "site": "ONU Info",
+   "date": "3 nov. 2026",
+   "href": "https://news.un.org/en/story/2026/11/1168728"
+  },
+  {
+   "title": "L'ONU se distancie du renfort salvadorien",
+   "site": "Miami Herald",
+   "date": null,
+   "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article317899359.html"
+  },
+  {
+   "title": "Le premier ministre s'exprime sur les troupes salvadoriennes",
+   "site": "AP",
+   "date": "3 nov. 2026",
+   "href": "https://apnews.com/article/haiti-prime-minister-el-salvador-gangs-un-fefbf2e40c1eef1cac6b0281cef961d0"
+  },
+  {
+   "title": "Le premier ministre confirme la mort de Mathias Saintil",
+   "site": "Reuters",
+   "date": "6 nov. 2026",
+   "href": "https://www.reuters.com/3fec1b0a85a0/world/americas/haiti-pm-says-gang-leader-mathias-saintil-dead-2026-11-07/"
+  },
+  {
+   "title": "« Un chef de gang en moins » : version de la PNH",
+   "site": "Al Jazeera",
+   "date": "7 nov. 2026",
+   "href": "https://www.aljazeera.com/news/2026/11/7/one-less-gang-leader-haitis-prime-minister-celebrates-police-operation"
+  },
+  {
+   "title": "La FRG précise sous quel commandement opèrent les Salvadoriens",
+   "site": "Infobae",
+   "date": "7 nov. 2026",
+   "href": "https://www.infobae.com/el-salvador/2026/11/07/el-portavoz-de-la-fuerza-aclaro-bajo-que-mando-operan-los-militares-salvadorenos-en-haiti/"
+  },
+  {
+   "title": "400 Mawozo contacte l'organisme de désarmement",
+   "site": "AP",
+   "date": "6 nov. 2026",
+   "href": "https://apnews.com/article/haiti-400-mawozo-gang-disarmament-bukele-salvador-defa482a4dd9d0304833dac9c797e864"
+  },
+  {
+   "title": "Rumeur de rituel et de complot autour des quatre Salvadoriens",
+   "site": "Diario al Día",
+   "date": "6 nov. 2026",
+   "href": "https://diarioaldia.com/surge-version-sobre-los-cuatro-salvadorenos-desaparecidos-en-haiti/"
+  },
+  {
+   "title": "La FRG dément la disparition d'un soldat tchadien",
+   "site": "Ayiti Info+",
+   "date": null,
+   "href": "https://www.ayiti-info.com/article.php?slug=frg-restes-humains-soldat-tchadien-vivant-haiti-2026"
+  },
+  {
+   "title": "Photo de la capture de Wilson Joseph générée par IA",
+   "site": "Lead Stories",
+   "date": "6 nov. 2026",
+   "href": "https://leadstories.com/hoax-alert/2026/11/fact-check-fake-image-showing-capture-of-wilson-joseph-was-made-with-google-ai.html"
+  },
+  {
+   "title": "Kenken : rectification d'un média sur la capture annoncée",
+   "site": "100% Noticias",
+   "date": "nov. 2026",
+   "href": "https://100noticias.tv/internacionales/150330-kenken-haiti-captura-militares-salvadorenos/"
+  },
+  {
+   "title": "Frappe de drones contre la résidence de Lanmò Sanjou",
+   "site": "Miami Herald",
+   "date": "9 nov. 2026",
+   "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article317992703.html"
+  },
+  {
+   "title": "Rubio : la FRG doit réussir, « pas de plan B »",
+   "site": "Miami Herald",
+   "date": "9 nov. 2026",
+   "href": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318005705.html"
+  },
+  {
+   "title": "Défense, PNH et FRG renforcent leur coordination",
+   "site": "Le Nouvelliste",
+   "date": "9 nov. 2026",
+   "href": "https://lenouvelliste.com/en/article/273721/security-defense-pnh-and-frg-strengthen-their-coordination-against-armed-groups"
+  },
+  {
+   "title": "Les troupes de Bukele opèrent sans règles claires",
+   "site": "El País",
+   "date": "9 nov. 2026",
+   "href": "https://elpais.com/america/2026-11-09/las-tropas-de-bukele-en-haiti-operan-sin-reglas-claras-ni-fecha-de-retorno-son-su-propia-fuerza.html"
+  },
+  {
+   "title": "Destruction rapportée de la résidence de Lanmò Sanjou",
+   "site": "Enfòmem",
+   "date": "8 nov. 2026",
+   "href": "https://enfomem.com/croix-des-bouquets-la-residence-du-caid-lanmo-san-jou-reduite-en-ruines-lors-dune-operation-policiere/"
+  },
+  {
+   "title": "Renforts attendus : Ivoiriens et Bangladais",
+   "site": "Le Nouvelliste",
+   "date": "6 nov. 2026",
+   "href": "https://lenouvelliste.com/article/273667/le-renforcement-des-capacites-des-forces-de-securite-se-poursuit"
+  },
+  {
+   "title": "4 000 soldats internationaux sur le terrain, selon le gouvernement",
+   "site": "Radio Télé Caramel",
+   "date": "8 nov. 2026",
+   "href": "https://caramelhaiti.com/securite-renforts-internationaux-forces-haitiennes/"
+  },
+  {
+   "title": "21 jours après, les quatre Salvadoriens restent disparus",
+   "site": "El Diario de Hoy",
+   "date": "8 nov. 2026",
+   "href": "https://www.elsalvador.com/noticias/nacional/cuatro-militares-salvadorenos-desaparecidos-haiti/1303076/2026/"
+  },
+  {
+   "title": "Vidéo du Kazakhstan faussement liée à Haïti",
+   "site": "AFP Factual",
+   "date": "5 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D6KK7ZR"
+  },
+  {
+   "title": "Trois vidéos d'Afrique faussement liées à Haïti",
+   "site": "AFP Factual",
+   "date": "4 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D6GA863"
+  },
+  {
+   "title": "525 tonnes d'équipements pour le contingent bangladais",
+   "site": "Le Nouvelliste",
+   "date": "5 nov. 2026",
+   "href": "https://lenouvelliste.com/article/273620/lallemagne-facilite-lacheminement-de-525-tonnes-dequipements-destines-a-la-force-de-repression-des-gangs-en-haiti"
+  },
+  {
+   "title": "Rumeur Kenken : prudence sur l'identité et l'absence de confirmation",
+   "site": "Diario al Día",
+   "date": "5 nov. 2026",
+   "href": "https://diarioaldia.com/jean-saint-louis/"
+  },
+  {
+   "title": "Excónsul dit fausse la « mission de paix » annoncée par 400 Mawozo",
+   "site": "El Nuevo Diario",
+   "date": "5 nov. 2026",
+   "href": "https://elnuevodiario.com.do/exconsul-califica-de-falsa-supuesta-llegada-de-mision-de-paz-de-la-onu-a-haiti/"
+  },
+  {
+   "title": "Véhicule calciné des quatre Salvadoriens retrouvé à Santo",
+   "site": "AP",
+   "date": "4 nov. 2026",
+   "href": "https://apnews.com/article/haiti-el-salvador-gangs-bukele-0302160e058789506d72c9e2a6c1bfc9"
+  },
+  {
+   "title": "Bukele met en avant l'intervention militaire en Haïti",
+   "site": "Al Jazeera",
+   "date": "5 nov. 2026",
+   "href": "https://www.aljazeera.com/news/2026/11/5/el-salvadors-bukele-touts-military-intervention-in-haiti"
+  },
+  {
+   "title": "Entrevue AP avec Lanmò Sanjou",
+   "site": "AP",
+   "date": "nov. 2026",
+   "href": "https://apnews.com/article/lanmo-sanjou-letter-un-gang-violence-wilson-josph-374dfb531e5c919c3139649c7d63cefe"
+  },
+  {
+   "title": "ONU: la grande majorité des militaires salvadoriens ne relève pas de la FRG",
+   "site": "Le Nouvelliste",
+   "date": "3 nov. 2026",
+   "href": "https://lenouvelliste.com/article/273523/onu-la-grande-majorite-des-militaires-salvadoriens-ne-releve-par-de-la-frg"
+  },
+  {
+   "title": "Vidéo d'exercice en Équateur",
+   "site": "AFP Factual",
+   "date": null,
+   "href": "https://factual.afp.com/doc.afp.com.D4LH2KE"
+  },
+  {
+   "title": "Vidéo d'affrontements en Angola",
+   "site": "AFP Factual",
+   "date": "28 oct. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D4QG3CQ"
+  },
+  {
+   "title": "Vidéo de bagarre en Sierra Leone",
+   "site": "AFP Factual",
+   "date": "27 oct. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D4M23G7"
+  },
+  {
+   "title": "Vidéo de foule au Burkina Faso",
+   "site": "AFP Factual",
+   "date": "28 oct. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D4R29CV"
+  },
+  {
+   "title": "L'ONU entre appels au dialogue des gangs et offensive salvadorienne",
+   "site": "ONU Info (fr)",
+   "date": "nov. 2026",
+   "href": "https://news.un.org/fr/story/2026/11/1159776"
+  },
+  {
+   "title": "La PNH lance une opération dans la plaine du Cul-de-Sac",
+   "site": "Le Nouvelliste",
+   "date": "3 nov. 2026",
+   "href": "https://lenouvelliste.com/en/article/273497/security-the-pnh-launches-a-large-scale-operation-in-the-cul-de-sac-plain"
+  },
+  {
+   "title": "Bukele dément les accusations de bombardements",
+   "site": "Lambi News",
+   "date": null,
+   "href": "https://www.lambinews.com/articles/haiti-accuse-de-bombardements-contre-des-civils-bukele-defend-ses-soldats-et-denonce-de-fausses-informations"
+  },
+  {
+   "title": "Vidéo de sauvetage à Durán",
+   "site": "AFP Factual",
+   "date": null,
+   "href": "https://factual.afp.com/doc.afp.com.D4V37G4"
+  },
+  {
+   "title": "Vidéo filmée à Usulután",
+   "site": "AFP Factual",
+   "date": null,
+   "href": "https://factual.afp.com/doc.afp.com.D4YL9NQ"
+  },
+  {
+   "title": "Prévisions mensuelles Haïti, sept. 2026",
+   "site": "Security Council Report",
+   "date": null,
+   "href": "https://www.securitycouncilreport.org/monthly-forecast/2026-09/haiti-36.php"
+  },
+  {
+   "title": "Point de vue du Kenya sur la MSS",
+   "site": "Présidence du Kenya",
+   "date": null,
+   "href": "https://www.president.go.ke/wp-content/uploads/DURING-THE-HIGH-LEVEL-SIDE-EVENT-ON-THE-MULTINATIONAL-SECURITY-SUPPORT-MISSION-TO-HAITI-KENYAS-PERSPECTIVE.pdf"
+  },
+  {
+   "title": "La FRG met en garde contre les rumeurs",
+   "site": "Amitié FM",
+   "date": null,
+   "href": "https://www.amitiefm.ht/post/la-frg-met-en-garde-contre-les-rumeurs-susceptibles-de-mettre-des-vies-en-danger"
+  },
+  {
+   "title": "Contenus nuisibles en ligne en Haïti (rapport)",
+   "site": "Search for Common Ground",
+   "date": null,
+   "href": "https://cnxus.org/wp-content/uploads/2026/09/261026-SFCG-Haiti-research-report_Eng.pdf"
+  },
+  {
+   "title": "Vidéo IA de soldats salvadoriens transportant des membres de gangs (en espagnol)",
+   "site": "AFP Factual",
+   "date": "24 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D8EF6WF"
+  },
+  {
+   "title": "Le premier ministre haïtien défend l'accord avec le Salvador",
+   "site": "TVA Nouvelles (AFP)",
+   "date": "24 nov. 2026",
+   "href": "https://www.tvanouvelles.ca/2026/11/24/le-premier-ministre-haitien-defend-laccord-avec-le-salvador-face-a-lurgence-securitaire"
+  },
+  {
+   "title": "La FRG annonce une extension progressive de ses opérations jusqu'à Saint-Marc",
+   "site": "Vant Bèf Info",
+   "date": "24 nov. 2026",
+   "href": "https://vantbefinfo.com/securite-la-frg-annonce-une-extension-progressive-de-ses-operations-jusqua-saint-marc/"
+  },
+  {
+   "title": "PNH-FRG : cinq bases opérationnelles avancées prévues dans cinq communes",
+   "site": "Le Nouvelliste",
+   "date": "25 nov. 2026",
+   "href": "https://lenouvelliste.com/article/274253/pnh-frg-cinq-bases-operationnelles-avancees-prevues-dans-cinq-communes"
+  },
+  {
+   "title": "La FRG attend de nouveaux renforts en personnel et en équipements",
+   "site": "Le Nouvelliste",
+   "date": "25 nov. 2026",
+   "href": "https://lenouvelliste.com/article/274263/la-frg-attend-de-nouveaux-renforts-en-personnel-et-en-equipements"
+  },
+  {
+   "title": "Attaque armée à Kenscoff : au moins 10 morts et 7 blessés (en espagnol)",
+   "site": "DW (EFE)",
+   "date": "26 nov. 2026",
+   "href": "https://www.dw.com/es/al-menos-10-muertos-y-siete-heridos-en-un-ataque-de-las-bandas-armadas-en-kenscofff-hait%C3%AD/a-80055834"
+  },
+  {
+   "title": "Le Salvador envisage 2 nouvelles bases militaires à Carrefour et à Gressier",
+   "site": "Savoir d'Haïti",
+   "date": "25 nov. 2026",
+   "href": "https://www.savoir-haiti.info/haiti-le-salvador-envisage-2-nouvelles-bases-militaires-a-carrefour-et-a-gressier"
+  },
+  {
+   "title": "Video de limpieza de calles en Haití se vincula falsamente al despliegue militar de El Salvador (en espagnol)",
+   "site": "AFP Factual",
+   "date": "26 nov. 2026",
+   "href": "https://factual.afp.com/doc.afp.com.D8QB39E"
+  },
+  {
+   "title": "Haïti : les 850 soldats ivoiriens attendent le feu vert",
+   "site": "L'Avenir (Côte d'Ivoire)",
+   "date": "25 nov. 2026",
+   "href": "https://www.lavenir.ci/politique/17236-haiti-les-850-soldats-ivoiriens-attendent-le-feu-vert"
+  },
+  {
+   "title": "Haïti : le Bangladesh et la Côte d'Ivoire annoncés comme prochains renforts de la FRG",
+   "site": "Horizon 360",
+   "date": "27 nov. 2026",
+   "href": "https://horizon360.news/haiti-le-bangladesh-et-la-cote-divoire-annonces-comme-prochains-renforts-de-la-frg/"
+  },
+  {
+   "title": "FRG : la montée en puissance se poursuit, mais les 5 500 personnels restent à atteindre",
+   "site": "Décodage Info",
+   "date": "27 nov. 2026",
+   "href": "https://decodageinfo.com/2026/11/27/frg-la-montee-en-puissance-se-poursuit-mais-les-5-500-personnels-restent-a-atteindre/"
+  },
+  {
+   "title": "Haïti-insécurité : l'Espagne apporte un million d'euros à la Force de répression des gangs",
+   "site": "Zantray News",
+   "date": "27 nov. 2026",
+   "href": "https://zantray-news.com/haiti-insecurite-lespagne-apporte-un-million-deuros-a-la-force-de-repression-des-gangs/"
+  },
+  {
+   "title": "Remerciements de l'UNSOH à l'Espagne pour son soutien à l'UNSOH et à la FRG",
+   "site": "UNSOH (X)",
+   "date": "27 nov. 2026",
+   "href": "https://x.com/UNSOHaiti/status/2126382893932958001"
+  },
+  {
+   "title": "« L'Espagne toujours à côté d'Haïti et des Haïtiens »",
+   "site": "Ambassade d'Espagne en Haïti (X)",
+   "date": "27 nov. 2026",
+   "href": "https://x.com/EmbEspHaiti/status/2126360353441280323"
+  },
+  {
+   "title": "64 policiers militaires guatémaltèques de la FRG formés à la gestion des détenus",
+   "site": "Force de répression des gangs (X)",
+   "date": "27 nov. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2126477815084126460"
+  },
+  {
+   "title": "La PNH assure le transport des troupes salvadoriennes vers la base Amiral Killick à Carrefour",
+   "site": "Le Nouvelliste",
+   "date": "2 déc. 2026",
+   "href": "https://www.lenouvelliste.com/article/274490/securite-la-pnh-assure-le-transport-des-troupes-salvadoriennes-vers-la-base-amiral-killick-a-carrefour"
+  },
+  {
+   "title": "Nouvelle opération des autorités dans une localité contrôlée par les gangs en Haïti (AFP)",
+   "site": "Outre-mer La 1ère",
+   "date": "3 déc. 2026",
+   "href": "https://la1ere.franceinfo.fr/nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-en-haiti-1763939.html"
+  },
+  {
+   "title": "Offensive à Carrefour : PNH, armée, Task Force et soldats salvadoriens (en créole)",
+   "site": "Alix Didier Fils-Aimé (X)",
+   "date": "2 déc. 2026",
+   "href": "https://x.com/citoyendidier/status/2128194852626092535"
+  },
+  {
+   "title": "Assaut par la mer sur la centrale électrique et le QG de la Garde côtière à Carrefour (en créole)",
+   "site": "Nayib Bukele (X)",
+   "date": "3 déc. 2026",
+   "href": "https://x.com/nayibbukele/status/2128474655497371762"
+  },
+  {
+   "title": "Opération de la FRG à Sarthe : un membre de gang tué, 40 personnes appréhendées",
+   "site": "Force de répression des gangs (X)",
+   "date": "2 déc. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2128276090095333430"
+  },
+  {
+   "title": "Visite du commandant de la FRG aux nouvelles bases de Pont-Sondé et de Sarthe",
+   "site": "Force de répression des gangs (X)",
+   "date": "2 déc. 2026",
+   "href": "https://x.com/GSForceHaiti/status/2128125650946941168"
+  },
+  {
+   "title": "Réouverture partielle de l'HUEH, après plus de deux ans de fermeture",
+   "site": "Le Nouvelliste",
+   "date": "2 déc. 2026",
+   "href": "https://www.lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture"
+  },
+  {
+   "title": "L'Hôpital général reprend ses activités",
+   "site": "Gazette Haïti",
+   "date": "2 déc. 2026",
+   "href": "https://www.gazettehaiti.com/node/14624"
+  },
+  {
+   "title": "Actualité à la une du 5 décembre 2026 : la PNH annonce avoir repris le contrôle de l'axe routier reliant Lamentin, à Carrefour",
+   "site": "Télé Pluriel",
+   "date": "5 déc. 2026",
+   "href": "https://teleplurielhaiti.com/actualite-a-la-une-du-5-decembre-2026-la-police-nationale-dhaiti-annonce-avoir-repris-le-controle-de-laxe-routier-reliant-lamentin-a-carrefour/"
+  },
+  {
+   "title": "Carrefour : la PNH intensifie les patrouilles et appelle la population à éviter les zones d'affrontements",
+   "site": "Juno7",
+   "date": "déc. 2026",
+   "href": "https://www.juno7.ht/pnh-patrouilles-a-carrefour-prudence/"
+  },
+  {
+   "title": "Haïti – Offensive antigang du 5 décembre : un proche de Ti Lapli grièvement blessé, des arrestations dans l'Artibonite et le Pénitencier national en réaménagement",
+   "site": "Rezo Nòdwès",
+   "date": "5 déc. 2026",
+   "href": "https://rezonodwes.com/2026/12/haiti-offensive-antigang-du-5-decembre-un-proche-de-ti-lapli-grievement-blesse-des-arrestations-dans-lartibonite-et-le-penitencier-national-en-reamenagement/"
+  },
+  {
+   "title": "República Dominicana donará cinco vehículos blindados al contingente salvadoreño en Haití (en espagnol)",
+   "site": "Infobae",
+   "date": "6 déc. 2026",
+   "href": "https://www.infobae.com/el-salvador/2026/12/06/republica-dominicana-donara-cinco-vehiculos-blindados-al-contingente-salvadoreno-en-haiti-afirmo-felix-ulloa/"
+  }
+ ]
 }
