@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 7 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 8 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -340,6 +340,16 @@
    "date": "7 déc. 2026",
    "sort": "2026-12-07",
    "event": "Deux messages viraux sur X sont jugés trompeurs : l'un transpose à Carrefour le cas d'un seul membre présumé de gang « déguisé en femme » présenté par la FRG dans l'Artibonite; l'autre affirme que l'ONU n'a « pas dit un mot » sur les soldats salvadoriens, alors que le porte-parole du secrétaire général s'est exprimé dès le 2 novembre"
+  },
+  {
+   "date": "7 déc. 2026",
+   "sort": "2026-12-07-b",
+   "event": "La PNH et la Task Force mènent une opération contre les gangs à Martissant (Le Nouvelliste); des soldats salvadoriens se déploient dans le bas de Port-au-Prince pour rechercher des membres de gangs et des armes illégales (médias salvadoriens). Le secrétaire d'État à la Communication, Lucien Jura, annonce l'intensification des opérations à Carrefour, Gressier, Martissant, Mariani et Sarthe (Vant Bèf Info), et le premier ministre préside une réunion sur l'assistance (eau, nourriture) aux habitants de Carrefour (Juno7)"
+  },
+  {
+   "date": "8 déc. 2026",
+   "sort": "2026-12-08",
+   "event": "Un récit viral sur X (plus de 1,2 million de vues), repartagé par Nayib Bukele, affirme qu'un chef de gang « Jason » a présenté « quatre corps ramassés au hasard » et que les gangs ont été défaits en « deux semaines »; les restes remis en octobre n'ont pas été identifiés, les quatre aérotechniciens restent disparus et les gangs résistent encore à Carrefour (verdict : trompeur)"
   }
  ]
 }

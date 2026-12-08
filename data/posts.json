@@ -1,6 +1,83 @@
 {
  "posts": [
   {
+   "slug": "jason-chef-de-gang-bukele-deux-semaines",
+   "title": "Bukele aurait défait en deux semaines un chef de gang « Jason » qui avait présenté « quatre corps ramassés au hasard »",
+   "claim": "« Tu t'appelles Jason, tu es chef de gang à Haïti et tu as fait l'erreur de prendre Nayib Bukele pour une carpette de l'ONU. [...] Tu décides de jouer malin. Quatre corps ramassés au hasard et une histoire bien ficelée : désolé, ils n'ont pas survécu. [...] Par réflexe, tu cours vers l'ONU. Tu proposes un cessez-le-feu, une médiation [...] Cette fois, toutes tes offres reviennent à l'envoyeur. [...] Deux semaines. C'est le temps qu'il a fallu pour défaire ce que 13 ans de missions internationales avaient soigneusement laissé en place. »",
+   "circulated": "X, le 6 déc. 2026, dans un long récit publié par un compte qui se présente comme parodique (plus de 1,2 million de vues, 25 000 mentions « j'aime » et 5 300 partages), repartagé le même jour par le président salvadorien Nayib Bukele et accompagné d'un extrait du journal télévisé de TF1",
+   "verdict": "Trompeur",
+   "facts": "Ce récit mêle des faits réels à des raccourcis inexacts. Aucun chef de gang nommé « Jason » n'est associé à l'enlèvement des quatre aérotechniciens salvadoriens : l'attaque du 18 octobre 2026 contre leur véhicule blindé a eu lieu à Santo (Croix-des-Bouquets), une zone contrôlée notamment par les gangs Chen Mechan et 400 Mawozo (Le Quotidien 509). Les « quatre corps ramassés au hasard » déforment l'épisode du 24-25 octobre : ce sont des restes humains calcinés, remis par l'intermédiaire d'une organisation humanitaire tierce, que la Force de répression des gangs (FRG) a reçus en disant ne pas pouvoir les identifier; Nayib Bukele a affirmé qu'il ne s'agissait pas de ses hommes (EFE, Le Quotidien 509). Aucune source ne montre qu'un chef de gang les aurait présentés comme les corps des disparus. Il est exact qu'un chef de gang s'est tourné vers l'ONU : Wilson Joseph, alias « Lanmò Sanjou », chef de 400 Mawozo, a écrit au secrétaire général pour demander un dialogue (AP); le porte-parole de l'ONU a précisé le 2 novembre que la réception de cette lettre ne valait ni approbation de son contenu ni reconnaissance de son auteur, et que la grande majorité des soldats salvadoriens ne sont pas déployés au sein de la FRG. En revanche, l'affirmation selon laquelle tout aurait été réglé en « deux semaines » est fausse. Le contingent salvadorien, d'environ 2 500 soldats, est arrivé fin octobre, et l'opération de Carrefour n'a commencé que le 2 décembre, plus de cinq semaines plus tard (AFP). Au 7 décembre, les quatre aérotechniciens restaient introuvables (AP), des gangs menaient des représailles contre les habitants de Carrefour et bloquaient les routes (The Haitian Times), et un enlèvement signalé le 6 décembre à Delmas faisait craindre une reprise des kidnappings (Haiti Standard). Les opérations sont par ailleurs menées conjointement par la Police nationale, les Forces armées d'Haïti, la FRG soutenue par l'ONU, la société privée Vectus Global et les soldats salvadoriens, et non par ces derniers seuls (AP).",
+   "date": "2026-12-08",
+   "date_display": "8 décembre 2026",
+   "date_precision": "day",
+   "sources": [
+    {
+     "title": "Note aux correspondants sur Haïti (en anglais)",
+     "site": "ONU, porte-parole du secrétaire général",
+     "date": "2 nov. 2026",
+     "href": "https://www.un.org/sg/en/content/sg/notes-correspondents/2026-11-02/note-correspondents-haiti",
+     "primary": true
+    },
+    {
+     "title": "Haïti : la FRG contredit Bukele sur le soldat tchadien et confirme avoir reçu des restes humains",
+     "site": "Le Quotidien 509",
+     "date": "25 oct. 2026",
+     "href": "https://lequotidien509.com/haiti-la-frg-contredit-bukele-sur-le-soldat-tchadien-et-confirme-avoir-recu-des-restes-humains/",
+     "primary": false
+    },
+    {
+     "title": "Bukele desmiente versión de que restos hallados en Haití sean de salvadoreños (en espagnol)",
+     "site": "EFE",
+     "date": "25 oct. 2026",
+     "href": "https://efe.com/mundo/2026-10-25/bukele-desmiente-version-restos-hallados-haiti-soldados-salvadorenos-desaparecidos/",
+     "primary": false
+    },
+    {
+     "title": "Entrevue AP avec Lanmò Sanjou",
+     "site": "AP",
+     "date": "nov. 2026",
+     "href": "https://apnews.com/article/lanmo-sanjou-letter-un-gang-violence-wilson-josph-374dfb531e5c919c3139649c7d63cefe",
+     "primary": false
+    },
+    {
+     "title": "Haiti sees glimmer of hope as security forces push gangs back (AP, en anglais)",
+     "site": "Africanews",
+     "date": "7 déc. 2026",
+     "href": "https://www.africanews.com/2026/12/07/haiti-sees-glimmer-of-hope-as-security-forces-push-gangs-back/",
+     "primary": false
+    },
+    {
+     "title": "Haïti : nouvelle opération des autorités dans une localité contrôlée par les gangs (AFP)",
+     "site": "La Libre",
+     "date": "3 déc. 2026",
+     "href": "https://www.lalibre.be/dernieres-depeches/2026/12/03/haiti-nouvelle-operation-des-autorites-dans-une-localite-controlee-par-les-gangs-WDYGMVPJOFCNDI2NHY6UMSWR3M/",
+     "primary": false
+    },
+    {
+     "title": "Gangs in Carrefour bar residents from fleeing, take over properties as special forces advance (en anglais)",
+     "site": "The Haitian Times",
+     "date": "7 déc. 2026",
+     "href": "https://haitiantimes.com/2026/12/07/carrefour-residents-face-gang-reprisals-as-security-forces-advance/",
+     "primary": false
+    },
+    {
+     "title": "Reprise du kidnapping : des habitants de Port-au-Prince protestent",
+     "site": "Haiti Standard",
+     "date": "7 déc. 2026",
+     "href": "https://haitistandard.com/reprise-du-kidnapping-des-hanitants-de-port-au-prince-protestent/",
+     "primary": false
+    },
+    {
+     "title": "Tu t'appelles Jason, tu es chef de gang à Haïti... (publication analysée)",
+     "site": "X (compte parodique KimJongUnique)",
+     "date": "6 déc. 2026",
+     "href": "https://x.com/KimJongUnique/status/2129472795595726893",
+     "primary": false
+    }
+   ],
+   "order": 0
+  },
+  {
    "slug": "gangs-deguises-en-femmes-carrefour",
    "title": "Des membres de gangs abandonneraient leurs armes et s'habilleraient en femmes pour fuir l'armée à Carrefour",
    "claim": "« Des membres de gangs à Haïti abandonnent leurs armes et s'habillent en femme pour échapper à l'armée. C'est ce que rapportent des médias haïtiens, tandis que les militaires salvadoriens et les forces locales gagnent du terrain à Carrefour. »",
