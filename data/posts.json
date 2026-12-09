@@ -1,6 +1,41 @@
 {
  "posts": [
   {
+   "slug": "soldats-salvadoriens-retour-un-ou-deux-mois",
+   "title": "Les soldats salvadoriens rentreraient chez eux d'ici « un ou deux mois »",
+   "claim": "« Sòlda salvadoriens yo ka retounen lakay yo nan 1 oubyen 2 mwa » (« Les soldats salvadoriens pourraient rentrer chez eux dans un ou deux mois »), présenté comme une déclaration du vice-président salvadorien Félix Ulloa.",
+   "circulated": "X, le 9 déc. 2026, dans une vidéo en créole (environ 2 700 vues), à partir d'un visuel qui attribue cette phrase à Félix Ulloa; des internautes y voient l'annonce d'un départ prochain des troupes",
+   "verdict": "Trompeur",
+   "facts": "La phrase vient bien d'une entrevue du vice-président Félix Ulloa à l'émission « Enterados » de CDN Radio, le 7 décembre 2026, mais elle est sortie de son contexte. Selon El Diario de Hoy, Félix Ulloa a rappelé que l'autorisation de l'Assemblée législative salvadorienne permet la présence des troupes en Haïti jusqu'en octobre 2027, tout en précisant que le retour « pourrait se produire avant si on le juge opportun, même dans un délai d'un ou deux mois ». Il s'agit donc d'une possibilité, pas d'un calendrier de retrait : aucun départ n'a été annoncé par le gouvernement salvadorien ni par le gouvernement haïtien. Dans la même entrevue, Félix Ulloa a confirmé que la République dominicaine allait donner cinq véhicules blindés au contingent salvadorien et indiqué que les militaires qui souhaitent rentrer pour des raisons personnelles sont remplacés par des volontaires; le 30 novembre, Nayib Bukele avait annoncé la relève de 96 militaires (EFE). Le 25 novembre, le gouvernement haïtien avait indiqué que les troupes salvadoriennes resteraient jusqu'en octobre 2027 (El Diario de Hoy). La vidéo virale elle-même nuance d'ailleurs la phrase, mais le visuel et le titre qui circulent la présentent sans ces précisions.",
+   "date": "2026-12-09",
+   "date_display": "9 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "sources": [
+    {
+     "title": "Félix Ulloa confirma donación de República Dominicana a El Salvador para misión en Haití (en espagnol)",
+     "site": "El Diario de Hoy",
+     "date": "7 déc. 2026",
+     "href": "https://www.eldiariodehoy.com/noticias/nacionales/felix-ulloa-donacion-mision-haiti/102997/2026/",
+     "primary": true
+    },
+    {
+     "title": "Tropas salvadoreñas en Haití seguirán hasta octubre de 2027 (en espagnol)",
+     "site": "El Diario de Hoy",
+     "date": "26 nov. 2026",
+     "href": "https://www.eldiariodehoy.com/noticias/nacionales/tropas-salvadorenas-haiti-octubre-2027/101788/2026/",
+     "primary": false
+    },
+    {
+     "title": "Bukele afirma que la misión militar en Haití es voluntaria y que se relevaron 96 soldados (en espagnol)",
+     "site": "EFE",
+     "date": "30 nov. 2026",
+     "href": "https://efe.com/mundo/2026-11-30/bukele-mision-militar-el-salvador-haiti/",
+     "primary": false
+    }
+   ]
+  },
+  {
    "slug": "jason-chef-de-gang-bukele-deux-semaines",
    "title": "Bukele aurait défait en deux semaines un chef de gang « Jason » qui avait présenté « quatre corps ramassés au hasard »",
    "claim": "« Tu t'appelles Jason, tu es chef de gang à Haïti et tu as fait l'erreur de prendre Nayib Bukele pour une carpette de l'ONU. [...] Tu décides de jouer malin. Quatre corps ramassés au hasard et une histoire bien ficelée : désolé, ils n'ont pas survécu. [...] Par réflexe, tu cours vers l'ONU. Tu proposes un cessez-le-feu, une médiation [...] Cette fois, toutes tes offres reviennent à l'envoyeur. [...] Deux semaines. C'est le temps qu'il a fallu pour défaire ce que 13 ans de missions internationales avaient soigneusement laissé en place. »",
