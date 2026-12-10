@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 8 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 10 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -360,6 +360,11 @@
    "date": "9 déc. 2026",
    "sort": "2026-12-09",
    "event": "Une vidéo virale en créole affirme que les soldats salvadoriens pourraient rentrer « dans un ou deux mois »; le vice-président Félix Ulloa a évoqué cette possibilité le 7 déc., tout en rappelant que leur présence est autorisée jusqu'en octobre 2027, et aucun retrait n'a été annoncé (verdict : trompeur)"
+  },
+  {
+   "date": "9 déc. 2026",
+   "sort": "2026-12-09",
+   "event": "Le dernier groupe de 244 personnels sri-lankais (101 de l'armée de terre, 140 de la Special Task Force, 2 de l'armée de l'air et 1 policier) part pour Haïti, ce qui complète le déploiement du contingent du Sri Lanka au sein de la FRG, selon le ministère de la Défense du Sri Lanka (10 déc.)"
   }
  ]
 }
