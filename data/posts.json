@@ -1,6 +1,27 @@
 {
  "posts": [
   {
+   "slug": "video-soldats-tchadiens-frg-exercice-flintlock-ghana",
+   "title": "Une vidéo montrerait une intervention antigang de soldats tchadiens de la FRG en Haïti",
+   "claim": "Une vidéo montre des soldats tchadiens de la Force de répression des gangs (FRG) en pleine intervention contre des gangs en Haïti.",
+   "circulated": "X, publications de début décembre 2026 présentant la vidéo comme une opération de la FRG en Haïti (relevées par RFI le 10 déc. 2026)",
+   "verdict": "Faux",
+   "facts": "Les images ne viennent pas d'Haïti. Selon la vérification de RFI (10 déc. 2026), fondée sur une recherche par comparaison d'images, la vidéo a été tournée lors de l'exercice multinational Flintlock, au Ghana, en mai 2024 : il s'agit d'une simulation d'intervention lors d'une prise d'otages, filmée dans les anciens locaux de l'aéroport de Tamale, dans le nord du Ghana, avec des soldats de plusieurs pays (dont le Tchad, mais aussi le Nigeria, la Libye, le Maroc et les États-Unis) aux côtés des forces ghanéennes. L'exercice avait été filmé par la chaîne américaine CBS. Le Tchad est bien le plus gros contributeur de la FRG, mais cette vidéo ne montre pas ses soldats en Haïti. Dans le même article, RFI relève aussi de nouvelles fausses annonces de l'arrestation du chef de gang Lanmò Sanjou (voir notre vérification sur ce sujet).",
+   "date": "2026-12-10",
+   "date_display": "10 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "sources": [
+    {
+     "title": "Haïti : la médiatisation de la guerre contre les gangs attise la désinformation",
+     "site": "RFI",
+     "date": "10 déc. 2026",
+     "href": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-ha%C3%AFti-la-m%C3%A9diatisation-de-la-guerre-contre-les-gangs-attise-la-d%C3%A9sinformation",
+     "primary": true
+    }
+   ]
+  },
+  {
    "slug": "soldats-salvadoriens-retour-un-ou-deux-mois",
    "title": "Les soldats salvadoriens rentreraient chez eux d'ici « un ou deux mois »",
    "claim": "« Sòlda salvadoriens yo ka retounen lakay yo nan 1 oubyen 2 mwa » (« Les soldats salvadoriens pourraient rentrer chez eux dans un ou deux mois »), présenté comme une déclaration du vice-président salvadorien Félix Ulloa.",
@@ -1839,11 +1860,11 @@
    "claim": "Wilson Joseph (Lanmò Sanjou), chef de 400 Mawozo, a été capturé par les forces salvadoriennes lors d'une opération de nuit",
    "circulated": "X et réseaux sociaux (publications « BREAKING NEWS » du 4-6 nov.; sites non fiables)",
    "verdict": "Faux",
-   "facts": "Aucune annonce de la PNH, de la FRG, du Salvador ou de l'ONU au 7 nov. Wilson Joseph a encore parlé à l'AP le 3 nov.; le FBI le recherche toujours. Lead Stories (6 nov.) a établi que la photo virale de sa « capture » porte un filigrane SynthID : elle a été générée par l'IA de Google.",
+   "facts": "Aucune annonce de la PNH, de la FRG, du Salvador ou de l'ONU au 7 nov. Wilson Joseph a encore parlé à l'AP le 3 nov.; le FBI le recherche toujours. Lead Stories (6 nov.) a établi que la photo virale de sa « capture » porte un filigrane SynthID : elle a été générée par l'IA de Google. Mise à jour (10 déc. 2026) : la fausse annonce continue de circuler. Selon RFI, une photo vue des millions de fois depuis début novembre, censée montrer Lanmò Sanjou aux mains de l'armée salvadorienne, est une image modifiée par IA à partir d'une photo publiée le 12 mars 2024 par le ministre salvadorien de la Justice (l'incarcération d'un membre du gang MS-13); une vidéo TikTok trafiquée, publiée début décembre, annonce de nouveau son arrestation. Ni la police, ni les forces de sécurité, ni le gouvernement n'ont communiqué sur une telle arrestation, et il reste recherché.",
    "date": "2026-11-06",
    "date_display": "6 novembre 2026",
    "date_precision": "day",
-   "updated": "2026-11-06",
+   "updated": "2026-12-10",
    "sources": [
     {
      "title": "Photo de la capture de Wilson Joseph générée par IA",
@@ -1858,9 +1879,17 @@
      "date": "nov. 2026",
      "href": "https://apnews.com/article/lanmo-sanjou-letter-un-gang-violence-wilson-josph-374dfb531e5c919c3139649c7d63cefe",
      "primary": false
+    },
+    {
+     "title": "Haïti : la médiatisation de la guerre contre les gangs attise la désinformation",
+     "site": "RFI",
+     "date": "10 déc. 2026",
+     "href": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-ha%C3%AFti-la-m%C3%A9diatisation-de-la-guerre-contre-les-gangs-attise-la-d%C3%A9sinformation",
+     "primary": false
     }
    ],
-   "order": 21
+   "order": 21,
+   "updated_display": "10 décembre 2026"
   },
   {
    "slug": "kenken-jean-saint-louis-capture-haute-mer",

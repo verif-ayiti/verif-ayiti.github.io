@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 10 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 12 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -370,6 +370,21 @@
    "date": "10 déc. 2026",
    "sort": "2026-12-10",
    "event": "Plusieurs centaines de membres de la FRG en provenance du Bangladesh et du Sri Lanka arrivent à Port-au-Prince; l'UNSOH (Bureau d'appui des Nations Unies en Haïti), la FRG et les Forces armées d'Haïti organisent ensuite leur transport vers leur base pour commencer leur intégration à la mission (UNSOH sur X, Le Nouvelliste). L'effectif du groupe bangladais n'est pas précisé"
+  },
+  {
+   "date": "10 déc. 2026",
+   "sort": "2026-12-10-b",
+   "event": "RFI recense de nouvelles fausses annonces de l'arrestation de Lanmò Sanjou (photo modifiée par IA, vidéo TikTok trafiquée) et une vidéo présentée comme une intervention antigang de soldats tchadiens de la FRG, tournée en réalité lors de l'exercice Flintlock au Ghana en mai 2024 (verdict : faux)"
+  },
+  {
+   "date": "10 déc. 2026",
+   "sort": "2026-12-10-c",
+   "event": "Clôture du dépôt des pièces pour la présidentielle, le Sénat et la députation (23 h 59) : selon Le Nouvelliste (11 déc.), 31 des 33 candidats à la présidence enregistrés au CEP ont déposé leurs pièces dans le délai"
+  },
+  {
+   "date": "10 déc. 2026",
+   "sort": "2026-12-10-d",
+   "event": "Sur son compte X officiel, la FRG dit rester solidaire de ses « quatre collègues disparus », les techniciens d'aviation salvadoriens dont on est sans nouvelles depuis octobre, à l'occasion de la Journée nationale de l'aviation du Salvador; aucune information nouvelle sur les recherches"
   }
  ]
 }
