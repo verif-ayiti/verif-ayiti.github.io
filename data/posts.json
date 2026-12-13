@@ -19,7 +19,15 @@
      "href": "https://www.rfi.fr/fr/am%C3%A9riques/20261210-ha%C3%AFti-la-m%C3%A9diatisation-de-la-guerre-contre-les-gangs-attise-la-d%C3%A9sinformation",
      "primary": true
     }
-   ]
+   ],
+   "video": {
+    "src": "videos/video-soldats-tchadiens-frg-exercice-flintlock-ghana.mp4",
+    "poster": "videos/video-soldats-tchadiens-frg-exercice-flintlock-ghana.jpg",
+    "verdict": "Faux",
+    "caption": "Le cachet « Faux » vise l'affirmation qui accompagne la vidéo, pas les images : selon RFI (10 déc. 2026), il s'agit d'une simulation d'intervention lors de l'exercice Flintlock, à l'aéroport de Tamale (Ghana), en mai 2024. Exemple de publication X du 7 décembre 2026 qui présente ces images comme une opération des forces tchadiennes en Haïti (RFI ne cite pas ce compte).",
+    "source_url": "https://x.com/i/status/2129982897025405013",
+    "source_label": "Publication sur X"
+   }
   },
   {
    "slug": "soldats-salvadoriens-retour-un-ou-deux-mois",
@@ -629,7 +637,15 @@
      "primary": false
     }
    ],
-   "order": 0
+   "order": 0,
+   "video": {
+    "src": "videos/video-nettoyage-rues-port-au-prince-offensive-bukele.mp4",
+    "poster": "videos/video-nettoyage-rues-port-au-prince-offensive-bukele.jpg",
+    "verdict": "Faux",
+    "caption": "Le cachet « Faux » vise l'affirmation qui accompagne la vidéo, pas les images : elles montrent une opération de nettoyage du SNGRS à Port-au-Prince, diffusée dès le 5 octobre 2026, avant l'arrivée des soldats salvadoriens (selon AFP Factual, 26 nov. 2026). Version publiée sur X par le compte Periodistassinfronteras le 15 novembre 2026.",
+    "source_url": "https://x.com/periodistassin2/status/2121980109158494713",
+    "source_label": "Publication sur X"
+   }
   },
   {
    "slug": "salvador-deux-nouvelles-bases-carrefour-gressier",
@@ -727,7 +743,15 @@
      "href": "https://x.com/laderechadiario/status/2123125334724038876"
     }
    ],
-   "order": 0
+   "order": 0,
+   "video": {
+    "src": "videos/video-ia-soldats-salvadoriens-pandilleros-a-genoux.mp4",
+    "poster": "videos/video-ia-soldats-salvadoriens-pandilleros-a-genoux.jpg",
+    "verdict": "Faux",
+    "caption": "Vidéo générée par intelligence artificielle, présentée comme la capture de membres de gangs haïtiens par l'armée du Salvador (selon AFP Factual, 23 nov. 2026). Publiée sur X par La Derecha Diario le 18 novembre 2026.",
+    "source_url": "https://x.com/laderechadiario/status/2123125334724038876",
+    "source_label": "Publication d'origine sur X"
+   }
   },
   {
    "slug": "drone-abattu-gangs-croix-des-bouquets-salvador",
@@ -1889,7 +1913,15 @@
     }
    ],
    "order": 21,
-   "updated_display": "10 décembre 2026"
+   "updated_display": "10 décembre 2026",
+   "video": {
+    "type": "image",
+    "src": "videos/wilson-joseph-lanmo-sanjou-capture.jpg",
+    "verdict": "Faux",
+    "caption": "Image générée par intelligence artificielle (filigrane SynthID de Google détecté, selon Lead Stories, 6 nov. 2026), publiée sur X le 4 novembre 2026 par le compte @MarkDeReborn11 avec l'annonce de la « capture » de Wilson Joseph (Lanmò Sanjou). Aucune capture n'a été annoncée.",
+    "source_url": "https://x.com/i/status/2118185913326895586",
+    "source_label": "Publication d'origine sur X"
+   }
   },
   {
    "slug": "kenken-jean-saint-louis-capture-haute-mer",

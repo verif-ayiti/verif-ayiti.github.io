@@ -15,6 +15,7 @@ from xml.sax.saxutils import escape as xml_escape
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data"
 ASSETS = ROOT / "assets"
+STATIC = ROOT / "static"  # médias publiés (vidéos/images estampillées), copiés tels quels dans public/
 OUTPUT = Path(__file__).resolve().parents[1] / "public"
 
 VERDICT_SLUG = {
@@ -299,6 +300,56 @@ def source_items(sources: list, depth: int) -> str:
     return "<ul class=\"source-list\">\n" + "\n".join(items) + "\n</ul>"
 
 
+def render_media(post: dict) -> str:
+    """Bloc « La vidéo » (ou « L'image ») d'un article, d'après le champ optionnel post["video"].
+
+    Champ : {"type": "video"|"image" (défaut "video"), "src": "videos/<slug>.mp4" (relatif à static/),
+             "poster": "videos/<slug>.jpg", "verdict": "Faux", "caption": "...",
+             "source_url": "https://...", "source_label": "Publication d'origine sur X"}
+    Le fichier doit déjà porter le cachet du verdict (scripts/stamp_media.py).
+    """
+    m = post.get("video")
+    if not m:
+        return ""
+    is_image = m.get("type") == "image"
+    src = href(1, m["src"])
+    verdict = m.get("verdict") or post["verdict"]
+    if is_image:
+        player = (
+            f'<img src="{html.escape(src)}" alt="{esc("Image " + verdict.lower() + " avec cachet : " + post["title"])}" '
+            f'loading="lazy">'
+        )
+        heading = "L'image"
+    else:
+        poster = f' poster="{html.escape(href(1, m["poster"]))}"' if m.get("poster") else ""
+        player = (
+            f'<video controls preload="metadata" playsinline{poster}>'
+            f'<source src="{html.escape(src)}" type="video/mp4">'
+            f'Votre navigateur ne peut pas lire cette vidéo. '
+            f'<a href="{html.escape(src)}">Télécharger la vidéo (MP4)</a>.</video>'
+        )
+        heading = "La vidéo"
+    source_link = ""
+    if m.get("source_url"):
+        label = m.get("source_label") or "Publication d'origine"
+        source_link = (
+            f' <a href="{html.escape(m["source_url"])}" rel="noopener noreferrer">{esc(label)}</a>.'
+        )
+    return f"""
+        <section class="fact-block media-block">
+          <h2>{heading}</h2>
+          <figure class="evidence-media{' evidence-image' if is_image else ''}">
+            {player}
+            <figcaption>
+              {badge(verdict)}
+              <span>{esc(m["caption"])}</span>{source_link}
+              <span class="media-warning">Copie conservée à des fins de vérification, avec cachet permanent : ne pas la repartager hors contexte.</span>
+            </figcaption>
+          </figure>
+        </section>
+"""
+
+
 def render_article(site, post, prev_post, next_post) -> str:
     date_label = post.get("date_display") or format_iso_date_display(post["date"])
     time_attr = post.get("date") or site["updated"]
@@ -344,7 +395,7 @@ def render_article(site, post, prev_post, next_post) -> str:
           <h2>Affirmation</h2>
           <p>{esc(post['claim'])}</p>
         </section>
-
+        {render_media(post)}
         <section class="fact-block">
           <h2>Où elle circule</h2>
           <p>{esc(post['circulated'])}</p>
@@ -857,6 +908,8 @@ def build() -> None:
     js_dir.mkdir()
     shutil.copyfile(ASSETS / "style.css", css_dir / "style.css")
     shutil.copyfile(ASSETS / "filters.js", js_dir / "filters.js")
+    if STATIC.exists():
+        shutil.copytree(STATIC, OUTPUT, dirs_exist_ok=True)
 
     # GitHub Pages : ne pas faire traiter le site par Jekyll.
     (OUTPUT / ".nojekyll").write_text("", encoding="utf-8")

@@ -642,3 +642,29 @@ main {
 .data-table .num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .data-table tfoot th, .data-table tfoot td { font-weight: 700; border-bottom: none; }
 .tips { margin: 0.8rem 0 0; padding-left: 1.2rem; color: var(--ink-soft); }
+
+/* Vidéos et images estampillées (champ "video" des articles) */
+.evidence-media { margin: 0; }
+.evidence-media video,
+.evidence-media img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 80vh;
+  margin: 0 auto;
+  background: #000;
+  border-radius: calc(var(--radius) - 2px);
+}
+.evidence-media figcaption {
+  margin-top: 0.75rem;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  line-height: 1.5;
+}
+.evidence-media figcaption .badge { margin-right: 0.4rem; }
+.evidence-media .media-warning {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  font-style: italic;
+}
