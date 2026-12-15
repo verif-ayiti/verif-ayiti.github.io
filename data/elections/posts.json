@@ -1,6 +1,59 @@
 {
  "posts": [
   {
+   "slug": "31-candidats-presidence-desistements-jeudy-jean-pierre",
+   "title": "Haïti compterait « désormais 31 candidats à la présidence » après les « désistements » de Wilson Jeudy et Ricardo Jean-Pierre",
+   "claim": "« Haïti compte désormais 31 candidats à la présidence, après le défaut de dépôt physique des dossiers de Wilson JEUDY et de Ricardo JEAN-PIERRE [...]. Ces deux désistements réduisent ainsi à 31 le nombre de prétendants encore en lice. »",
+   "circulated": "X, le 14 déc. 2026, publication d'un compte d'information (environ 800 vues), à partir d'informations publiées le 12 déc. par des médias haïtiens",
+   "verdict": "Trompeur",
+   "facts": "Une partie de l'information est rapportée par la presse, mais la conclusion va plus loin que les faits. Selon Le Nouvelliste (11 déc. 2026), 31 des 33 inscrits en ligne à la présidence ont déposé leurs pièces avant la clôture du 10 décembre à 23 h 59; deux ne l'ont pas fait. Le 12 décembre, Radio Télé Métronome, citant « une source au sein de l'institution », et Corvington Matin ont nommé ces deux inscrits : Wilson Jeudy (Vision-Action-Réalisation, VAR) et Ricardo Jean-Pierre (Parti nationaliste haïtien, PANAH). Le CEP n'a toutefois publié aucune note ni liste confirmant ces noms sur son site ou sur son compte X officiel @cep_haiti, et son tableau public indique toujours 33 inscriptions à la présidence (relevé du 15 déc. 2026, liste nominative inchangée). Surtout, il n'y a pas « désormais 31 candidats » : déposer ses pièces ne fait pas d'un inscrit un candidat. Selon le calendrier modifié par la note CEP/DC/109/26-27 du 1er décembre 2026, le CEP analyse les dossiers jusqu'au 25 décembre, affichera la liste préliminaire des candidats à la présidence, au Sénat et à la députation le 26 décembre 2026, recevra les contestations du 26 au 28 décembre et publiera la liste définitive le 18 janvier 2027. Le nombre de candidats officiellement admis pourrait donc être inférieur à 31. Enfin, les médias parlent d'un défaut de dépôt des pièces dans le délai, pas d'un retrait annoncé : nous n'avons trouvé aucune déclaration publique de Wilson Jeudy ou de Ricardo Jean-Pierre annonçant un « désistement ».",
+   "sources": [
+    {
+     "title": "31 candidats à la présidence sur 33 ont fait le dépôt de leurs pièces avant la fin du processus",
+     "site": "Le Nouvelliste",
+     "date": "11 déc. 2026",
+     "href": "https://lenouvelliste.com/article/274876/31-candidats-a-la-presidence-sur-33-ont-fait-le-depot-de-leurs-pieces-avant-la-fin-du-processus",
+     "primary": true
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Tableau public des inscriptions (données préliminaires)",
+     "site": "tableau.cephaiti.ht",
+     "date": "15 déc. 2026",
+     "href": "https://tableau.cephaiti.ht/"
+    },
+    {
+     "title": "Wilson Jeudy et Ricardo Jean-Pierre n'ont pas déposé leurs pièces (selon une source au CEP)",
+     "site": "Radio Télé Métronome sur X",
+     "date": "12 déc. 2026",
+     "href": "https://x.com/Radio_Metronome/status/2131762280945598765"
+    },
+    {
+     "title": "Deux inscrits n'ont pas déposé leurs pièces au BED Ouest 1",
+     "site": "Corvington Matin sur X",
+     "date": "12 déc. 2026",
+     "href": "https://x.com/Corvington_CM/status/2131755899161022814"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "14 déc. 2026",
+     "href": "https://x.com/clindoeilinfo1/status/2132513136791998965"
+    }
+   ],
+   "order": 0,
+   "date": "2026-12-14",
+   "date_display": "14 décembre 2026",
+   "date_precision": "day",
+   "updated": "2026-12-15",
+   "section": "elections"
+  },
+  {
    "slug": "cep-refuse-delai-depot-des-pieces-expire",
    "title": "Le CEP aurait refusé tout délai supplémentaire : le dépôt des pièces aurait expiré le 30 novembre",
    "claim": "« Fin du dépôt des dossiers. Le délai a expiré hier soir pour les candidats à la présidence et aux législatives. Malgré les plaintes de plusieurs organisations politiques et candidats [...], le CEP a refusé d'accorder un délai supplémentaire. »",
