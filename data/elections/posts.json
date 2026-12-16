@@ -1,6 +1,70 @@
 {
  "posts": [
   {
+   "slug": "commission-venise-exige-ineligibilite-martelly-bodeau-privert",
+   "title": "La Commission de Venise « exigerait » de modifier le décret électoral, ce qui rendrait inéligibles Michel Martelly, Gary Bodeau et Jocelerme Privert",
+   "claim": "« La Commission de Venise exige la modification du décret électoral afin de rendre inéligibles les candidats sanctionnés » ; « Michel Martelly, Gary Bodeau epi Jocelerme Privert, twa kandida pou pòst prezidan ann Ayiti, anba sanksyon entènasyonal la. Daprè rekòmandasyon Komisyon Venice la, yon revizyon dekrè elektoral la ap rann yo pa kalifye pou pwochen eleksyon yo. »",
+   "circulated": "X, les 15 et 16 déc. 2026, publications de médias et de comptes haïtiens (jusqu'à environ 2 300 vues), après la publication d'un avis de la Commission de Venise",
+   "verdict": "Trompeur",
+   "facts": "L'avis existe, mais il n'« exige » rien et ne rend personne inéligible. La Commission de Venise du Conseil de l'Europe a publié l'avis CDL-AD(2026)035, adopté lors de sa session plénière des 11 et 12 décembre et rendu public le 15 décembre 2026, à la demande du gouvernement haïtien (ministre de la Justice Patrick Pélissier, saisine du 5 novembre). C'est un avis consultatif. Il juge acceptable, à titre exceptionnel et temporaire, la règle du décret électoral du 6 octobre 2026 qui rend inéligibles les personnes sanctionnées par le Conseil de sécurité de l'ONU. Constatant que cette liste ne compte que neuf personnes et deux gangs, il évoque trois pistes pour l'élargir : modifier le décret pour y ajouter d'autres régimes de sanctions (Union européenne, États-Unis, Canada), mettre à jour la liste de l'ONU, ou tenir compte de ces sanctions dans le certificat de police de la DCPJ. Il précise qu'il revient au gouvernement haïtien, « et pas à la Commission de Venise », de choisir la voie la plus appropriée (Le Quotidien 509, Gazette Haïti). Pour les sanctions prises par un seul État, la Commission suggère même d'exiger un cumul de sanctions de plusieurs pays. Au 16 décembre 2026, nous n'avons trouvé aucune modification du décret électoral annoncée par le gouvernement ni aucune décision du CEP. Michel Martelly, Gary Bodeau et Jocelerme Privert figurent bien sur la liste des sanctions du Canada visant Haïti (depuis le 17 novembre 2022 pour les deux premiers, le 15 février 2023 pour M. Privert), et Gary Bodeau figure aussi sur la liste des sanctions du Trésor américain (OFAC). Aucun des trois ne figure sur la liste des sanctions du Conseil de sécurité de l'ONU, la seule que le décret actuel retient comme motif d'inéligibilité. Enfin, le CEP analyse les dossiers jusqu'au 25 décembre et affichera la liste préliminaire des candidats le 26 décembre 2026 (note CEP/DC/109/26-27) : aucune candidature n'a encore été officiellement acceptée ou rejetée.",
+   "sources": [
+    {
+     "title": "Avis CDL-AD(2026)035 sur l'inéligibilité des personnes faisant l'objet de sanctions du Conseil de sécurité des Nations Unies",
+     "site": "Commission de Venise (Conseil de l'Europe)",
+     "date": "15 déc. 2026",
+     "href": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2026-035-f",
+     "primary": true
+    },
+    {
+     "title": "Haïti : la Commission de Venise doute de l'efficacité de l'exclusion des candidats sanctionnés par l'ONU",
+     "site": "Le Quotidien 509",
+     "date": "16 déc. 2026",
+     "href": "https://lequotidien509.com/haiti-la-commission-de-venise-valide-lexclusion-des-candidats-sanctionnes-par-lonu-mais-doute-de-son-efficacite/"
+    },
+    {
+     "title": "La Commission de Venise envisage d'étendre l'inéligibilité des personnes sanctionnées par l'ONU à celles visées par les sanctions américaines, canadiennes et européennes",
+     "site": "Gazette Haïti",
+     "date": "15 déc. 2026",
+     "href": "https://gazettehaiti.com/node/14700"
+    },
+    {
+     "title": "Liste consolidée des sanctions autonomes canadiennes (Haïti)",
+     "site": "Affaires mondiales Canada",
+     "date": "consultée le 16 déc. 2026",
+     "href": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/sanctions/consolidated-consolide.aspx?lang=fra"
+    },
+    {
+     "title": "Liste récapitulative des sanctions du Conseil de sécurité (régime Haïti, résolution 2653)",
+     "site": "Nations Unies",
+     "date": "consultée le 16 déc. 2026",
+     "href": "https://main.un.org/securitycouncil/fr/sanctions/2653"
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "Corvington Matin sur X",
+     "date": "15 déc. 2026",
+     "href": "https://x.com/Corvington_CM/status/2132930224522445063"
+    },
+    {
+     "title": "Publication analysée (en créole)",
+     "site": "X",
+     "date": "16 déc. 2026",
+     "href": "https://x.com/calebderapaul/status/2133170061749711235"
+    }
+   ],
+   "order": 0,
+   "date": "2026-12-15",
+   "date_display": "15 décembre 2026",
+   "date_precision": "day",
+   "section": "elections"
+  },
+  {
    "slug": "31-candidats-presidence-desistements-jeudy-jean-pierre",
    "title": "Haïti compterait « désormais 31 candidats à la présidence » après les « désistements » de Wilson Jeudy et Ricardo Jean-Pierre",
    "claim": "« Haïti compte désormais 31 candidats à la présidence, après le défaut de dépôt physique des dossiers de Wilson JEUDY et de Ricardo JEAN-PIERRE [...]. Ces deux désistements réduisent ainsi à 31 le nombre de prétendants encore en lice. »",

@@ -1,6 +1,51 @@
 {
  "posts": [
   {
+   "slug": "soldats-salvadoriens-tues-camp-militaire-gang-izo",
+   "title": "Les trois soldats salvadoriens tués le 15 décembre l'auraient été dans leur camp militaire, attaqué par le gang d'Izo",
+   "claim": "« Se bandi ki nan gang Izo 5 segond yo nan Village de Dieu ki fè 5 viktim (3 kadav, 2 blese) nan kan militè salvadoryen yo, madi 15 desanm 2026 la. » (Ce sont les bandits du gang d'Izo, 5 Segonn, à Village de Dieu, qui ont fait 5 victimes, 3 morts et 2 blessés, dans le camp militaire salvadorien, le mardi 15 décembre 2026.)",
+   "circulated": "X, le 15 déc. 2026 au soir, publication d'un compte d'information haïtien accompagnée d'une courte vidéo (environ 6 400 vues le 16 déc. au matin)",
+   "verdict": "Trompeur",
+   "facts": "Le bilan est exact, mais les circonstances avancées ne correspondent pas à la version officielle et l'auteur de l'attaque n'est pas établi. Le 15 décembre 2026, la Force armée du Salvador (FAES) a annoncé sur son compte X officiel que trois membres du contingent salvadorien étaient morts et deux autres blessés « après que notre personnel a affronté des membres de gangs lors d'une opération d'incursion en Haïti » : il s'agit donc, selon l'armée, d'un affrontement pendant une opération offensive, pas d'une attaque contre un camp militaire. Reuters et La Prensa Gráfica rapportent la même version. Le communiqué officiel ne précise ni le lieu ni l'identité des assaillants (AFP et Reuters, repris par Al Jazeera); le gouvernement haïtien a exprimé ses condoléances sans donner plus de détails. Des médias haïtiens situent l'affrontement à Carrefour, à Fontamara ou à « l'entrée sud » de Port-au-Prince, sans confirmation officielle à ce jour. Nous n'avons trouvé aucune source officielle ni aucun média établi attribuant ces morts au gang 5 Segonn d'Izo (Johnson André). Ces décès s'ajoutent aux trois militaires salvadoriens morts accidentellement dans un campement en novembre, ce qui porte à six le nombre de soldats salvadoriens morts en Haïti, selon La Prensa Gráfica. Nous ne republions pas la vidéo jointe à la publication : son lieu et sa date ne sont pas établis.",
+   "date": "2026-12-15",
+   "date_display": "15 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "sources": [
+    {
+     "title": "Annonce de la mort de trois militaires et de deux blessés lors d'une opération d'incursion en Haïti (en espagnol)",
+     "site": "Force armée du Salvador sur X",
+     "date": "15 déc. 2026",
+     "href": "https://x.com/FUERZARMADASV/status/2132967582139351232",
+     "primary": true
+    },
+    {
+     "title": "Three Salvadoran soldiers killed in Haiti gang raid (en anglais)",
+     "site": "Reuters (via Investing.com)",
+     "date": "15 déc. 2026",
+     "href": "https://www.investing.com/news/world-news/three-salvadoran-soldiers-killed-in-haiti-gang-raid-5088534"
+    },
+    {
+     "title": "Tres soldados salvadoreños fallecen en Haití (en espagnol)",
+     "site": "La Prensa Gráfica",
+     "date": "15 déc. 2026",
+     "href": "https://www.laprensagrafica.com/elsalvador/fuerza-armada-confirma-la-muerte-de-otros-tres-soldados-salvadorenos-en-haiti-20261215-0075.html"
+    },
+    {
+     "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive (en anglais)",
+     "site": "Al Jazeera (AFP et Reuters)",
+     "date": "16 déc. 2026",
+     "href": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "15 déc. 2026",
+     "href": "https://x.com/LireHaiti/status/2133000484088627501"
+    }
+   ]
+  },
+  {
    "slug": "video-soldats-tchadiens-frg-exercice-flintlock-ghana",
    "title": "Une vidéo montrerait une intervention antigang de soldats tchadiens de la FRG en Haïti",
    "claim": "Une vidéo montre des soldats tchadiens de la Force de répression des gangs (FRG) en pleine intervention contre des gangs en Haïti.",
