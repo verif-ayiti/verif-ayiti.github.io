@@ -1,6 +1,45 @@
 {
  "posts": [
   {
+   "slug": "candidature-muscadin-rejetee-cep",
+   "title": "Le CEP aurait écarté la candidature de Jean Ernest Muscadin à la présidence",
+   "claim": "Des informations circulant sur les réseaux sociaux depuis le début de la semaine du 14 décembre 2026 affirment que la candidature de Jean Ernest Muscadin, ancien commissaire du gouvernement de Miragoâne, à la présidence pourrait être ou serait écartée par le Conseil électoral provisoire (CEP).",
+   "circulated": "Réseaux sociaux, semaine du 14 déc. 2026, selon Juno7 et Gazette Haïti; le parti Fòs Chanjman Nasyonal (FCN) y a réagi en conférence de presse le 16 décembre",
+   "verdict": "Non vérifié",
+   "facts": "Aucune décision du CEP sur cette candidature n'a été publiée. Selon le calendrier électoral modifié par la note de presse CEP/DC/109/26-27 du 1er décembre 2026, le CEP analyse les dossiers des candidats à la présidence, au Sénat et à la députation jusqu'au 25 décembre et affichera la liste préliminaire le 26 décembre 2026; les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027. Au 17 décembre 2026, le CEP n'a publié aucune note sur un rejet de candidature, et son tableau officiel compte toujours 33 inscriptions à la présidence, des données qu'il qualifie de « strictement préliminaires ». Jean Ernest Muscadin figure parmi ces inscrits (relevé du 16 décembre). Le 16 décembre, lors d'une conférence de presse à Pétion-Ville, des responsables du FCN, son parti, ont qualifié ces informations de rumeurs et de « balle d'essai », affirmé qu'il remplit les conditions du décret électoral du 6 octobre 2026, et évoqué un recours aux armes en cas de rejet, tout en appelant à attendre la décision officielle du CEP (Juno7, Gazette Haïti). Tant que le CEP n'a pas publié sa liste préliminaire, il est impossible de confirmer ou d'infirmer un rejet : toute affirmation qu'il a déjà eu lieu est prématurée. Nous n'avons pas pu retrouver la publication d'origine de la rumeur.",
+   "date": "2026-12-16",
+   "date_display": "16 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "section": "elections",
+   "sources": [
+    {
+     "title": "Haïti : des dirigeants du FCN évoquent le recours aux armes si la candidature de Jean Ernest Muscadin est rejetée",
+     "site": "Juno7",
+     "date": "16 déc. 2026",
+     "href": "https://www.juno7.ht/fcn-candidature-jean-ernest-muscadin/"
+    },
+    {
+     "title": "Rejet éventuel de la candidature de Muscadin : le FCN dément les rumeurs et brandit la menace d'un recours aux armes",
+     "site": "Gazette Haïti",
+     "date": "16 déc. 2026",
+     "href": "https://gazettehaiti.com/index.php/node/14712"
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Statistiques d'enregistrement des candidats (tableau officiel)",
+     "site": "Conseil électoral provisoire",
+     "date": "17 déc. 2026",
+     "href": "https://tableau.cephaiti.ht/"
+    }
+   ]
+  },
+  {
    "slug": "commission-venise-exige-ineligibilite-martelly-bodeau-privert",
    "title": "La Commission de Venise « exigerait » de modifier le décret électoral, ce qui rendrait inéligibles Michel Martelly, Gary Bodeau et Jocelerme Privert",
    "claim": "« La Commission de Venise exige la modification du décret électoral afin de rendre inéligibles les candidats sanctionnés » ; « Michel Martelly, Gary Bodeau epi Jocelerme Privert, twa kandida pou pòst prezidan ann Ayiti, anba sanksyon entènasyonal la. Daprè rekòmandasyon Komisyon Venice la, yon revizyon dekrè elektoral la ap rann yo pa kalifye pou pwochen eleksyon yo. »",
