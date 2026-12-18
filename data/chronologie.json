@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 12 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 18 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -420,6 +420,21 @@
    "date": "16 déc. 2026",
    "sort": "2026-12-16",
    "event": "Selon des chiffres préliminaires de l'ONU, plus de 30 000 personnes ont fui les violences des gangs et des forces de sécurité dans la région de Port-au-Prince depuis le 30 novembre, près du double du chiffre du 13 décembre. Des évacuations par bateau vers Miragoâne, Léogâne et Petit-Goâve sont organisées; environ 90 % des écoles de Carrefour sont fermées et l'hôpital adventiste de Diquini a suspendu ses activités le 11 décembre faute de carburant et d'oxygène (ONU Info)."
+  },
+  {
+   "date": "16 déc. 2026",
+   "sort": "2026-12-16-b",
+   "event": "Lors d'une rencontre avec le ministre haïtien de la Défense, Mario Andrésol, le commandant du contingent salvadorien en Haïti, le général José Edgar Campos Rivas, propose un programme de formation de 600 militaires haïtiens par an (deux groupes de 300), axé sur la lutte contre les groupes armés et destiné en priorité à la nouvelle Unité choc des Forces armées d'Haïti (FAd'H). Un groupe de travail conjoint doit en définir les modalités (Le Nouvelliste)."
+  },
+  {
+   "date": "17 déc. 2026",
+   "sort": "2026-12-17",
+   "event": "Après la mort de trois soldats salvadoriens le 15 décembre en Haïti — le sous-sergent Fernando José Cruz Linares, le soldat Yoni Alfredo García et le soldat Julio César Ordóñez Rivas —, le président Nayib Bukele annonce un fonds additionnel d'un million de dollars pour leurs familles (200 000 $ immédiatement à chaque famille, le solde servant à un revenu périodique), précise que les deux militaires blessés sont hors de danger et de retour au Salvador, et réaffirme que la mission en Haïti est « totalement volontaire », garantissant le retour immédiat sans justification ni représailles à ceux qui souhaiteraient rentrer (Présidence du Salvador sur X, Infobae, Le Nouvelliste)."
+  },
+  {
+   "date": "17 déc. 2026",
+   "sort": "2026-12-17-b",
+   "event": "En Conseil des ministres présidé par le Premier ministre Alix Didier Fils-Aimé, le gouvernement nomme Élysé Colagène au poste de directeur général du Conseil électoral provisoire (CEP), en remplacement d'Uder Antoine (communiqué de la Primature, Le Nouvelliste)."
   }
  ]
 }
