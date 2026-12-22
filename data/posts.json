@@ -1,6 +1,45 @@
 {
  "posts": [
   {
+   "slug": "petro-bukele-massacre-carrefour-297-civils",
+   "title": "L'ex-président colombien Gustavo Petro affirme que « Bukele commet un massacre » à Carrefour et que 297 civils y sont morts",
+   "claim": "« Bukele comete una masacre en Carrefur cerca de Puerto Príncipe » (Bukele commet un massacre à Carrefour, près de Port-au-Prince) et « Seis soldados salvadoreños muertos, 297 civiles muertos, 140 heridos [...] Bukele llevó la masacre y el genocidio a Haití » (Six soldats salvadoriens morts, 297 civils morts, 140 blessés [...] Bukele a apporté le massacre et le génocide en Haïti).",
+   "circulated": "X, le 21 déc. 2026, deux publications de Gustavo Petro (environ 199 000 et 164 000 vues le 22 déc. au matin), dont une accompagnée d'une vidéo",
+   "verdict": "Trompeur",
+   "facts": "Le bilan de 297 morts est réel, mais l'ONU ne dit ni qu'il s'agit de 297 civils, ni que les militaires salvadoriens en sont les auteurs, et elle n'emploie ni le mot « massacre » ni le mot « génocide » dans son communiqué. Le 15 décembre 2026, le Haut-Commissariat de l'ONU aux droits de l'homme (HCDH) a indiqué que le service des droits de l'homme du BINUH avait recensé « 297 personnes tuées et 150 blessées » (et non 140) du 2 au 10 décembre à Carrefour, un bilan probablement sous-estimé. Le communiqué ne précise pas combien de victimes étaient des civils ou des membres de gangs, et n'attribue ces morts à aucune force en particulier. Selon le HCDH, l'opération a été menée par la Police nationale d'Haïti, avec l'appui d'une société militaire privée et de militaires salvadoriens déployés en vertu d'un accord bilatéral, avec des tirs d'hélicoptères et des drones armés. Ce constat n'écarte pas pour autant la possibilité de violations : le Haut-Commissaire Volker Türk estime que le nombre élevé de victimes « soulève des questions » sur la conduite des opérations et réclame une enquête rapide, indépendante, transparente et efficace sur les violations alléguées. Les autres chiffres cités ont une base : plus de 16 000 personnes de Carrefour étaient déplacées au 13 décembre selon l'ONU, et six soldats salvadoriens sont morts en Haïti (trois par accident en novembre, trois lors d'un affrontement annoncé le 15 décembre). Quant à la vidéo jointe, c'est un montage diffusé auparavant par un autre compte : une voix hors champ y reprend les chiffres de l'ONU, tandis que le texte « C'était un massacre » reste affiché à l'écran. On y voit des déplacés, des militaires et un insigne des Rangers de l'armée américaine, mais ni tirs ni victimes : elle ne prouve pas l'accusation.",
+   "date": "2026-12-21",
+   "date_display": "21 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "sources": [
+    {
+     "title": "Haiti: Türk decries high death toll in operation against gangs and abuses by gangs (en anglais)",
+     "site": "Haut-Commissariat de l'ONU aux droits de l'homme (HCDH)",
+     "date": "15 déc. 2026",
+     "href": "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs",
+     "primary": true
+    },
+    {
+     "title": "UN rights chief denounces killings in anti-gang offensive as thousands of Haitians flee (en anglais)",
+     "site": "Associated Press (via ABC News)",
+     "date": "15 déc. 2026",
+     "href": "https://abcnews.com/International/wireStory/rights-chief-denounces-killings-anti-gang-offensive-thousands-138948099"
+    },
+    {
+     "title": "Publication analysée : « Bukele comete una masacre en Carrefur » (en espagnol)",
+     "site": "Gustavo Petro sur X",
+     "date": "21 déc. 2026",
+     "href": "https://x.com/petrogustavo/status/2135126309550334157"
+    },
+    {
+     "title": "Publication analysée : « 297 civiles muertos » (en espagnol)",
+     "site": "Gustavo Petro sur X",
+     "date": "21 déc. 2026",
+     "href": "https://x.com/petrogustavo/status/2135143590108233833"
+    }
+   ]
+  },
+  {
    "slug": "soldats-salvadoriens-tues-camp-militaire-gang-izo",
    "title": "Les trois soldats salvadoriens tués le 15 décembre l'auraient été dans leur camp militaire, attaqué par le gang d'Izo",
    "claim": "« Se bandi ki nan gang Izo 5 segond yo nan Village de Dieu ki fè 5 viktim (3 kadav, 2 blese) nan kan militè salvadoryen yo, madi 15 desanm 2026 la. » (Ce sont les bandits du gang d'Izo, 5 Segonn, à Village de Dieu, qui ont fait 5 victimes, 3 morts et 2 blessés, dans le camp militaire salvadorien, le mardi 15 décembre 2026.)",
