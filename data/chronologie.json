@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 22 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 23 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -437,6 +437,11 @@
    "event": "En Conseil des ministres présidé par le Premier ministre Alix Didier Fils-Aimé, le gouvernement nomme Élysé Colagène au poste de directeur général du Conseil électoral provisoire (CEP), en remplacement d'Uder Antoine (communiqué de la Primature, Le Nouvelliste)."
   },
   {
+   "date": "17 déc. 2026",
+   "sort": "2026-12-17-z",
+   "event": "Le secrétaire général de l'OEA, Albert Ramdin, salue des progrès contre les gangs, mais estime que cela « doit aller plus vite » pour que les élections puissent se tenir en juillet 2027. Selon lui, des décisions importantes devront être prises en mars, notamment sur l'avenir de la FRG et la date du vote. Il n'annonce pas de report : le premier tour reste fixé au 18 juillet 2027 (Miami Herald)."
+  },
+  {
    "date": "18 déc. 2026",
    "sort": "2026-12-18",
    "event": "À l'ONU à New York, Haïti et le Bangladesh signent un accord de protection du statut (Status Protections Agreement) définissant le cadre juridique, les privilèges et les immunités du personnel bangladais afin de faciliter le déploiement de plus de 1 500 militaires et policiers du Bangladesh au sein de la FRG/GSF. L'accord est signé par la chargée d'affaires du Bangladesh auprès de l'ONU, l'ambassadrice Shanchita Haque, et le représentant permanent d'Haïti auprès de l'ONU, l'ambassadeur Pierre Ericq Pierre (Mission permanente du Bangladesh à l'ONU sur X, Daily Sun, Daily Observer)."
@@ -460,6 +465,11 @@
    "date": "21 déc. 2026",
    "sort": "2026-12-21-b",
    "event": "L'Organisation des États américains (OEA) annonce avoir remis à la PNH et à la FRG des équipements de protection : 325 casques, 325 gilets tactiques, 700 plaques balistiques, 225 paires de genouillères et 325 paires de bottes, avec le soutien des États-Unis (OEA sur X, Le Nouvelliste)."
+  },
+  {
+   "date": "22 déc. 2026",
+   "sort": "2026-12-22",
+   "event": "À New York, le Bangladesh et la République dominicaine signent un protocole d'entente pour faciliter l'accès à des soins médicaux avancés aux Bangladais servant au sein de la FRG en Haïti, soit plus de 1 500 personnes selon la mission du Bangladesh à l'ONU : urgences, soins hospitaliers spécialisés et transferts de patients (Mission permanente du Bangladesh à l'ONU sur X, Xinhua)."
   }
  ]
 }

@@ -1,6 +1,50 @@
 {
  "posts": [
   {
+   "slug": "400-soldats-salvadoriens-veulent-quitter-haiti-retenues-salaire",
+   "title": "« 400 soldats salvadoriens veulent quitter Haïti » à cause de retenues sur leur paie",
+   "claim": "« Ya ascienden a 400 soldados los que quieren regresarse de Haití. Al parecer les estarian haciendo descuentos al salario que les entregan » (Ils sont déjà 400 soldats à vouloir rentrer d'Haïti. Il semblerait qu'on fasse des retenues sur le salaire qu'on leur verse).",
+   "circulated": "X, le 22 déc. 2026 (environ 10 700 vues le 23 déc. au matin), avec la capture d'écran d'une publication Facebook de la page « Heroe Azul » (environ 1 000 réactions)",
+   "verdict": "Non vérifié",
+   "facts": "Aucune source officielle ni aucun média établi trouvé au 23 décembre 2026 au matin ne confirme le chiffre de 400. Il provient d'une publication Facebook de la page « Heroe Azul », reproduite en capture d'écran, qui cite elle-même un message diffusé sur les réseaux sociaux, sans en identifier l'auteur. Ce texte est aussi plus prudent que la publication X : il parle d'« environ 400 » militaires qui « seraient en train d'évaluer » un retrait, et non de 400 soldats qui veulent rentrer. En revanche, le mécontentement sur la paie a une base documentée. Selon La Prensa Gráfica (22 décembre), le Mouvement des travailleurs de la police (MTP), une organisation salvadorienne, dit avoir reçu des plaintes de soldats et de proches. Le journal explique que les militaires en Haïti touchent une prime mensuelle de 400 $ en plus de leur salaire : le total dépasse 800 $ et les fait passer dans une tranche où s'applique une retenue d'impôt sur le revenu de 10 %. Le ministère salvadorien de la Défense n'avait pas répondu aux questions du journal au moment de la publication. Une réponse à la publication X affirme par ailleurs que 300 soldats seraient rentrés d'Haïti dans la nuit et que l'aide promise aux familles des militaires morts serait prélevée sur la paie des soldats : aucune source trouvée ne le confirme. Le MTP dit seulement avoir reçu des signalements sur un contingent d'au moins 250 militaires qui partirait cette semaine en relève, ce qui n'est pas confirmé officiellement. Le seul retour volontaire chiffré par les autorités que nous ayons trouvé est celui du 30 novembre : 96 militaires sur 2 500, remplacés par autant de volontaires, selon le président Nayib Bukele. Le 17 décembre, la Présidence du Salvador a rappelé que la mission est « totalement volontaire » et que ceux qui veulent rentrer peuvent le demander sans représailles. L'accusation selon laquelle des officiers revendraient des rations à la troupe n'est pas confirmée non plus.",
+   "date": "2026-12-22",
+   "date_display": "22 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "sources": [
+    {
+     "title": "Bonificación para tropa Haití supone descuento mayor por rango salarial (en espagnol)",
+     "site": "La Prensa Gráfica",
+     "date": "22 déc. 2026",
+     "href": "https://www.laprensagrafica.com/elsalvador/soldados-salvadorenos-en-haiti-denuncian-descuentos-en-salarios-20261222-0082.html"
+    },
+    {
+     "title": "Regresan 96 militares salvadoreños desde Haití tras habilitarse el retorno voluntario (en espagnol)",
+     "site": "Infobae",
+     "date": "30 nov. 2026",
+     "href": "https://www.infobae.com/el-salvador/2026/11/30/regresan-96-militares-salvadorenos-desde-haiti-tras-habilitarse-el-retorno-voluntario/"
+    },
+    {
+     "title": "Bukele anunció un fondo de $1 millón [...] y garantizó el regreso voluntario de los militares (en espagnol)",
+     "site": "Infobae",
+     "date": "17 déc. 2026",
+     "href": "https://www.infobae.com/el-salvador/2026/12/17/bukele-anuncio-un-fondo-de-1-millon-para-las-familias-de-tres-soldados-salvadorenos-muertos-en-haiti-y-garantizo-el-regreso-voluntario-de-los-militares/"
+    },
+    {
+     "title": "Publication analysée : « Ya ascienden a 400 soldados los que quieren regresarse de Haití » (en espagnol)",
+     "site": "@MarioRogel_SV sur X",
+     "date": "22 déc. 2026",
+     "href": "https://x.com/MarioRogel_SV/status/2135409267842674839"
+    },
+    {
+     "title": "Réponse analysée : « Está madrugada regresaron 300 soldados desde Haití » (en espagnol)",
+     "site": "@DastamSV sur X",
+     "date": "22 déc. 2026",
+     "href": "https://x.com/DastamSV/status/2135435562261565447"
+    }
+   ]
+  },
+  {
    "slug": "petro-bukele-massacre-carrefour-297-civils",
    "title": "L'ex-président colombien Gustavo Petro affirme que « Bukele commet un massacre » à Carrefour et que 297 civils y sont morts",
    "claim": "« Bukele comete una masacre en Carrefur cerca de Puerto Príncipe » (Bukele commet un massacre à Carrefour, près de Port-au-Prince) et « Seis soldados salvadoreños muertos, 297 civiles muertos, 140 heridos [...] Bukele llevó la masacre y el genocidio a Haití » (Six soldats salvadoriens morts, 297 civils morts, 140 blessés [...] Bukele a apporté le massacre et le génocide en Haïti).",
