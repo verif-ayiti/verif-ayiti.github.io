@@ -6,12 +6,36 @@
    "claim": "« Ya ascienden a 400 soldados los que quieren regresarse de Haití. Al parecer les estarian haciendo descuentos al salario que les entregan » (Ils sont déjà 400 soldats à vouloir rentrer d'Haïti. Il semblerait qu'on fasse des retenues sur le salaire qu'on leur verse).",
    "circulated": "X, le 22 déc. 2026 (environ 10 700 vues le 23 déc. au matin), avec la capture d'écran d'une publication Facebook de la page « Heroe Azul » (environ 1 000 réactions)",
    "verdict": "Non vérifié",
-   "facts": "Aucune source officielle ni aucun média établi trouvé au 23 décembre 2026 au matin ne confirme le chiffre de 400. Il provient d'une publication Facebook de la page « Heroe Azul », reproduite en capture d'écran, qui cite elle-même un message diffusé sur les réseaux sociaux, sans en identifier l'auteur. Ce texte est aussi plus prudent que la publication X : il parle d'« environ 400 » militaires qui « seraient en train d'évaluer » un retrait, et non de 400 soldats qui veulent rentrer. En revanche, le mécontentement sur la paie a une base documentée. Selon La Prensa Gráfica (22 décembre), le Mouvement des travailleurs de la police (MTP), une organisation salvadorienne, dit avoir reçu des plaintes de soldats et de proches. Le journal explique que les militaires en Haïti touchent une prime mensuelle de 400 $ en plus de leur salaire : le total dépasse 800 $ et les fait passer dans une tranche où s'applique une retenue d'impôt sur le revenu de 10 %. Le ministère salvadorien de la Défense n'avait pas répondu aux questions du journal au moment de la publication. Une réponse à la publication X affirme par ailleurs que 300 soldats seraient rentrés d'Haïti dans la nuit et que l'aide promise aux familles des militaires morts serait prélevée sur la paie des soldats : aucune source trouvée ne le confirme. Le MTP dit seulement avoir reçu des signalements sur un contingent d'au moins 250 militaires qui partirait cette semaine en relève, ce qui n'est pas confirmé officiellement. Le seul retour volontaire chiffré par les autorités que nous ayons trouvé est celui du 30 novembre : 96 militaires sur 2 500, remplacés par autant de volontaires, selon le président Nayib Bukele. Le 17 décembre, la Présidence du Salvador a rappelé que la mission est « totalement volontaire » et que ceux qui veulent rentrer peuvent le demander sans représailles. L'accusation selon laquelle des officiers revendraient des rations à la troupe n'est pas confirmée non plus.",
+   "facts": "Mise à jour du 24 décembre 2026 : le 23 décembre, au lendemain de cette publication, le président Nayib Bukele a annoncé que 293 militaires déployés en Haïti avaient choisi de rentrer au Salvador et qu'ils étaient remplacés par 293 volontaires. Avec les 96 militaires rentrés fin novembre, le total atteint 389 retours volontaires (El Diario de Hoy). L'idée d'un nombre important de soldats souhaitant rentrer est donc confirmée, et l'ordre de grandeur est proche, mais 389 est un cumul de deux relèves, pas le nombre de militaires qui demandaient à partir le 22 décembre. Aucune source officielle ni aucun média établi trouvé au 24 décembre au matin ne confirme le chiffre de 400 tel qu'il a été publié, ni que les retenues sur la paie expliquent ces départs : Nayib Bukele évoque la fatigue ou l'envie de passer les fêtes en famille. Le chiffre de 400 provient d'une publication Facebook de la page « Heroe Azul », reproduite en capture d'écran, qui cite elle-même un message diffusé sur les réseaux sociaux, sans en identifier l'auteur. Ce texte est aussi plus prudent que la publication X : il parle d'« environ 400 » militaires qui « seraient en train d'évaluer » un retrait, et non de 400 soldats qui veulent rentrer. En revanche, le mécontentement sur la paie a une base documentée. Selon La Prensa Gráfica (22 décembre), le Mouvement des travailleurs de la police (MTP), une organisation salvadorienne, dit avoir reçu des plaintes de soldats et de proches. Le journal explique que les militaires en Haïti touchent une prime mensuelle de 400 $ en plus de leur salaire : le total dépasse 800 $ et les fait passer dans une tranche où s'applique une retenue d'impôt sur le revenu de 10 %. Le ministère salvadorien de la Défense n'avait pas répondu aux questions du journal au moment de la publication. Une réponse à la publication X affirme par ailleurs que 300 soldats seraient rentrés d'Haïti dans la nuit et que l'aide promise aux familles des militaires morts serait prélevée sur la paie des soldats : l'annonce du 23 décembre confirme un retour d'une ampleur voisine (293 militaires), sans préciser la date des vols, mais aucune source trouvée ne confirme le prélèvement sur la paie. Le MTP disait avoir reçu des signalements sur la relève d'au moins 250 militaires cette semaine. La première relève, annoncée le 30 novembre, concernait 96 militaires sur environ 2 500, eux aussi remplacés par des volontaires. Le 17 décembre, la Présidence du Salvador a rappelé que la mission est « totalement volontaire » et que ceux qui veulent rentrer peuvent le demander sans représailles. L'accusation selon laquelle des officiers revendraient des rations à la troupe n'est pas confirmée non plus.",
    "date": "2026-12-22",
    "date_display": "22 décembre 2026",
    "date_precision": "day",
    "order": 0,
    "sources": [
+    {
+     "title": "Nouvelle relève volontaire de 293 militaires en Haïti (en espagnol)",
+     "site": "Secrétariat de presse de la Présidence du Salvador sur X",
+     "date": "23 déc. 2026",
+     "href": "https://x.com/SecPrensaSV/status/2135839145587007588"
+    },
+    {
+     "title": "Gobierno confirma relevo de 293 soldados salvadoreños que participaban en misión de Haití (en espagnol)",
+     "site": "La Prensa Gráfica",
+     "date": "23 déc. 2026",
+     "href": "https://www.laprensagrafica.com/elsalvador/goes-confirma-relevo-de-293-soldados-que-participaban-en-mision-de-haiti-20261223-0030.html"
+    },
+    {
+     "title": "Grupo de 293 militares regresa de Haití; suman 389 relevados (en espagnol)",
+     "site": "El Diario de Hoy",
+     "date": "23 déc. 2026",
+     "href": "https://www.eldiariodehoy.com/noticias/nacionales/haiti-el-salvador-bukele-violencia-pandillas/104832/2026/"
+    },
+    {
+     "title": "Bukele: 293 soldados salvadoreños de la misión en Haití decidieron regresar a El Salvador (en espagnol)",
+     "site": "EFE",
+     "date": "24 déc. 2026",
+     "href": "https://efe.com/mundo/2026-12-24/bukele-soldados-salvadorenos-regresan-mision-haiti/"
+    },
     {
      "title": "Bonificación para tropa Haití supone descuento mayor por rango salarial (en espagnol)",
      "site": "La Prensa Gráfica",
@@ -42,7 +66,9 @@
      "date": "22 déc. 2026",
      "href": "https://x.com/DastamSV/status/2135435562261565447"
     }
-   ]
+   ],
+   "updated": "2026-12-24",
+   "updated_display": "24 décembre 2026"
   },
   {
    "slug": "petro-bukele-massacre-carrefour-297-civils",

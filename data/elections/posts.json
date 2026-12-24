@@ -1,6 +1,52 @@
 {
  "posts": [
   {
+   "slug": "liste-dix-candidats-presidence-rejet-cep-26-decembre",
+   "title": "Une liste de dix candidats à la présidence dont le CEP s'apprêterait à rejeter le dossier",
+   "claim": "« D'après les informations dont nous disposons, plusieurs candidats à la présidence risquent de voir leur candidature rejetée pour divers motifs », suivi de dix noms et d'un motif attribué à chacun.",
+   "circulated": "X, le 23 déc. 2026, publication d'un compte d'information (environ 1 900 vues le 24 déc. au matin), reprise dans la nuit par un autre compte, qui précise que ces informations ne sont pas confirmées par le CEP",
+   "verdict": "Non vérifié",
+   "facts": "Au 24 décembre 2026 au matin, le Conseil électoral provisoire (CEP) n'a publié ni liste préliminaire ni décision de rejet, sur son site ou sur son compte X officiel @cep_haiti. La publication ne cite aucun document ni aucune source identifiée. Les dix personnes nommées figurent bien parmi les 33 inscrits à la présidence (liste nominative du CEP relevée le 16 décembre), mais rien ne permet de confirmer que leurs dossiers seront écartés, ni les motifs avancés. Nous ne reproduisons donc ni les noms ni ces motifs. Ce qui est établi : l'examen des dossiers est en cours. Un conseiller électoral a déclaré le 23 décembre au Nouvelliste qu'après le rapport du conseil juridique, le CEP travaille « sur chacun des dossiers de candidature » afin de publier la liste préliminaire le 26 décembre, en vérifiant le respect de l'article 153 du décret électoral. Selon le calendrier modifié par la note CEP/DC/109/26-27 du 1er décembre 2026, les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 : même une absence de la liste préliminaire ne serait donc pas forcément définitive. Par ailleurs, Le Nouvelliste a rapporté le 11 décembre que deux des 33 inscrits n'avaient pas déposé leurs pièces à temps; le CEP n'a pas publié leurs noms. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
+   "date": "2026-12-23",
+   "date_display": "23 décembre 2026",
+   "date_precision": "day",
+   "order": 0,
+   "section": "elections",
+   "sources": [
+    {
+     "title": "Liste préliminaire des candidats agréés : le CEP promet de respecter la date du 26 décembre",
+     "site": "Le Nouvelliste",
+     "date": "23 déc. 2026",
+     "href": "https://lenouvelliste.com/article/275238/liste-preliminaire-des-candidats-agrees-le-cep-promet-de-respecter-la-date-du-26-decembre",
+     "primary": true
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Notes et communiqués du CEP",
+     "site": "Conseil électoral provisoire",
+     "date": "consulté le 24 déc. 2026",
+     "href": "https://cephaiti.ht/notes-communiques/"
+    },
+    {
+     "title": "31 candidats à la présidence sur 33 ont fait le dépôt de leurs pièces avant la fin du processus",
+     "site": "Le Nouvelliste",
+     "date": "11 déc. 2026",
+     "href": "https://lenouvelliste.com/article/274876/31-candidats-a-la-presidence-sur-33-ont-fait-le-depot-de-leurs-pieces-avant-la-fin-du-processus"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "23 déc. 2026",
+     "href": "https://x.com/Globalinfos/status/2135868290341994797"
+    }
+   ]
+  },
+  {
    "slug": "candidature-muscadin-rejetee-cep",
    "title": "Le CEP aurait écarté la candidature de Jean Ernest Muscadin à la présidence",
    "claim": "Des informations circulant sur les réseaux sociaux depuis le début de la semaine du 14 décembre 2026 affirment que la candidature de Jean Ernest Muscadin, ancien commissaire du gouvernement de Miragoâne, à la présidence pourrait être ou serait écartée par le Conseil électoral provisoire (CEP).",
