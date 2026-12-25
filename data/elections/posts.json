@@ -1,12 +1,144 @@
 {
  "posts": [
   {
+   "slug": "primature-decide-candidats-ecartes-cep-hotel-kinam",
+   "title": "La Primature déciderait elle-même quels candidats seront écartés par le CEP",
+   "claim": "« Selon nos informations, c'est la Primature qui décide qui sera écarté ou non du processus électoral. »",
+   "circulated": "X, le 24 déc. 2026 au soir, publications de deux comptes d'information (environ 4 500 vues chacune le 25 déc. au matin)",
+   "verdict": "Non vérifié",
+   "facts": "Deux publications affirment que le premier ministre Alix Didier Fils-Aimé a rencontré le président du CEP le 24 décembre au soir dans un hôtel de Pétion-Ville. L'une dit que la Primature décide qui sera écarté; l'autre, au conditionnel, que le chef du gouvernement « ferait pression » pour écarter un candidat, sans le nommer. Les deux s'appuient sur « nos informations », sans document, photo ni source identifiée. Au 25 décembre au matin, nous n'avons trouvé ni confirmation ni démenti de la Primature ou du CEP, ni confirmation de la rencontre par un autre média. Une telle rencontre, même avérée, ne prouverait pas à elle seule que la Primature dicte la liste. Ce qui est établi : un conseiller électoral a déclaré au Nouvelliste, le 23 décembre, que le CEP examine chacun des dossiers après le rapport de son conseil juridique et vérifie le respect de l'article 153 du décret électoral. La liste préliminaire est attendue le 26 décembre; les contestations sont prévues du 26 au 28 décembre et la liste définitive le 18 janvier 2027 (note CEP/DC/109/26-27). Le contexte alimente les soupçons : le gouvernement a remplacé le directeur général du CEP en décembre, et AyiboPost a rapporté le 23 décembre, en citant deux cadres non nommés, que le premier ministre cherchait à prendre le contrôle de l'institution. Ces témoignages ne portent pas sur le choix des candidats à écarter. Cette vérification sera mise à jour si un élément vérifiable est publié.",
+   "order": 0,
+   "sources": [
+    {
+     "title": "Liste préliminaire des candidats agréés : le CEP promet de respecter la date du 26 décembre",
+     "site": "Le Nouvelliste",
+     "date": "23 déc. 2026",
+     "href": "https://lenouvelliste.com/article/275238/liste-preliminaire-des-candidats-agrees-le-cep-promet-de-respecter-la-date-du-26-decembre",
+     "primary": true
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Xavier Michon du PNUD sur la sellette, virement bancaire irrégulier",
+     "site": "AyiboPost",
+     "date": "23 déc. 2026",
+     "href": "https://ayibopost.com/xavier-michon-du-pnud-sur-la-sellette-virement-bancaire-irregulier/"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "24 déc. 2026",
+     "href": "https://x.com/Corvington_CM/status/2136281988210229483"
+    },
+    {
+     "title": "Publication analysée (deuxième compte)",
+     "site": "X",
+     "date": "24 déc. 2026",
+     "href": "https://x.com/RTConfiance/status/2136278828855001515"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_display": "24 décembre 2026",
+   "date_precision": "day",
+   "section": "elections"
+  },
+  {
+   "slug": "pnud-virement-216-millions-gourdes-compte-personnel-cep",
+   "title": "Le PNUD aurait reconnu un virement de 216,85 millions de gourdes sur le compte personnel d'un responsable du CEP",
+   "claim": "« Le PNUD reconnaît un virement irrégulier de 216,85 millions de gourdes du fonds électoral vers le compte personnel de l'ancien directeur du Conseil électoral provisoire. »",
+   "circulated": "X, le 24 déc. 2026 (diffusion limitée pour cette formulation; l'affaire elle-même est très commentée, avec environ 8 000 vues pour la publication d'AyiboPost)",
+   "verdict": "Trompeur",
+   "facts": "Le virement irrégulier est réel, mais pas ce montant. Dans une déclaration du 24 décembre 2026, le PNUD confirme qu'un transfert a été fait vers le compte bancaire personnel d'un responsable du CEP plutôt que vers un compte institutionnel, contrairement à ses procédures habituelles. Il ne mentionne aucun montant et ne nomme personne. Selon l'enquête d'AyiboPost (23 décembre), 216 850 000 gourdes représentent le total prévu par l'arrangement, en six tranches. Seule la première, de 36 141 666,67 gourdes, a été versée, puis l'accord a été annulé. Le PNUD affirme que les fonds ont été entièrement restitués au 17 novembre et qu'aucun fonds du projet n'a été perdu. Il a saisi son Bureau de l'audit et des investigations pour un examen indépendant, dont les conclusions ne sont pas connues. L'ancien directeur général du CEP a reconnu avoir reçu la somme; il soutient que le mécanisme avait été proposé par le PNUD et accepté par le Conseil, et que l'argent devait transiter par son compte vers les conseillers. Un conseiller électoral cité par AyiboPost affirme au contraire que le Conseil ignorait que la somme irait sur un compte personnel. À ce stade, aucune décision de justice ni conclusion d'audit trouvée n'établit un détournement.",
+   "order": 1,
+   "sources": [
+    {
+     "title": "UNDP Statement on the Management of Funds under Haiti's Electoral Assistance Project (en anglais)",
+     "site": "PNUD Haïti",
+     "date": "24 déc. 2026",
+     "href": "https://www.undp.org/fr/haiti/communiques/undp-statement-management-funds-under-haitis-electoral-assistance-project",
+     "primary": true
+    },
+    {
+     "title": "Xavier Michon du PNUD sur la sellette, virement bancaire irrégulier",
+     "site": "AyiboPost",
+     "date": "23 déc. 2026",
+     "href": "https://ayibopost.com/xavier-michon-du-pnud-sur-la-sellette-virement-bancaire-irregulier/"
+    },
+    {
+     "title": "Haïti – Le PNUD confirme le virement de plus de 36 millions de gourdes sur le compte personnel de l'ex-directeur général du CEP",
+     "site": "RHINEWS",
+     "date": "24 déc. 2026",
+     "href": "https://www.rhinews.com/politique/haiti-le-pnud-confirme-le-virement-de-plus-de-36-millions-de-gourdes-sur-le-compte-personnel-de-lex-directeur-general-du-cep-et-saisit-son-bureau-de-laudit-et-des-investigations/"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "24 déc. 2026",
+     "href": "https://x.com/delv_ACTU/status/2136154276716032262"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_display": "24 décembre 2026",
+   "date_precision": "day",
+   "section": "elections"
+  },
+  {
+   "slug": "resultats-preliminaires-presidentielle-meeks-washington-cep",
+   "title": "Le CEP serait « à quelques heures des résultats préliminaires de la présidentielle »",
+   "claim": "« À quelques heures des résultats préliminaires de la présidentielle, le congressman Gregory Meeks, président de la Commission des affaires étrangères de la Chambre basse américaine, prévient le CEP. »",
+   "circulated": "X, le 24 déc. 2026 (environ 3 500 vues le 25 déc. au matin)",
+   "verdict": "Trompeur",
+   "facts": "Personne n'a encore voté : le premier tour est prévu le 18 juillet 2027. Ce que le CEP doit publier le 26 décembre 2026, c'est la liste préliminaire des candidats agréés, pas des résultats (note CEP/DC/109/26-27). La déclaration de Gregory Meeks est en revanche authentique. Dans un message publié le 24 décembre par le compte @HouseForeign, il se fait l'écho de l'Organisation des États américains (OEA) : les personnes sanctionnées, les membres de gangs et leurs associés ne devraient en aucun cas pouvoir se présenter. Il ne nomme aucun candidat. Deux précisions : ce message le présente comme président élu (« chair-elect ») de la commission, donc pas encore en fonction; l'auteur de la publication analysée l'avait d'ailleurs écrit correctement quatre minutes plus tôt. Et il s'agit de la position d'un parlementaire, pas d'une décision du gouvernement américain, même si certains comptes titrent que « Washington » met en garde le CEP. Cette prise de position ne change pas les règles : le décret électoral haïtien ne retient comme motif d'inéligibilité que les sanctions du Conseil de sécurité de l'ONU, et c'est au CEP de se prononcer sur les dossiers.",
+   "order": 2,
+   "sources": [
+    {
+     "title": "Déclaration de Gregory Meeks sur l'éligibilité des candidats en Haïti (en anglais)",
+     "site": "@HouseForeign sur X",
+     "date": "24 déc. 2026",
+     "href": "https://x.com/HouseForeign/status/2136142880712327337",
+     "primary": true
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Élections en Haïti : Gregory Meeks appelle à exclure les personnes sanctionnées, les membres de gangs et leurs associés",
+     "site": "Juno7",
+     "date": "24 déc. 2026",
+     "href": "https://www.juno7.ht/elections-haiti-gregory-meeks-candidats-sanctionnes/"
+    },
+    {
+     "title": "Avis CDL-AD(2026)035 sur l'inéligibilité des personnes faisant l'objet de sanctions du Conseil de sécurité des Nations Unies",
+     "site": "Commission de Venise",
+     "date": "15 déc. 2026",
+     "href": "https://www.coe.int/en/web/venice-commission/-/cdl-ad-2026-035-f"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "24 déc. 2026",
+     "href": "https://x.com/GarryGPPC/status/2136170429114884402"
+    }
+   ],
+   "date": "2026-12-24",
+   "date_display": "24 décembre 2026",
+   "date_precision": "day",
+   "section": "elections"
+  },
+  {
    "slug": "liste-dix-candidats-presidence-rejet-cep-26-decembre",
    "title": "Une liste de dix candidats à la présidence dont le CEP s'apprêterait à rejeter le dossier",
    "claim": "« D'après les informations dont nous disposons, plusieurs candidats à la présidence risquent de voir leur candidature rejetée pour divers motifs », suivi de dix noms et d'un motif attribué à chacun.",
    "circulated": "X, le 23 déc. 2026, publication d'un compte d'information (environ 1 900 vues le 24 déc. au matin), reprise dans la nuit par un autre compte, qui précise que ces informations ne sont pas confirmées par le CEP",
    "verdict": "Non vérifié",
-   "facts": "Au 24 décembre 2026 au matin, le Conseil électoral provisoire (CEP) n'a publié ni liste préliminaire ni décision de rejet, sur son site ou sur son compte X officiel @cep_haiti. La publication ne cite aucun document ni aucune source identifiée. Les dix personnes nommées figurent bien parmi les 33 inscrits à la présidence (liste nominative du CEP relevée le 16 décembre), mais rien ne permet de confirmer que leurs dossiers seront écartés, ni les motifs avancés. Nous ne reproduisons donc ni les noms ni ces motifs. Ce qui est établi : l'examen des dossiers est en cours. Un conseiller électoral a déclaré le 23 décembre au Nouvelliste qu'après le rapport du conseil juridique, le CEP travaille « sur chacun des dossiers de candidature » afin de publier la liste préliminaire le 26 décembre, en vérifiant le respect de l'article 153 du décret électoral. Selon le calendrier modifié par la note CEP/DC/109/26-27 du 1er décembre 2026, les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 : même une absence de la liste préliminaire ne serait donc pas forcément définitive. Par ailleurs, Le Nouvelliste a rapporté le 11 décembre que deux des 33 inscrits n'avaient pas déposé leurs pièces à temps; le CEP n'a pas publié leurs noms. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
+   "facts": "Mise à jour du 25 décembre 2026 : le 24 décembre, Rezo Nòdwès a écrit que moins de 25 des 33 inscrits à la présidence auraient satisfait aux critères, en citant le compte à l'origine de cette liste et une source anonyme proche du CEP. Le média précise lui-même que cela reste à confirmer le 26 décembre. Au 25 décembre au matin, le CEP n'a toujours publié aucune liste : le verdict ne change pas. Au 24 décembre 2026 au matin, le Conseil électoral provisoire (CEP) n'a publié ni liste préliminaire ni décision de rejet, sur son site ou sur son compte X officiel @cep_haiti. La publication ne cite aucun document ni aucune source identifiée. Les dix personnes nommées figurent bien parmi les 33 inscrits à la présidence (liste nominative du CEP relevée le 16 décembre), mais rien ne permet de confirmer que leurs dossiers seront écartés, ni les motifs avancés. Nous ne reproduisons donc ni les noms ni ces motifs. Ce qui est établi : l'examen des dossiers est en cours. Un conseiller électoral a déclaré le 23 décembre au Nouvelliste qu'après le rapport du conseil juridique, le CEP travaille « sur chacun des dossiers de candidature » afin de publier la liste préliminaire le 26 décembre, en vérifiant le respect de l'article 153 du décret électoral. Selon le calendrier modifié par la note CEP/DC/109/26-27 du 1er décembre 2026, les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 : même une absence de la liste préliminaire ne serait donc pas forcément définitive. Par ailleurs, Le Nouvelliste a rapporté le 11 décembre que deux des 33 inscrits n'avaient pas déposé leurs pièces à temps; le CEP n'a pas publié leurs noms. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
    "date": "2026-12-23",
    "date_display": "23 décembre 2026",
    "date_precision": "day",
@@ -19,6 +151,12 @@
      "date": "23 déc. 2026",
      "href": "https://lenouvelliste.com/article/275238/liste-preliminaire-des-candidats-agrees-le-cep-promet-de-respecter-la-date-du-26-decembre",
      "primary": true
+    },
+    {
+     "title": "Haïti – Présidentielle : moins de 25 des 33 candidats inscrits seraient agréés pour poursuivre la course",
+     "site": "Rezo Nòdwès",
+     "date": "24 déc. 2026",
+     "href": "https://rezonodwes.com/2026/12/haiti-presidentielle-moins-de-25-des-33-candidats-inscrits-seraient-agrees-pour-poursuivre-la-course-mais-quelle-course-et-pour-quand/"
     },
     {
      "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
@@ -44,7 +182,9 @@
      "date": "23 déc. 2026",
      "href": "https://x.com/Globalinfos/status/2135868290341994797"
     }
-   ]
+   ],
+   "updated": "2026-12-25",
+   "updated_display": "25 décembre 2026"
   },
   {
    "slug": "candidature-muscadin-rejetee-cep",
