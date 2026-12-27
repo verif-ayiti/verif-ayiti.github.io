@@ -1,6 +1,64 @@
 {
  "posts": [
   {
+   "slug": "liste-19-candidats-presidence-agrees-cep-circule-27-decembre",
+   "title": "Une liste de 19 candidats à la présidence « agréés » par le CEP circule avant toute publication officielle",
+   "claim": "« 19 candidats à la présidence sont retenus par le Conseil électoral provisoire sur les 33 inscrits », suivi de 19 noms et, dans certaines reprises, des noms de personnalités présentées comme écartées.",
+   "circulated": "X et médias en ligne, le 27 déc. 2026 dès l'aube (publication du média Clin D'oeil sur X vers 5 h 45, heure d'Haïti, environ 4 200 vues vers 8 h), reprise ensuite par plusieurs radios et sites d'information",
+   "verdict": "Non vérifié",
+   "facts": "Le 27 décembre 2026 vers 8 h 15 (heure d'Haïti), le Conseil électoral provisoire (CEP) n'avait publié aucune liste de candidats agréés, ni sur son site cephaiti.ht ni sur son compte X officiel @cep_haiti, dont la dernière publication date du 25 décembre. L'une des premières diffusions repérées sur X est celle du média en ligne Clin D'oeil, que cite Vant Bèf Info; elle ne s'accompagne d'aucun document signé du CEP. La liste a ensuite été reprise par de nombreux médias, souvent au conditionnel. Juno7 la décrit comme une liste « mise en circulation » et souligne que le document ne précise pas pourquoi les 14 autres inscrits n'y figurent pas. Certaines reprises sur X indiquent « Source : CEP », ce que rien ne confirme à ce stade. Le total de 33 inscriptions correspond bien au tableau public du CEP, mais cela ne prouve pas l'authenticité de la liste. Nous ne reproduisons pas les noms tant que le CEP ne les a pas publiés. Ce qui est établi : selon sa note de presse CEP/DC/109/26-27, le CEP devait afficher la liste préliminaire le 26 décembre; il ne l'a pas fait à cette date et n'avait annoncé aucune nouvelle date le 27 au matin. Dans sa note du 25 décembre, il précise que l'examen des dossiers est en cours et que le dépôt d'une candidature ne confère pas automatiquement la qualité de candidat agréé. Les contestations étaient prévues du 26 au 28 décembre et la liste définitive est attendue le 18 janvier 2027 : même une liste préliminaire officielle pourrait encore changer. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
+   "order": -1,
+   "sources": [
+    {
+     "title": "Examen des dossiers de candidature en vue des prochaines élections générales (note du CEP)",
+     "site": "Conseil électoral provisoire",
+     "date": "25 déc. 2026",
+     "href": "https://cephaiti.ht/examen-des-dossiers-de-candidature-en-vue-des-prochaines-elections-generales/",
+     "primary": true
+    },
+    {
+     "title": "Note de presse CEP/DC/109/26-27 : modification de certaines échéances du calendrier électoral (PDF)",
+     "site": "Conseil électoral provisoire",
+     "date": "1er déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-109.pdf"
+    },
+    {
+     "title": "Compte X officiel du CEP (aucune liste publiée au 27 déc. au matin)",
+     "site": "X",
+     "date": "consulté le 27 déc. 2026",
+     "href": "https://x.com/cep_haiti"
+    },
+    {
+     "title": "Présidentielle en Haïti : 19 noms sur une liste préliminaire",
+     "site": "Juno7",
+     "date": "27 déc. 2026",
+     "href": "https://www.juno7.ht/haiti-presidentielle-19-candidats"
+    },
+    {
+     "title": "Le CEP aurait retenu 19 candidats, selon une liste publiée par Clin D'œil",
+     "site": "Vant Bèf Info sur X",
+     "date": "27 déc. 2026",
+     "href": "https://x.com/vantbefinfo/status/2137166589526962543"
+    },
+    {
+     "title": "Le CEP n'a pas publié la liste préliminaire à la date prévue du 26 décembre",
+     "site": "L'Écho Haïtien sur X",
+     "date": "27 déc. 2026",
+     "href": "https://x.com/LEchoHatien/status/2137157893115748491"
+    },
+    {
+     "title": "Publication analysée",
+     "site": "X",
+     "date": "27 déc. 2026",
+     "href": "https://x.com/clindoeilinfo1/status/2137138202171371698"
+    }
+   ],
+   "date": "2026-12-27",
+   "date_display": "27 décembre 2026",
+   "date_precision": "day",
+   "section": "elections"
+  },
+  {
    "slug": "conseillers-electoraux-candidats-ecartes-agrees-listes-contradictoires",
    "title": "Deux conseillers électoraux auraient confirmé quels candidats à la présidence sont écartés et lesquels sont agréés",
    "claim": "« Deux conseillers électoraux nous reconfirment le rejet et la validation de plusieurs candidatures à la présidence », suivi de noms de candidats présentés comme « écartés » ou « agréés ».",
