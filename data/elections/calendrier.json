@@ -15,11 +15,7 @@
   },
   {
    "date": "2026-12-26",
-   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée à cette date : au 27 décembre au matin, le CEP ne l'avait pas publiée et n'avait pas annoncé de nouvelle date"
-  },
-  {
-   "date": "2026-12-30",
-   "label": "Fin de l'inscription en ligne et du dépôt des pièces des candidats aux collectivités territoriales (maire, CASEC, ASEC) auprès des BEC (note CEP/DC/107-2526)"
+   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27)"
   },
   {
    "date": "2027-01-15",
@@ -28,6 +24,10 @@
   {
    "date": "2027-01-18",
    "label": "Publication de la liste définitive des candidats (président, sénateurs, députés), reportée du 11 au 18 janvier 2027 par la note CEP/DC/109/26-27"
+  },
+  {
+   "date": "2027-01-30",
+   "label": "Fin de l'inscription en ligne des candidats aux collectivités territoriales (maire, CASEC, ASEC), prorogée du 30 décembre 2026 au 30 janvier 2027 par la note CEP/DC/131/26-27 du 27 décembre 2026; dépôt de leurs pièces prorogé au 1er mars 2027"
   },
   {
    "date": "2027-07-18",
@@ -59,15 +59,15 @@
   },
   {
    "ref": "13.3",
-   "activite": "Inscription en ligne des candidats aux collectivités territoriales (fin repoussée du 30 nov. au 30 déc. 2026 par la note CEP/DC/107-2526)",
+   "activite": "Inscription en ligne des candidats aux collectivités territoriales (fin repoussée du 30 nov. au 30 déc. 2026 par la note CEP/DC/107-2526, puis prorogée au 30 janv. 2027 par la note CEP/DC/131/26-27 du 27 déc. 2026)",
    "debut": "2026-08-20",
-   "fin": "2026-12-30"
+   "fin": "2027-01-30"
   },
   {
    "ref": "13.5",
-   "activite": "Dépôt des pièces requises pour les candidats aux collectivités territoriales",
+   "activite": "Dépôt des pièces requises pour les candidats aux collectivités territoriales (prorogé au 1er mars 2027 par la note CEP/DC/131/26-27 du 27 déc. 2026)",
    "debut": "2026-08-20",
-   "fin": "2026-12-30"
+   "fin": "2027-03-01"
   },
   {
    "ref": "13.4",
@@ -89,7 +89,7 @@
   },
   {
    "ref": "13.8",
-   "activite": "Affichage de la liste préliminaire : présidentielle, sénatoriale, députation (reporté du 15 au 26 déc. 2026 par la note CEP/DC/109/26-27)",
+   "activite": "Affichage de la liste préliminaire : présidentielle, sénatoriale, députation (reporté du 15 au 26 déc. 2026 par la note CEP/DC/109/26-27; publiée le 27 déc. 2026 par la note CEP/DC/130/26-27)",
    "debut": "2026-12-26",
    "fin": "2026-12-26"
   },
@@ -246,6 +246,20 @@
    "resume": "Le CEP rappelle qu'une candidature au statut « saisi » doit passer au statut « soumis » pour être officiellement prise en compte; une fois soumise, elle ne peut plus être modifiée et les pièces physiques doivent être déposées au BEC ou au BED. Pour la présidence, le Sénat et la députation, la soumission en ligne et le dépôt des pièces restent possibles jusqu'au 10 décembre 2026 à 23 h 59; pour les collectivités territoriales, jusqu'au 30 décembre 2026 à 23 h 59.",
    "href": "https://cephaiti.ht/toute-candidature-saisie-doit-obligatoirement-etre-soumise-sur-la-plateforme-dinscription-en-ligne/",
    "statut": "En vigueur (modifie les échéances 13.6 à 13.36)"
+  },
+  {
+   "date_publication": "2026-12-27",
+   "titre": "Note CEP/DC/130/26-27 : publication de la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation",
+   "resume": "Le CEP publie, avec un jour de retard sur la date du 26 décembre, la liste préliminaire des candidats agréés. Pour la présidence, 19 des 33 personnes inscrites en ligne y figurent comme agréées. La liste définitive reste prévue le 18 janvier 2027.",
+   "href": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/",
+   "statut": "Publiée"
+  },
+  {
+   "date_publication": "2026-12-27",
+   "titre": "Note CEP/DC/131/26-27 : prorogation au 30 janvier 2027 de l'inscription en ligne des candidats aux collectivités territoriales et au 1er mars 2027 du dépôt des pièces",
+   "resume": "L'inscription en ligne des candidats aux collectivités territoriales (maire, CASEC, ASEC) est prorogée jusqu'au 30 janvier 2027, et le dépôt des pièces de leurs dossiers jusqu'au 1er mars 2027. La note ne modifie pas les dates des scrutins.",
+   "href": "https://cephaiti.ht/le-cep-proroge-au-30-janvier-2027-le-delai-dinscription-en-ligne-des-candidats-aux-collectivites-territoriales-et-au-1er-mars-2027-celui-du-depot-des-pieces/",
+   "statut": "En vigueur"
   }
  ],
  "source_modifications": "https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf"

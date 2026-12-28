@@ -1,14 +1,85 @@
 {
  "posts": [
   {
+   "slug": "document-motifs-rejet-candidatures-presidence-attribue-cep",
+   "title": "Un document attribué au CEP exposerait les motifs du rejet de 12 candidatures à la présidence",
+   "claim": "« Le CEP donne les motifs du rejet de candidature » de prétendants à la présidence, selon un document intitulé « Président : motifs de rejet de candidature » qui attribue un ou plusieurs motifs à 12 des 14 inscrits absents de la liste préliminaire.",
+   "circulated": "X et médias en ligne, à partir du 27 déc. 2026 en après-midi (publication de Radio Métronome vers 11 h 38, heure d'Haïti, environ 52 400 vues le 28 déc. au matin), repris ensuite par plusieurs médias, dont certains précisent que l'authenticité du document n'est pas confirmée",
+   "verdict": "Non vérifié",
+   "facts": "Le 27 décembre 2026, le Conseil électoral provisoire (CEP) a publié la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27) : 19 des 33 personnes inscrites en ligne à la présidence y figurent. La note ne donne aucun motif pour les 14 autres. Dans les heures suivantes, un document présenté comme émanant du CEP et exposant des motifs de rejet pour 12 de ces 14 personnes a été largement relayé. Au 28 décembre au matin, nous ne l'avons trouvé ni sur le site du CEP, ni parmi les documents de sa médiathèque en ligne, ni dans les publications de son compte X officiel @cep_haiti, qui a relayé la note 130 et la note 131 sur la prorogation des inscriptions aux collectivités territoriales. Plusieurs médias restent prudents : PressLakay écrit que le document est « attribué » au CEP et que « son authenticité n'est pas confirmée »; Le Quotidien 509 parle d'un document « que nous avons consulté », sans dire d'où il vient. D'autres reprises l'attribuent directement au CEP. Les versions qui circulent ne concordent pas toutes : une infographie présentée comme tirée d'un « document du CEP » ajoute des motifs pour les deux inscrits qui n'avaient pas déposé leurs pièces, alors que les autres reprises indiquent que ces deux personnes ne figurent pas dans le document. Nous ne reproduisons pas les motifs attribués aux personnes nommées tant que leur origine officielle n'est pas établie. Ce qui est établi : la liste préliminaire est publique, elle est susceptible de contestation, et la liste définitive est prévue le 18 janvier 2027. Des candidats et des structures politiques absents de la liste ont annoncé des recours. Cette vérification sera mise à jour si le CEP publie ou confirme ces motifs.",
+   "order": -2,
+   "sources": [
+    {
+     "title": "Publication de la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/",
+     "primary": true
+    },
+    {
+     "title": "Compte X officiel du CEP (notes 130 et 131 relayées, aucun document de motifs)",
+     "site": "X",
+     "date": "consulté le 28 déc. 2026",
+     "href": "https://x.com/cep_haiti"
+    },
+    {
+     "title": "Un document attribué au CEP avance les raisons de l'écartement de douze prétendants; authenticité non confirmée",
+     "site": "PressLakay sur X",
+     "date": "27 déc. 2026",
+     "href": "https://x.com/PressLakay/status/2137314447739723991"
+    },
+    {
+     "title": "Trois candidats sous sanctions écartés avec un certificat de police « positif »",
+     "site": "Le Quotidien 509",
+     "date": "27 déc. 2026",
+     "href": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
+    },
+    {
+     "title": "Présidentielle en Haïti : les 14 absents de la liste du CEP (la note du CEP ne précise pas les motifs)",
+     "site": "Juno7",
+     "date": "27 déc. 2026",
+     "href": "https://www.juno7.ht/haiti-14-candidats-absents-cep"
+    },
+    {
+     "title": "Publication présentant les motifs comme donnés par le CEP",
+     "site": "Radio Métronome sur X",
+     "date": "27 déc. 2026",
+     "href": "https://x.com/Radio_Metronome/status/2137226493222642155"
+    },
+    {
+     "title": "Publication présentant les motifs comme donnés par le CEP",
+     "site": "Gazette Haïti sur X",
+     "date": "27 déc. 2026",
+     "href": "https://x.com/GazetteHaiti/status/2137304720683282825"
+    }
+   ],
+   "date": "2026-12-28",
+   "date_display": "28 décembre 2026",
+   "date_precision": "day",
+   "section": "elections"
+  },
+  {
    "slug": "liste-19-candidats-presidence-agrees-cep-circule-27-decembre",
    "title": "Une liste de 19 candidats à la présidence « agréés » par le CEP circule avant toute publication officielle",
    "claim": "« 19 candidats à la présidence sont retenus par le Conseil électoral provisoire sur les 33 inscrits », suivi de 19 noms et, dans certaines reprises, des noms de personnalités présentées comme écartées.",
    "circulated": "X et médias en ligne, le 27 déc. 2026 dès l'aube (publication du média Clin D'oeil sur X vers 5 h 45, heure d'Haïti, environ 4 200 vues vers 8 h), reprise ensuite par plusieurs radios et sites d'information",
-   "verdict": "Non vérifié",
-   "facts": "Le 27 décembre 2026 vers 8 h 15 (heure d'Haïti), le Conseil électoral provisoire (CEP) n'avait publié aucune liste de candidats agréés, ni sur son site cephaiti.ht ni sur son compte X officiel @cep_haiti, dont la dernière publication date du 25 décembre. L'une des premières diffusions repérées sur X est celle du média en ligne Clin D'oeil, que cite Vant Bèf Info; elle ne s'accompagne d'aucun document signé du CEP. La liste a ensuite été reprise par de nombreux médias, souvent au conditionnel. Juno7 la décrit comme une liste « mise en circulation » et souligne que le document ne précise pas pourquoi les 14 autres inscrits n'y figurent pas. Certaines reprises sur X indiquent « Source : CEP », ce que rien ne confirme à ce stade. Le total de 33 inscriptions correspond bien au tableau public du CEP, mais cela ne prouve pas l'authenticité de la liste. Nous ne reproduisons pas les noms tant que le CEP ne les a pas publiés. Ce qui est établi : selon sa note de presse CEP/DC/109/26-27, le CEP devait afficher la liste préliminaire le 26 décembre; il ne l'a pas fait à cette date et n'avait annoncé aucune nouvelle date le 27 au matin. Dans sa note du 25 décembre, il précise que l'examen des dossiers est en cours et que le dépôt d'une candidature ne confère pas automatiquement la qualité de candidat agréé. Les contestations étaient prévues du 26 au 28 décembre et la liste définitive est attendue le 18 janvier 2027 : même une liste préliminaire officielle pourrait encore changer. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
+   "verdict": "Vrai",
+   "facts": "Mise à jour du 28 décembre 2026 : le CEP a publié sa liste préliminaire le dimanche 27 décembre 2026, par sa note de presse CEP/DC/130/26-27, mise en ligne sur son site vers 8 h 17 (heure d'Haïti), soit peu après notre relevé de la veille, et relayée sur son compte X officiel vers 9 h 06. Pour la présidence, la liste préliminaire des candidats agréés compte 19 noms sur les 33 inscriptions en ligne. Ces 19 noms sont les mêmes que ceux de la liste diffusée dès l'aube du 27 décembre, malgré quelques différences d'orthographe dans les reprises. L'affirmation selon laquelle 19 des 33 inscrits étaient retenus correspond donc à la liste préliminaire officielle : le verdict passe de « Non vérifié » à « Vrai ». Deux réserves demeurent. La liste qui circulait n'était accompagnée d'aucun document signé du CEP, et la mention « Source : CEP » de certaines reprises n'était pas vérifiable avant la publication officielle. Et cette liste est préliminaire : elle peut encore changer à l'issue des contestations, la liste définitive étant prévue le 18 janvier 2027. Le 27 décembre 2026 vers 8 h 15 (heure d'Haïti), le Conseil électoral provisoire (CEP) n'avait publié aucune liste de candidats agréés, ni sur son site cephaiti.ht ni sur son compte X officiel @cep_haiti, dont la dernière publication date du 25 décembre. L'une des premières diffusions repérées sur X est celle du média en ligne Clin D'oeil, que cite Vant Bèf Info; elle ne s'accompagne d'aucun document signé du CEP. La liste a ensuite été reprise par de nombreux médias, souvent au conditionnel. Juno7 la décrit comme une liste « mise en circulation » et souligne que le document ne précise pas pourquoi les 14 autres inscrits n'y figurent pas. Certaines reprises sur X indiquent « Source : CEP », ce que rien ne confirme à ce stade. Le total de 33 inscriptions correspond bien au tableau public du CEP, mais cela ne prouve pas l'authenticité de la liste. Nous ne reproduisons pas les noms tant que le CEP ne les a pas publiés. Ce qui est établi : selon sa note de presse CEP/DC/109/26-27, le CEP devait afficher la liste préliminaire le 26 décembre; il ne l'a pas fait à cette date et n'avait annoncé aucune nouvelle date le 27 au matin. Dans sa note du 25 décembre, il précise que l'examen des dossiers est en cours et que le dépôt d'une candidature ne confère pas automatiquement la qualité de candidat agréé. Les contestations étaient prévues du 26 au 28 décembre et la liste définitive est attendue le 18 janvier 2027 : même une liste préliminaire officielle pourrait encore changer. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
    "order": -1,
    "sources": [
+    {
+     "title": "Publication de la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/",
+     "primary": true
+    },
+    {
+     "title": "Liste préliminaire des candidats agréés à la présidence et au Sénat (PDF joint à la note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf"
+    },
     {
      "title": "Examen des dossiers de candidature en vue des prochaines élections générales (note du CEP)",
      "site": "Conseil électoral provisoire",
@@ -56,7 +127,9 @@
    "date": "2026-12-27",
    "date_display": "27 décembre 2026",
    "date_precision": "day",
-   "section": "elections"
+   "section": "elections",
+   "updated": "2026-12-28",
+   "updated_display": "28 décembre 2026"
   },
   {
    "slug": "conseillers-electoraux-candidats-ecartes-agrees-listes-contradictoires",
@@ -64,9 +137,22 @@
    "claim": "« Deux conseillers électoraux nous reconfirment le rejet et la validation de plusieurs candidatures à la présidence », suivi de noms de candidats présentés comme « écartés » ou « agréés ».",
    "circulated": "X, le 25 déc. 2026 (environ 11 700 vues le 26 déc. au matin); une autre liste a été publiée dans la soirée par un deuxième compte (environ 530 vues)",
    "verdict": "Non vérifié",
-   "facts": "Au 26 décembre 2026 au matin, nous n'avons trouvé aucune liste de candidats agréés ou écartés publiée par le Conseil électoral provisoire (CEP), sur son site ou sur son compte X officiel @cep_haiti. La publication attribue ses informations à deux conseillers électoraux, sans les nommer et sans fournir de document. Surtout, les listes qui circulent se contredisent. Un deuxième compte, qui cite « une source proche du CEP », présente comme exclu un candidat que la première publication donne pour agréé; il précise lui-même que le CEP poursuivait l'examen des candidatures le 25 décembre à 21 h. De plus, deux des candidats dits « agréés » figuraient dans la liste de dix noms menacés de rejet diffusée le 23 décembre. Ces listes ne peuvent donc pas toutes être exactes. Nous ne reproduisons pas les noms : les personnes citées figurent parmi les 33 inscrits à la présidence, mais rien ne permet de confirmer le sort de leur dossier. Ce qui est établi : dans une note de presse du 25 décembre, rapportée par Vant Bèf Info et Radio Métronome, le CEP indique que la vérification des dossiers est en cours et que le dépôt d'une candidature ne vaut pas agrément. La liste préliminaire est attendue le 26 décembre. Les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 (note CEP/DC/109/26-27) : une absence de la liste préliminaire ne serait donc pas forcément définitive. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
+   "facts": "Mise à jour du 28 décembre 2026 : la liste préliminaire des candidats agréés à la présidence publiée par le CEP le 27 décembre 2026 (note CEP/DC/130/26-27) contredit en partie ces listes. Joanas Gué, présenté comme écarté par la première publication, figure parmi les 19 candidats agréés. À l'inverse, Jacky Lumarque et Jocelerme Privert, présentés comme agréés par cette même publication, ne figurent pas sur la liste préliminaire. Les autres noms cités correspondent à la liste officielle. Ces listes attribuées à des conseillers électoraux n'étaient donc pas exactes, et le verdict reste « Non vérifié » quant à leur origine; sur le fond, elles sont en partie démenties par la liste préliminaire du CEP. Au 26 décembre 2026 au matin, nous n'avons trouvé aucune liste de candidats agréés ou écartés publiée par le Conseil électoral provisoire (CEP), sur son site ou sur son compte X officiel @cep_haiti. La publication attribue ses informations à deux conseillers électoraux, sans les nommer et sans fournir de document. Surtout, les listes qui circulent se contredisent. Un deuxième compte, qui cite « une source proche du CEP », présente comme exclu un candidat que la première publication donne pour agréé; il précise lui-même que le CEP poursuivait l'examen des candidatures le 25 décembre à 21 h. De plus, deux des candidats dits « agréés » figuraient dans la liste de dix noms menacés de rejet diffusée le 23 décembre. Ces listes ne peuvent donc pas toutes être exactes. Nous ne reproduisons pas les noms : les personnes citées figurent parmi les 33 inscrits à la présidence, mais rien ne permet de confirmer le sort de leur dossier. Ce qui est établi : dans une note de presse du 25 décembre, rapportée par Vant Bèf Info et Radio Métronome, le CEP indique que la vérification des dossiers est en cours et que le dépôt d'une candidature ne vaut pas agrément. La liste préliminaire est attendue le 26 décembre. Les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 (note CEP/DC/109/26-27) : une absence de la liste préliminaire ne serait donc pas forcément définitive. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
    "order": -1,
    "sources": [
+    {
+     "title": "Publication de la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/",
+     "primary": true
+    },
+    {
+     "title": "Liste préliminaire des candidats agréés à la présidence et au Sénat (PDF joint à la note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf"
+    },
     {
      "title": "Élections en Haïti : le CEP vérifie les dossiers de candidature avant la liste préliminaire",
      "site": "Vant Bèf Info",
@@ -109,8 +195,8 @@
    "date_display": "25 décembre 2026",
    "date_precision": "day",
    "section": "elections",
-   "updated": "2026-12-26",
-   "updated_display": "26 décembre 2026"
+   "updated": "2026-12-28",
+   "updated_display": "28 décembre 2026"
   },
   {
    "slug": "primature-decide-candidats-ecartes-cep-hotel-kinam",
@@ -264,13 +350,26 @@
    "claim": "« D'après les informations dont nous disposons, plusieurs candidats à la présidence risquent de voir leur candidature rejetée pour divers motifs », suivi de dix noms et d'un motif attribué à chacun.",
    "circulated": "X, le 23 déc. 2026, publication d'un compte d'information (environ 1 900 vues le 24 déc. au matin), reprise dans la nuit par un autre compte, qui précise que ces informations ne sont pas confirmées par le CEP",
    "verdict": "Non vérifié",
-   "facts": "Mise à jour du 26 décembre 2026 : d'autres listes de candidats « écartés » ou « agréés » ont circulé le 25 décembre, et elles se contredisent. Deux des dix personnes nommées ici y sont même présentées comme agréées. Au 26 décembre au matin, nous n'avons trouvé aucune liste publiée par le CEP : le verdict ne change pas (voir notre vérification du 25 décembre sur ces listes contradictoires). Mise à jour du 25 décembre 2026 : le 24 décembre, Rezo Nòdwès a écrit que moins de 25 des 33 inscrits à la présidence auraient satisfait aux critères, en citant le compte à l'origine de cette liste et une source anonyme proche du CEP. Le média précise lui-même que cela reste à confirmer le 26 décembre. Au 25 décembre au matin, le CEP n'a toujours publié aucune liste : le verdict ne change pas. Au 24 décembre 2026 au matin, le Conseil électoral provisoire (CEP) n'a publié ni liste préliminaire ni décision de rejet, sur son site ou sur son compte X officiel @cep_haiti. La publication ne cite aucun document ni aucune source identifiée. Les dix personnes nommées figurent bien parmi les 33 inscrits à la présidence (liste nominative du CEP relevée le 16 décembre), mais rien ne permet de confirmer que leurs dossiers seront écartés, ni les motifs avancés. Nous ne reproduisons donc ni les noms ni ces motifs. Ce qui est établi : l'examen des dossiers est en cours. Un conseiller électoral a déclaré le 23 décembre au Nouvelliste qu'après le rapport du conseil juridique, le CEP travaille « sur chacun des dossiers de candidature » afin de publier la liste préliminaire le 26 décembre, en vérifiant le respect de l'article 153 du décret électoral. Selon le calendrier modifié par la note CEP/DC/109/26-27 du 1er décembre 2026, les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 : même une absence de la liste préliminaire ne serait donc pas forcément définitive. Par ailleurs, Le Nouvelliste a rapporté le 11 décembre que deux des 33 inscrits n'avaient pas déposé leurs pièces à temps; le CEP n'a pas publié leurs noms. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
+   "facts": "Mise à jour du 28 décembre 2026 : la liste préliminaire des candidats agréés à la présidence publiée par le CEP le 27 décembre 2026 (note CEP/DC/130/26-27) permet de confronter cette liste de dix noms aux décisions officielles. Neuf des dix personnes présentées comme risquant un rejet ne figurent pas parmi les 19 candidats agréés. La dixième, Joanas Gué (KAPAB), y figure au contraire comme agréée. La liste ne s'est donc pas vérifiée entièrement. Les motifs avancés par la publication ne peuvent pas être confrontés à une source officielle : le CEP n'a publié sur son site aucun document exposant les motifs de ses décisions. Le verdict reste « Non vérifié » pour l'ensemble de la liste et de ses motifs; la liste préliminaire peut encore changer avant la liste définitive du 18 janvier 2027. Mise à jour du 26 décembre 2026 : d'autres listes de candidats « écartés » ou « agréés » ont circulé le 25 décembre, et elles se contredisent. Deux des dix personnes nommées ici y sont même présentées comme agréées. Au 26 décembre au matin, nous n'avons trouvé aucune liste publiée par le CEP : le verdict ne change pas (voir notre vérification du 25 décembre sur ces listes contradictoires). Mise à jour du 25 décembre 2026 : le 24 décembre, Rezo Nòdwès a écrit que moins de 25 des 33 inscrits à la présidence auraient satisfait aux critères, en citant le compte à l'origine de cette liste et une source anonyme proche du CEP. Le média précise lui-même que cela reste à confirmer le 26 décembre. Au 25 décembre au matin, le CEP n'a toujours publié aucune liste : le verdict ne change pas. Au 24 décembre 2026 au matin, le Conseil électoral provisoire (CEP) n'a publié ni liste préliminaire ni décision de rejet, sur son site ou sur son compte X officiel @cep_haiti. La publication ne cite aucun document ni aucune source identifiée. Les dix personnes nommées figurent bien parmi les 33 inscrits à la présidence (liste nominative du CEP relevée le 16 décembre), mais rien ne permet de confirmer que leurs dossiers seront écartés, ni les motifs avancés. Nous ne reproduisons donc ni les noms ni ces motifs. Ce qui est établi : l'examen des dossiers est en cours. Un conseiller électoral a déclaré le 23 décembre au Nouvelliste qu'après le rapport du conseil juridique, le CEP travaille « sur chacun des dossiers de candidature » afin de publier la liste préliminaire le 26 décembre, en vérifiant le respect de l'article 153 du décret électoral. Selon le calendrier modifié par la note CEP/DC/109/26-27 du 1er décembre 2026, les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027 : même une absence de la liste préliminaire ne serait donc pas forcément définitive. Par ailleurs, Le Nouvelliste a rapporté le 11 décembre que deux des 33 inscrits n'avaient pas déposé leurs pièces à temps; le CEP n'a pas publié leurs noms. Cette vérification sera mise à jour lorsque le CEP publiera sa liste.",
    "date": "2026-12-23",
    "date_display": "23 décembre 2026",
    "date_precision": "day",
    "order": 0,
    "section": "elections",
    "sources": [
+    {
+     "title": "Publication de la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/",
+     "primary": true
+    },
+    {
+     "title": "Liste préliminaire des candidats agréés à la présidence et au Sénat (PDF joint à la note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf"
+    },
     {
      "title": "Liste préliminaire des candidats agréés : le CEP promet de respecter la date du 26 décembre",
      "site": "Le Nouvelliste",
@@ -315,22 +414,35 @@
      "href": "https://x.com/Djovadeteinter/status/2136539018863235106"
     }
    ],
-   "updated": "2026-12-26",
-   "updated_display": "26 décembre 2026"
+   "updated": "2026-12-28",
+   "updated_display": "28 décembre 2026"
   },
   {
    "slug": "candidature-muscadin-rejetee-cep",
    "title": "Le CEP aurait écarté la candidature de Jean Ernest Muscadin à la présidence",
    "claim": "Des informations circulant sur les réseaux sociaux depuis le début de la semaine du 14 décembre 2026 affirment que la candidature de Jean Ernest Muscadin, ancien commissaire du gouvernement de Miragoâne, à la présidence pourrait être ou serait écartée par le Conseil électoral provisoire (CEP).",
    "circulated": "Réseaux sociaux, semaine du 14 déc. 2026, selon Juno7 et Gazette Haïti; le parti Fòs Chanjman Nasyonal (FCN) y a réagi en conférence de presse le 16 décembre",
-   "verdict": "Non vérifié",
-   "facts": "Aucune décision du CEP sur cette candidature n'a été publiée. Selon le calendrier électoral modifié par la note de presse CEP/DC/109/26-27 du 1er décembre 2026, le CEP analyse les dossiers des candidats à la présidence, au Sénat et à la députation jusqu'au 25 décembre et affichera la liste préliminaire le 26 décembre 2026; les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027. Au 17 décembre 2026, le CEP n'a publié aucune note sur un rejet de candidature, et son tableau officiel compte toujours 33 inscriptions à la présidence, des données qu'il qualifie de « strictement préliminaires ». Jean Ernest Muscadin figure parmi ces inscrits (relevé du 16 décembre). Le 16 décembre, lors d'une conférence de presse à Pétion-Ville, des responsables du FCN, son parti, ont qualifié ces informations de rumeurs et de « balle d'essai », affirmé qu'il remplit les conditions du décret électoral du 6 octobre 2026, et évoqué un recours aux armes en cas de rejet, tout en appelant à attendre la décision officielle du CEP (Juno7, Gazette Haïti). Tant que le CEP n'a pas publié sa liste préliminaire, il est impossible de confirmer ou d'infirmer un rejet : toute affirmation qu'il a déjà eu lieu est prématurée. Nous n'avons pas pu retrouver la publication d'origine de la rumeur.",
+   "verdict": "Vrai",
+   "facts": "Mise à jour du 28 décembre 2026 : sur la liste préliminaire des candidats agréés à la présidence publiée par le CEP le 27 décembre 2026 (note CEP/DC/130/26-27), Jean Ernest Muscadin ne figure pas parmi les 19 candidats agréés. L'information qui circulait depuis la mi-décembre se vérifie donc à ce stade, et le verdict passe de « Non vérifié » à « Vrai ». Cette décision n'est toutefois pas définitive : la liste est préliminaire, les personnes concernées peuvent la contester et la liste définitive est prévue le 18 janvier 2027. Le CEP n'a publié sur son site aucun document exposant les motifs de ses décisions; les motifs attribués à certains dossiers dans des documents qui circulent ne sont donc pas confirmés par une publication officielle du CEP. Aucune décision du CEP sur cette candidature n'a été publiée. Selon le calendrier électoral modifié par la note de presse CEP/DC/109/26-27 du 1er décembre 2026, le CEP analyse les dossiers des candidats à la présidence, au Sénat et à la députation jusqu'au 25 décembre et affichera la liste préliminaire le 26 décembre 2026; les contestations pourront être déposées du 26 au 28 décembre et la liste définitive est prévue pour le 18 janvier 2027. Au 17 décembre 2026, le CEP n'a publié aucune note sur un rejet de candidature, et son tableau officiel compte toujours 33 inscriptions à la présidence, des données qu'il qualifie de « strictement préliminaires ». Jean Ernest Muscadin figure parmi ces inscrits (relevé du 16 décembre). Le 16 décembre, lors d'une conférence de presse à Pétion-Ville, des responsables du FCN, son parti, ont qualifié ces informations de rumeurs et de « balle d'essai », affirmé qu'il remplit les conditions du décret électoral du 6 octobre 2026, et évoqué un recours aux armes en cas de rejet, tout en appelant à attendre la décision officielle du CEP (Juno7, Gazette Haïti). Tant que le CEP n'a pas publié sa liste préliminaire, il est impossible de confirmer ou d'infirmer un rejet : toute affirmation qu'il a déjà eu lieu est prématurée. Nous n'avons pas pu retrouver la publication d'origine de la rumeur.",
    "date": "2026-12-16",
    "date_display": "16 décembre 2026",
    "date_precision": "day",
    "order": 0,
    "section": "elections",
    "sources": [
+    {
+     "title": "Publication de la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/",
+     "primary": true
+    },
+    {
+     "title": "Liste préliminaire des candidats agréés à la présidence et au Sénat (PDF joint à la note CEP/DC/130/26-27)",
+     "site": "Conseil électoral provisoire",
+     "date": "27 déc. 2026",
+     "href": "https://cephaiti.ht/wp-content/uploads/2026/12/NOTE-130-LISTE-PRELIMINAIRE.pdf"
+    },
     {
      "title": "Haïti : des dirigeants du FCN évoquent le recours aux armes si la candidature de Jean Ernest Muscadin est rejetée",
      "site": "Juno7",
@@ -355,7 +467,9 @@
      "date": "17 déc. 2026",
      "href": "https://tableau.cephaiti.ht/"
     }
-   ]
+   ],
+   "updated": "2026-12-28",
+   "updated_display": "28 décembre 2026"
   },
   {
    "slug": "commission-venise-exige-ineligibilite-martelly-bodeau-privert",

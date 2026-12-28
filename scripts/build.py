@@ -657,7 +657,7 @@ def render_elections_home(site, faits, cal, cand, posts) -> str:
           <tbody>{''.join(rows)}</tbody>
           <tfoot><tr><th scope="row">Total</th><td class="num">{total}</td></tr></tfoot>
         </table>
-        <p class="meta-line">Pour les postes de maire, CASEC et ASEC (collectivités territoriales), l'inscription en ligne se poursuit jusqu'au 30 novembre 2026. <a href="{href(1, 'elections/candidats.html')}">Voir les inscriptions à la présidence</a></p>
+        <p class="meta-line">Pour les postes de maire, CASEC et ASEC (collectivités territoriales), l'inscription en ligne est prorogée jusqu'au 30 janvier 2027 et le dépôt des pièces jusqu'au 1er mars 2027 (note CEP/DC/131/26-27 du 27 décembre 2026). <a href="{href(1, 'elections/candidats.html')}">Voir les inscriptions à la présidence</a></p>
       </section>
 
       <section aria-labelledby="verif-elec">
@@ -685,7 +685,7 @@ def render_elections_candidats(site, faits, cand) -> str:
     for i, c in enumerate(cand["president"], 1):
         rows.append(
             f"<tr><td class=\"num\">{i}</td><td>{html.escape(c['nom'])}</td><td>{html.escape(c['prenom'])}</td>"
-            f"<td>{html.escape(c['structure'])}</td><td>{esc(cand['statut_affiche'])}</td></tr>"
+            f"<td>{html.escape(c['structure'])}</td><td>{esc(c.get('statut') or cand['statut_affiche'])}</td></tr>"
         )
     pres = next((x for x in cand["postes"] if x["poste"] == "Président"), None)
     count = pres["inscrits"] if pres else len(cand["president"])
@@ -713,7 +713,7 @@ def render_elections_candidats(site, faits, cand) -> str:
           <li><a href="{html.escape(cand['source_api'])}" rel="noopener noreferrer">Données brutes du tableau (poste&nbsp;: Président)</a><span class="source-meta">tableau.cephaiti.ht</span></li>
         </ul>
         <p>Avis du CEP sur ce tableau&nbsp;: «&nbsp;{esc(cand['avis_cep'])}&nbsp;»</p>
-        <p>Ce blog ne publie pas de biographie ni de commentaire sur les personnes inscrites. Il mettra cette page à jour après la publication de la liste préliminaire (prévue le 15 décembre 2026) et de la liste définitive (prévue le 11 janvier 2027).</p>
+        <p>Ce blog ne publie pas de biographie ni de commentaire sur les personnes inscrites. Le statut de chaque personne reprend la liste préliminaire des candidats agréés à la présidence publiée par le CEP le 27 décembre 2026 (note CEP/DC/130/26-27). Cette liste peut encore changer à l'issue des contestations; la liste définitive est prévue le 18 janvier 2027.</p>
       </section>
 """
     return layout(

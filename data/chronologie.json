@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 24 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 28 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -530,6 +530,31 @@
    "date": "25 déc. 2026",
    "sort": "2026-12-25-d2",
    "event": "Le départ des 750 militaires ivoiriens pour Haïti doit commencer le 29 décembre, au sein de la FRG. Selon le haut commandement ivoirien, ce sera le premier déploiement d'un contingent du pays hors du continent africain (RHINEWS)."
+  },
+  {
+   "date": "27 déc. 2026",
+   "sort": "2026-12-27-a",
+   "event": "Le CEP publie la liste préliminaire des candidats agréés à la présidence, au Sénat et à la députation (note CEP/DC/130/26-27), un jour après la date prévue du 26 décembre. Pour la présidence, 19 des 33 personnes inscrites en ligne y figurent comme agréées (CEP)."
+  },
+  {
+   "date": "27 déc. 2026",
+   "sort": "2026-12-27-b",
+   "event": "Par sa note CEP/DC/131/26-27, le CEP proroge au 30 janvier 2027 l'inscription en ligne des candidats aux collectivités territoriales et au 1er mars 2027 le dépôt de leurs pièces (CEP)."
+  },
+  {
+   "date": "27 déc. 2026",
+   "sort": "2026-12-27-c",
+   "event": "La vice-secrétaire générale de l'ONU, Amina J. Mohammed, visite Solino, à Port-au-Prince, puis s'entretient avec le premier ministre Alix Didier Fils-Aimé de la sécurité, des élections et de la reconstruction (Primature relayée par iciHaïti, RHINEWS)."
+  },
+  {
+   "date": "27 déc. 2026",
+   "sort": "2026-12-27-d",
+   "event": "Dans une publication en créole accompagnée d'une vidéo, Nayib Bukele écrit que la vie « commence à revenir à la normale dans certaines zones de Port-au-Prince » et qu'il s'agit d'un « progrès clair », tout en reconnaissant qu'il reste beaucoup à faire (Nayib Bukele sur X)."
+  },
+  {
+   "date": "27 déc. 2026",
+   "sort": "2026-12-27-e",
+   "event": "L'agence bangladaise UNB annonce la nomination du Deputy Inspector General Ekramul Habib comme commandant de la composante policière (chef adjoint) de la FRG/GSF; il doit quitter Dacca le 28 décembre au soir pour Haïti (UNB, The Business Standard, HaitiLibre)."
   }
  ]
 }
