@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 28 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 29 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -555,6 +555,21 @@
    "date": "27 déc. 2026",
    "sort": "2026-12-27-e",
    "event": "L'agence bangladaise UNB annonce la nomination du Deputy Inspector General Ekramul Habib comme commandant de la composante policière (chef adjoint) de la FRG/GSF; il doit quitter Dacca le 28 décembre au soir pour Haïti (UNB, The Business Standard, HaitiLibre)."
+  },
+  {
+   "date": "28 déc. 2026",
+   "sort": "2026-12-28-a",
+   "event": "Par sa note CEP/DC/132/26-27, le CEP annonce qu'il poursuit le traitement de dossiers de candidature pour compléter la liste préliminaire des candidats agréés, un retard attribué en grande partie à la réception tardive de documents d'autres institutions; les candidats concernés gardent un droit de recours administratif (CEP)."
+  },
+  {
+   "date": "28 déc. 2026",
+   "sort": "2026-12-28-b",
+   "event": "Les anciens présidents Michel Martelly (regroupement DEBLOKE) et Jocelerme Privert annoncent contester leur absence de la liste préliminaire des candidats agréés à la présidence; M. Privert indique avoir saisi le BED-Ouest 1 par l'entremise de ses avocats (Juno7, Jocelerme Privert sur X)."
+  },
+  {
+   "date": "28 déc. 2026",
+   "sort": "2026-12-28-c",
+   "event": "L'armée ivoirienne annonce le départ des éléments précurseurs de son contingent (2e bataillon d'infanterie mécanisée projetable, environ 760 militaires formés pendant neuf mois) appelé à rejoindre la FRG en Haïti; il s'agit du premier déploiement d'un contingent ivoirien hors du continent africain (RFI, 29 déc.)."
   }
  ]
 }

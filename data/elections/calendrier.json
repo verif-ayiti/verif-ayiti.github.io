@@ -15,7 +15,7 @@
   },
   {
    "date": "2026-12-26",
-   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27)"
+   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27); le 28 décembre, le CEP a annoncé que cette liste serait complétée après le traitement de dossiers encore en cours (note CEP/DC/132/26-27)"
   },
   {
    "date": "2027-01-15",
@@ -259,6 +259,13 @@
    "titre": "Note CEP/DC/131/26-27 : prorogation au 30 janvier 2027 de l'inscription en ligne des candidats aux collectivités territoriales et au 1er mars 2027 du dépôt des pièces",
    "resume": "L'inscription en ligne des candidats aux collectivités territoriales (maire, CASEC, ASEC) est prorogée jusqu'au 30 janvier 2027, et le dépôt des pièces de leurs dossiers jusqu'au 1er mars 2027. La note ne modifie pas les dates des scrutins.",
    "href": "https://cephaiti.ht/le-cep-proroge-au-30-janvier-2027-le-delai-dinscription-en-ligne-des-candidats-aux-collectivites-territoriales-et-au-1er-mars-2027-celui-du-depot-des-pieces/",
+   "statut": "En vigueur"
+  },
+  {
+   "date_publication": "2026-12-28",
+   "titre": "Note CEP/DC/132/26-27 : le CEP travaille à compléter la liste préliminaire des candidats agréés",
+   "resume": "Le CEP poursuit le traitement de dossiers de candidature pour compléter la liste préliminaire publiée le 27 décembre, un retard attribué en grande partie à la réception tardive de documents d'autres institutions. Les candidats concernés peuvent exercer un recours administratif, avec des délais appliqués au cas par cas. La note ne fixe pas de nouvelle date et ne précise pas les postes concernés.",
+   "href": "https://cephaiti.ht/le-cep-travaille-a-completer-la-liste-preliminaire-des-candidats-agrees/",
    "statut": "En vigueur"
   }
  ],
