@@ -15,7 +15,7 @@
   },
   {
    "date": "2026-12-26",
-   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27); le 28 décembre, le CEP a annoncé que cette liste serait complétée après le traitement de dossiers encore en cours (note CEP/DC/132/26-27)"
+   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27); le 28 décembre, le CEP a annoncé que cette liste serait complétée après le traitement de dossiers encore en cours (note CEP/DC/132/26-27); le 29 décembre, le CEP a ajouté 19 circonscriptions à la liste préliminaire des candidats agréés à la députation (note CEP/DC/133/26-27)"
   },
   {
    "date": "2027-01-15",
@@ -266,6 +266,13 @@
    "titre": "Note CEP/DC/132/26-27 : le CEP travaille à compléter la liste préliminaire des candidats agréés",
    "resume": "Le CEP poursuit le traitement de dossiers de candidature pour compléter la liste préliminaire publiée le 27 décembre, un retard attribué en grande partie à la réception tardive de documents d'autres institutions. Les candidats concernés peuvent exercer un recours administratif, avec des délais appliqués au cas par cas. La note ne fixe pas de nouvelle date et ne précise pas les postes concernés.",
    "href": "https://cephaiti.ht/le-cep-travaille-a-completer-la-liste-preliminaire-des-candidats-agrees/",
+   "statut": "En vigueur"
+  },
+  {
+   "date_publication": "2026-12-29",
+   "titre": "Note CEP/DC/133/26-27 : ajout de dix-neuf circonscriptions à la liste préliminaire des candidats agréés à la députation",
+   "resume": "À la suite du traitement des dossiers visés par la note 132, le CEP ajoute 19 circonscriptions à la liste préliminaire des candidats agréés à la députation. La note porte uniquement sur la députation et n'annonce aucun changement des dates de publication de la liste définitive ou des scrutins.",
+   "href": "https://cephaiti.ht/ajout-de-dix-neuf-19-circonscriptions-a-la-liste-preliminaire-des-candidats-agrees-a-la-deputation/",
    "statut": "En vigueur"
   }
  ],

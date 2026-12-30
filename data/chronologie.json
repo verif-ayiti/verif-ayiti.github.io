@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 29 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 30 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -570,6 +570,21 @@
    "date": "28 déc. 2026",
    "sort": "2026-12-28-c",
    "event": "L'armée ivoirienne annonce le départ des éléments précurseurs de son contingent (2e bataillon d'infanterie mécanisée projetable, environ 760 militaires formés pendant neuf mois) appelé à rejoindre la FRG en Haïti; il s'agit du premier déploiement d'un contingent ivoirien hors du continent africain (RFI, 29 déc.)."
+  },
+  {
+   "date": "29 déc. 2026",
+   "sort": "2026-12-29-a",
+   "event": "Par sa note CEP/DC/133/26-27, le CEP ajoute 19 circonscriptions à la liste préliminaire des candidats agréés à la députation; la note ne concerne pas la présidence (CEP)."
+  },
+  {
+   "date": "29 déc. 2026",
+   "sort": "2026-12-29-b",
+   "event": "Le ministère des Affaires étrangères et des Cultes (MAEC) annonce que la ministre Raina Forbin et le conseiller électoral Patrick Saint-Hilaire ont travaillé le 28 décembre sur un projet de décret relatif au vote pilote des Haïtiens vivant à l'étranger; il s'agit d'un projet encore en préparation (MAEC sur X, Le Nouvelliste)."
+  },
+  {
+   "date": "29 déc. 2026",
+   "sort": "2026-12-29-c",
+   "event": "Selon plusieurs médias tchadiens, le ministre tchadien des Armées, le général Issakha Malloua Djamous, se rend en Haïti le 29 décembre pour rencontrer les militaires du contingent tchadien déployé au sein de la FRG et s'informer de leurs conditions de déploiement (Tchadinfos, MRTV, Le N'Djam Post)."
   }
  ]
 }
