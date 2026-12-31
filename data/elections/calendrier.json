@@ -15,7 +15,7 @@
   },
   {
    "date": "2026-12-26",
-   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27); le 28 décembre, le CEP a annoncé que cette liste serait complétée après le traitement de dossiers encore en cours (note CEP/DC/132/26-27); le 29 décembre, le CEP a ajouté 19 circonscriptions à la liste préliminaire des candidats agréés à la députation (note CEP/DC/133/26-27)"
+   "label": "Affichage de la liste préliminaire des candidats (présidentielle, sénatoriales, députation), reporté du 15 au 26 décembre par la note CEP/DC/109/26-27 du 1er décembre 2026; dépôt des contestations du 26 au 28 décembre. Liste non affichée le 26 décembre : le CEP l'a publiée le dimanche 27 décembre 2026 (note CEP/DC/130/26-27); le 28 décembre, le CEP a annoncé que cette liste serait complétée après le traitement de dossiers encore en cours (note CEP/DC/132/26-27); le 29 décembre, le CEP a ajouté 19 circonscriptions à la liste préliminaire des candidats agréés à la députation (note CEP/DC/133/26-27); le 30 décembre, le CEP a ajouté une liste partielle de 16 candidats agréés à la députation pour Anse-Rouge et a précisé, en conférence de presse rapportée par Vant Bèf Info, que les contestations disposent de 72 heures à compter de la publication de chaque liste"
   },
   {
    "date": "2027-01-15",
@@ -95,7 +95,7 @@
   },
   {
    "ref": "13.9",
-   "activite": "Dépôt des contestations : président, sénateur, député (72 h proposées)",
+   "activite": "Dépôt des contestations : président, sénateur, député (72 h proposées) (le 30 déc. 2026, selon Vant Bèf Info, le président du CEP a précisé que ce délai court à compter de la publication de chaque liste)",
    "debut": "2026-12-26",
    "fin": "2026-12-28"
   },
@@ -274,6 +274,20 @@
    "resume": "À la suite du traitement des dossiers visés par la note 132, le CEP ajoute 19 circonscriptions à la liste préliminaire des candidats agréés à la députation. La note porte uniquement sur la députation et n'annonce aucun changement des dates de publication de la liste définitive ou des scrutins.",
    "href": "https://cephaiti.ht/ajout-de-dix-neuf-19-circonscriptions-a-la-liste-preliminaire-des-candidats-agrees-a-la-deputation/",
    "statut": "En vigueur"
+  },
+  {
+   "date_publication": "2026-12-30",
+   "titre": "CEP : ajout d'une liste partielle des candidats agréés à la députation pour Anse-Rouge",
+   "resume": "Le CEP ajoute une liste partielle de 16 candidats agréés à la députation pour Anse-Rouge (Artibonite). La publication est datée du 29 décembre sur son site; le document a été mis en ligne le 30 décembre. Il ne concerne ni la présidence ni le Sénat. Le même jour, le CEP a remplacé le PDF de la note 133 : la page de Plaisance (Nord) n'y figure plus, mais les sept candidats de cette circonscription restent indiqués comme agréés sur la nouvelle page de recherche du CEP.",
+   "href": "https://cephaiti.ht/ajout-de-la-liste-partielle-danse-rouge-des-candidats-agrees/",
+   "statut": "En vigueur"
+  },
+  {
+   "date_publication": "2026-12-30",
+   "titre": "Conférence de presse du CEP : délai de 72 heures pour les contestations",
+   "resume": "Selon Vant Bèf Info, le président du CEP, Peterson Pierre-Louis, a précisé que les candidats à la présidence, au Sénat et à la députation disposent de 72 heures pour contester les décisions, à compter de la publication de chaque liste concernée. Il a assuré que le calendrier électoral restait inchangé et que le traitement des recours ne devrait pas affecter les échéances prévues. Il n'a pas indiqué la date de publication complète des listes. Au 31 décembre au matin, le site du CEP ne comportait pas de note écrite sur cette conférence de presse.",
+   "href": "https://vantbefinfo.com/elections-2027-le-cep-accorde-72-heures-aux-candidats-pour-exercer-leurs-recours/",
+   "statut": "Annonce rapportée par la presse"
   }
  ],
  "source_modifications": "https://cephaiti.ht/wp-content/uploads/2026/12/MODIFICATIONS-CALENDRIER-ELECTORAL.pdf"

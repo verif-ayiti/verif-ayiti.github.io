@@ -1,5 +1,5 @@
 {
- "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 30 décembre 2026.",
+ "intro": "Chronologie de la mission de sécurité internationale et des événements liés aux rumeurs vérifiées, à jour au 31 décembre 2026.",
  "events": [
   {
    "date": "Oct. 2023",
@@ -585,6 +585,26 @@
    "date": "29 déc. 2026",
    "sort": "2026-12-29-c",
    "event": "Selon plusieurs médias tchadiens, le ministre tchadien des Armées, le général Issakha Malloua Djamous, se rend en Haïti le 29 décembre pour rencontrer les militaires du contingent tchadien déployé au sein de la FRG et s'informer de leurs conditions de déploiement (Tchadinfos, MRTV, Le N'Djam Post)."
+  },
+  {
+   "date": "30 déc. 2026",
+   "sort": "2026-12-30-a",
+   "event": "Le ministre haïtien de la Défense, Mario Andrésol, et le commandant en chef des FAd'H rencontrent le ministre tchadien des Armées. Les deux pays évoquent un possible renforcement du contingent tchadien de la FRG et la formation des FAd'H, sans préciser le nombre de militaires ni le calendrier (ministère de la Défense sur X, Vant Bèf Info)."
+  },
+  {
+   "date": "30 déc. 2026",
+   "sort": "2026-12-30-b",
+   "event": "Le CEP met en ligne une liste partielle de 16 candidats agréés à la députation pour Anse-Rouge (Artibonite), ainsi qu'une page de recherche des candidats agréés. Il remplace aussi le PDF de la note 133 : la page de Plaisance n'y figure plus, mais ces candidats restent indiqués comme agréés sur la nouvelle page de recherche (CEP)."
+  },
+  {
+   "date": "30 déc. 2026",
+   "sort": "2026-12-30-c",
+   "event": "En conférence de presse, le président du CEP indique que les candidats à la présidence, au Sénat et à la députation ont 72 heures pour contester les décisions à compter de la publication de chaque liste, et que le calendrier électoral reste inchangé, avec un premier tour le 18 juillet 2027 (Vant Bèf Info)."
+  },
+  {
+   "date": "31 déc. 2026",
+   "sort": "2026-12-31-a",
+   "event": "L'UNSOH annonce l'arrivée en Haïti d'un premier groupe de plus de 300 militaires ivoiriens pour rejoindre la FRG; l'UNSOH a assuré leur transport aérien et prend en charge la logistique de leur accueil et de leur hébergement (UNSOH sur X)."
   }
  ]
 }
